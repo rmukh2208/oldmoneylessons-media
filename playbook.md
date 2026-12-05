@@ -1,0 +1,65 @@
+# @oldmoneylessons growth playbook
+
+The weekly agent reads this first and updates it at the end of every run. It is the page's memory: what we know works, what we are testing, and the rules that never change.
+
+## Mission
+Grow a faceless Instagram page (plus other platforms and a newsletter) that blends market history with personal-finance lessons, and turn the audience into durable side income. Followers on Instagram are rented; the email list is owned, so every post should also feed the newsletter once it exists.
+
+## Hard rules (never change these)
+- Nothing is published, scheduled or sent without the owner's explicit approval in the session. Drafts only until the owner says approve.
+- Post only to the Buffer channel named exactly "oldmoneylessons". Never any personal account.
+- Education only. No stock, fund or crypto picks, no buy/sell calls, no forecasts. The owner works in a regulated industry and must stay compliant. Every caption ends with "Educational only, not financial advice."
+- Every number comes from a source retrieved that run or from arithmetic actually run in Python. Never estimated or invented data. Source line on every image. Caveats on the image when a number could mislead.
+- No automated comments, likes, follows or DMs. No buying followers. No spending money; recommend, and the owner decides.
+- No movie stills, logos, copyrighted characters, photos of real people, or photorealistic AI images. Instagram AI label not needed for code-drawn charts (isAiGenerated false).
+- Never copy other creators' or Reddit posts. Reddit and other pages are for spotting topics only.
+
+## What the audience has liked (owner feedback, Dec 2026)
+- Chart-first, data-heavy posts from real data. Original analysis beats borrowed stats. Decorative icon posts read as "generic AI slop".
+- Dark rich themes, thick glowing lines. White or cream backgrounds and thin lines look ugly.
+- Big readable text. Numbered series (No. XX) are a hit.
+- Clarity matters most: every post must make sense to a first-time reader in 3 seconds. Define jargon in plain words ("60% stocks and 40% bonds", not "60/40"; "households headed by someone under 40", not "young families"). Prefer a concrete side-by-side (1981 vs 2024 with dollars) over an abstract ratio line. Set up a myth in the headline, then bust it.
+- Never publish two posts that make the same point with different numbers.
+
+## Visual system (engine/ in this repo)
+Copy engine/*.py to /home/claude/v2/ and run from there (paths are hardcoded). omlib.py has THEMES, page(), render(), gline(), fig(), style(), save(). 1080x1350, Playwright with /usr/bin/google-chrome --no-sandbox. Fonts: Lora 700 headlines, Anton big numbers, Inter body; text at least 24px, footer 22px.
+Series and themes:
+- The Long View (navy): long-run data, 1928-today.
+- Sounds Wrong. It's True. (plum): counterintuitive truths, quizzes (2-slide: question, then answer).
+- History Rhymes (oxblood): today's news against history. Use for the 2 news posts per week.
+- Investor Files (forest green): famous investors and their numbers.
+Gold rule tag with series name and "No. XX". Callout box with gold left border for the one-line lesson. Check every render with the Read tool, also at a third of size, for overlaps and clipped text.
+
+## Series numbering (last used)
+- The Long View: 07
+- Sounds Wrong. It's True.: 05
+- History Rhymes: 02
+- Investor Files: 01
+
+## Data on hand
+Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treasuries, real estate, gold (in engine/final.py); CPI 1928-2025 (engine/research.py); Pew home price and under-40 income 1975-2024; Freddie Mac annual mortgage rates 1972-2025 (engine/proto_body.py).
+
+## Research ideas not yet used
+- 4% rule with 60/40 real returns: failed only for 1965, 1966, 1968, 1969 starts.
+- Bonds beat stocks in 13 of 89 ten-year windows but 1 of 79 twenty-year windows (1929 start).
+- Your start date picks the winner: since 2000 gold 15x vs stocks 7.4x; since 1980 stocks 192x vs gold 8.5x.
+- Real stock returns by decade: 1950s +16.9%/yr, 1970s -1.4%, 2000s -3.4%, 2010s +11.5%.
+- Lump sum beat a 5-year phase-in in 64 of 89 ten-year windows.
+- March 2026: gasoline CPI +21.2% in one month, the largest since the series began in 1967 (BLS). History Rhymes vs the 1970s oil shocks.
+- Prices in hours of work (Model T, 1950s house, college): need a solid source first.
+- Money at the Movies series (titles and real data only, no stills): Wall Street 1987 ($1,000 that year became about $63k by 2025), Mary Poppins 1964, Back to the Future 1985 to 2015, The Big Short.
+
+## Growth loop (every Sunday)
+1. Measure last week from Buffer metrics: reach, likes, saves, shares, comments, follower change; newsletter signups if beehiiv is connected. Saves and shares weigh most.
+2. Compare with the experiment log below. Keep what wins.
+3. Plan the week: about 70% proven formats, about 30% clearly labeled experiments (one variable at a time).
+4. Produce, load drafts, report, ask for approval.
+5. Append results and lessons here.
+
+## Experiment log
+| Week | Test | Result | Keep? |
+|---|---|---|---|
+| Dec 7-14 | Launch week, icon style (v2) | pending | |
+
+## Performance by series and time slot
+(fill in from metrics)
