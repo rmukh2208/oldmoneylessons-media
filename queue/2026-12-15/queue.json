@@ -1,20 +1,187 @@
 {
-  "note": "Approved-quality posts waiting to be scheduled, in this order. One post per day. Carousel posts list several files. Remove an entry (or set status to scheduled with the Buffer post id and date) once it is loaded into Buffer.",
-  "posts": [
-    {"id": "IF01", "series": "Investor Files", "files": ["01_Buffett.png"], "status": "queued", "headline": "$1,000 with Warren Buffett in 1965 became $61 million.", "facts": "Berkshire vs S&P 500 with dividends 1965-2025: $61M vs $462k; lagged the index in 21 of 61 years. Buffett died Dec 1, 2026 at 96: frame as a tribute.", "source": "Berkshire Hathaway shareholder letters"},
-    {"id": "SW01", "series": "Sounds Wrong. It's True.", "files": ["02_Up50Down50-1.png", "03_Up50Down50-2.png"], "status": "queued", "headline": "Up 50% then down 50% leaves you 25% poorer.", "facts": "Quiz slide then answer slide. A 50% loss needs a 100% gain to recover. Ask readers to comment True/False before swiping.", "source": "Arithmetic"},
-    {"id": "LV01", "series": "The Long View", "files": ["04_EveryYear.png"], "status": "queued", "headline": "Stocks averaged +12% a year. Only 6 of 98 years came close.", "facts": "Every S&P 500 calendar year 1928-2025 grouped by return. Losing years in red.", "source": "Damodaran, NYU Stern"},
-    {"id": "HR01", "series": "History Rhymes", "files": ["05_Housing.png"], "status": "queued", "headline": "Since 1975, home prices rose twice as fast as first-time buyers' incomes.", "facts": "After inflation: median home price +127%, median income of under-40 households +60%. Price-to-income 2.5 to 3.5; 3.6 at the 2006 peak.", "source": "Pew Research Center analysis of Census data"},
-    {"id": "LV02", "series": "The Long View", "files": ["06_Underwater.png"], "status": "queued", "headline": "The 1929 crash took 25 years to recover? Not with dividends: 8.", "facts": "Total return back above the 1928 high in 1936. The 25-year figure is the price index alone.", "source": "Damodaran, NYU Stern"},
-    {"id": "LV03", "series": "The Long View", "files": ["07_AssetClasses.png"], "status": "queued", "headline": "$1 invested in 1928: stocks $11,576, gold $210.", "facts": "Bonds $77, real estate $56, cash $26; prices rose about 19x over the same period.", "source": "Damodaran, NYU Stern"},
-    {"id": "LV04", "series": "The Long View", "files": ["08_SafeStreaks.png"], "status": "queued", "headline": "After inflation, the 'safe' assets had the longest losing streaks.", "facts": "Longest spells below a prior real peak: stocks 14 yrs (1999-2013), gold 31 (1980-2011), 10-yr Treasuries 51 (1940-1991), T-bills 64 (1933-1997). Cash still below its 2008 real peak. Original analysis.", "source": "Damodaran, NYU Stern; BLS CPI"},
-    {"id": "SW02", "series": "Sounds Wrong. It's True.", "files": ["09_BestYears.png"], "status": "queued", "headline": "Miss the 10 best years out of 98, and $11,576 becomes $370.", "facts": "Original analysis. Best years: 1928, 1933, 1935, 1945, 1954, 1955, 1958, 1975, 1995, 1997.", "source": "Damodaran, NYU Stern"},
-    {"id": "SW03", "series": "Sounds Wrong. It's True.", "files": ["10_HoldingPeriod.png"], "status": "queued", "headline": "Hold stocks 1 year: anything can happen. Hold 20: no loss, ever.", "facts": "Best/worst average yearly return: 1 yr +53%/-44%; 20 yrs +18%/+2%. Before inflation.", "source": "Damodaran, NYU Stern"},
-    {"id": "HR02", "series": "History Rhymes", "files": ["11_MortgageBurden.png"], "status": "queued", "headline": "Same mortgage payment as 1981. A much smaller bite of income.", "facts": "2024 dollars, 20% down, 30-yr fixed: 1981 $164k home at 16.6% = $1,834/mo = 34% of under-40 income; 2024 $350k at 6.9% = $1,844 = 22%. Excludes taxes, insurance, down payment: say so in the caption.", "source": "Pew; Freddie Mac"},
-    {"id": "SW04", "series": "Sounds Wrong. It's True.", "files": ["12_LockIn.png"], "status": "queued", "headline": "Half of America's mortgages charge less than 4%.", "facts": "FHFA NMDB Q2 2026: <3% 19.2%, 3-4% 29.9%, 4-5% 16.5%, 5-6% 12.0%, 6%+ 22.5%; avg outstanding rate 4.4%. Lock-in effect; 30-yr fixed mostly American.", "source": "FHFA via Realtor.com"},
-    {"id": "LV05", "series": "The Long View", "files": ["13_Sequence.png"], "status": "queued", "headline": "Same returns, opposite order. One retiree went broke.", "facts": "$100k, 60/40, retire 1973, $5k/yr real withdrawals: broke in year 19; reversed order ends with $115k. Sequence risk.", "source": "Damodaran, NYU Stern; BLS CPI"},
-    {"id": "SW05", "series": "Sounds Wrong. It's True.", "files": ["14_BuyTheDip.png"], "status": "queued", "headline": "Waiting to 'buy the dip' lost in 54 of 69 periods.", "facts": "Invest $1,000/yr vs hold cash and invest only after a down year; 30-yr windows from 1928. Stocks rose in 73% of years.", "source": "Damodaran, NYU Stern"},
-    {"id": "LV06", "series": "The Long View", "files": ["15_SaverLuck.png"], "status": "queued", "headline": "Same habit, 5x the result. It depends when you start.", "facts": "$1,000/yr for 30 yrs, real: 1952 start $46k, 1970 start $223k, median $105k.", "source": "Damodaran, NYU Stern; BLS CPI"},
-    {"id": "LV07", "series": "The Long View", "files": ["16_MiddleStocks.png"], "status": "queued", "headline": "The middle class's slice of the stock market shrank by a third.", "facts": "50th-90th wealth percentile share of equities: 17.4% (1989) to 11.4% (Q2 2026). Top 10% about 88%, bottom 50% 0.6%. Neutral, factual tone; no politics.", "source": "Federal Reserve DFA via FRED"}
-  ]
+ "note": "Approved-quality posts waiting to be scheduled, in this order. One post per day. Carousel posts list several files. Remove an entry (or set status to scheduled with the Buffer post id and date) once it is loaded into Buffer.",
+ "posts": [
+  {
+   "id": "IF01",
+   "series": "Investor Files",
+   "files": [
+    "01_Buffett.png"
+   ],
+   "status": "scheduled",
+   "headline": "$1,000 with Warren Buffett in 1965 became $61 million.",
+   "facts": "Berkshire vs S&P 500 with dividends 1965-2025: $61M vs $462k; lagged the index in 21 of 61 years. Buffett died Dec 1, 2026 at 96: frame as a tribute.",
+   "source": "Berkshire Hathaway shareholder letters",
+   "buffer_id": "6b1478b01835e1e9e9e547ef",
+   "when_et": "2026-12-07 2pm"
+  },
+  {
+   "id": "SW01",
+   "series": "Sounds Wrong. It's True.",
+   "files": [
+    "02_Up50Down50-1.png",
+    "03_Up50Down50-2.png"
+   ],
+   "status": "scheduled",
+   "headline": "Up 50% then down 50% leaves you 25% poorer.",
+   "facts": "Quiz slide then answer slide. A 50% loss needs a 100% gain to recover. Ask readers to comment True/False before swiping.",
+   "source": "Arithmetic",
+   "buffer_id": "6b1478b08f3fff7d7289715d",
+   "when_et": "2026-12-08 7pm"
+  },
+  {
+   "id": "LV01",
+   "series": "The Long View",
+   "files": [
+    "04_EveryYear.png"
+   ],
+   "status": "scheduled",
+   "headline": "Stocks averaged +12% a year. Only 6 of 98 years came close.",
+   "facts": "Every S&P 500 calendar year 1928-2025 grouped by return. Losing years in red.",
+   "source": "Damodaran, NYU Stern",
+   "buffer_id": "6b1478b01c202fc1dc215c4c",
+   "when_et": "2026-12-09 12pm"
+  },
+  {
+   "id": "HR01",
+   "series": "History Rhymes",
+   "files": [
+    "05_Housing.png"
+   ],
+   "status": "scheduled",
+   "headline": "Since 1975, home prices rose twice as fast as first-time buyers' incomes.",
+   "facts": "After inflation: median home price +127%, median income of under-40 households +60%. Price-to-income 2.5 to 3.5; 3.6 at the 2006 peak.",
+   "source": "Pew Research Center analysis of Census data",
+   "buffer_id": "6b1478b08f3fff7d728971b0",
+   "when_et": "2026-12-10 9am"
+  },
+  {
+   "id": "LV02",
+   "series": "The Long View",
+   "files": [
+    "06_Underwater.png"
+   ],
+   "status": "scheduled",
+   "headline": "The 1929 crash took 25 years to recover? Not with dividends: 8.",
+   "facts": "Total return back above the 1928 high in 1936. The 25-year figure is the price index alone.",
+   "source": "Damodaran, NYU Stern",
+   "buffer_id": "6b1478b11835e1e9e9e54849",
+   "when_et": "2026-12-11 11am"
+  },
+  {
+   "id": "LV03",
+   "series": "The Long View",
+   "files": [
+    "07_AssetClasses.png"
+   ],
+   "status": "scheduled",
+   "headline": "$1 invested in 1928: stocks $11,576, gold $210.",
+   "facts": "Bonds $77, real estate $56, cash $26; prices rose about 19x over the same period.",
+   "source": "Damodaran, NYU Stern",
+   "buffer_id": "6b1478b1b4760ec00e14f15f",
+   "when_et": "2026-12-12 10am"
+  },
+  {
+   "id": "LV04",
+   "series": "The Long View",
+   "files": [
+    "08_SafeStreaks.png"
+   ],
+   "status": "scheduled",
+   "headline": "After inflation, the 'safe' assets had the longest losing streaks.",
+   "facts": "Longest spells below a prior real peak: stocks 14 yrs (1999-2013), gold 31 (1980-2011), 10-yr Treasuries 51 (1940-1991), T-bills 64 (1933-1997). Cash still below its 2008 real peak. Original analysis.",
+   "source": "Damodaran, NYU Stern; BLS CPI",
+   "buffer_id": "6b1478b11835e1e9e9e548b0",
+   "when_et": "2026-12-13 6pm"
+  },
+  {
+   "id": "SW02",
+   "series": "Sounds Wrong. It's True.",
+   "files": [
+    "09_BestYears.png"
+   ],
+   "status": "scheduled",
+   "headline": "Miss the 10 best years out of 98, and $11,576 becomes $370.",
+   "facts": "Original analysis. Best years: 1928, 1933, 1935, 1945, 1954, 1955, 1958, 1975, 1995, 1997.",
+   "source": "Damodaran, NYU Stern",
+   "buffer_id": "6b1478b18f3fff7d728971e4",
+   "when_et": "2026-12-14 8pm"
+  },
+  {
+   "id": "SW03",
+   "series": "Sounds Wrong. It's True.",
+   "files": [
+    "10_HoldingPeriod.png"
+   ],
+   "status": "queued",
+   "headline": "Hold stocks 1 year: anything can happen. Hold 20: no loss, ever.",
+   "facts": "Best/worst average yearly return: 1 yr +53%/-44%; 20 yrs +18%/+2%. Before inflation.",
+   "source": "Damodaran, NYU Stern"
+  },
+  {
+   "id": "HR02",
+   "series": "History Rhymes",
+   "files": [
+    "11_MortgageBurden.png"
+   ],
+   "status": "queued",
+   "headline": "Same mortgage payment as 1981. A much smaller bite of income.",
+   "facts": "2024 dollars, 20% down, 30-yr fixed: 1981 $164k home at 16.6% = $1,834/mo = 34% of under-40 income; 2024 $350k at 6.9% = $1,844 = 22%. Excludes taxes, insurance, down payment: say so in the caption.",
+   "source": "Pew; Freddie Mac"
+  },
+  {
+   "id": "SW04",
+   "series": "Sounds Wrong. It's True.",
+   "files": [
+    "12_LockIn.png"
+   ],
+   "status": "queued",
+   "headline": "Half of America's mortgages charge less than 4%.",
+   "facts": "FHFA NMDB Q2 2026: <3% 19.2%, 3-4% 29.9%, 4-5% 16.5%, 5-6% 12.0%, 6%+ 22.5%; avg outstanding rate 4.4%. Lock-in effect; 30-yr fixed mostly American.",
+   "source": "FHFA via Realtor.com"
+  },
+  {
+   "id": "LV05",
+   "series": "The Long View",
+   "files": [
+    "13_Sequence.png"
+   ],
+   "status": "queued",
+   "headline": "Same returns, opposite order. One retiree went broke.",
+   "facts": "$100k, 60/40, retire 1973, $5k/yr real withdrawals: broke in year 19; reversed order ends with $115k. Sequence risk.",
+   "source": "Damodaran, NYU Stern; BLS CPI"
+  },
+  {
+   "id": "SW05",
+   "series": "Sounds Wrong. It's True.",
+   "files": [
+    "14_BuyTheDip.png"
+   ],
+   "status": "queued",
+   "headline": "Waiting to 'buy the dip' lost in 54 of 69 periods.",
+   "facts": "Invest $1,000/yr vs hold cash and invest only after a down year; 30-yr windows from 1928. Stocks rose in 73% of years.",
+   "source": "Damodaran, NYU Stern"
+  },
+  {
+   "id": "LV06",
+   "series": "The Long View",
+   "files": [
+    "15_SaverLuck.png"
+   ],
+   "status": "queued",
+   "headline": "Same habit, 5x the result. It depends when you start.",
+   "facts": "$1,000/yr for 30 yrs, real: 1952 start $46k, 1970 start $223k, median $105k.",
+   "source": "Damodaran, NYU Stern; BLS CPI"
+  },
+  {
+   "id": "LV07",
+   "series": "The Long View",
+   "files": [
+    "16_MiddleStocks.png"
+   ],
+   "status": "queued",
+   "headline": "The middle class's slice of the stock market shrank by a third.",
+   "facts": "50th-90th wealth percentile share of equities: 17.4% (1989) to 11.4% (Q2 2026). Top 10% about 88%, bottom 50% 0.6%. Neutral, factual tone; no politics.",
+   "source": "Federal Reserve DFA via FRED"
+  }
+ ]
 }
