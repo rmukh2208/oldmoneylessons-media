@@ -14,15 +14,15 @@ ax.tick_params(axis="x", labeltop=True, labelbottom=False)
 def ann(x, y, t, dx=0, dy=0, ha="left"):
     ax.annotate(t, (x, y), (x + dx, y + dy), fontsize=24, fontweight="semibold", color=INK, ha=ha, va="center",
                 arrowprops=dict(arrowstyle="-", color=INK, lw=1.5))
-ann(1932, dd[4], "1932: −65%\nback above the 1928 high\nin 1936, with dividends", 10, 2)
-ann(2002, dd[2002-1928], "Dot-com: −38%\n7 years under", -6, -20, "right")
-ann(2008, dd[2008-1928], "2008: −37%", 4, -20)
-ann(2022, dd[2022-1928], "2022: −18%", 4, -8, "right")
+ann(1932, dd[4], f"1932: {dd[4]:.0f}%\nback above the 1928 high\nin 1936, with dividends", 10, 2)
+ann(2002, dd[2002-1928], f"Dot-com: {dd[2002-1928]:.0f}%\n7 years to a new high", -6, -20, "right")
+ann(2008, dd[2008-1928], f"2008: {dd[2008-1928]:.0f}%", 4, -20)
+ann(2022, dd[2022-1928], f"2022: {dd[2022-1928]:.0f}%", 4, -8, "right")
 ca = save(f, "A")
 under = sum(1 for d in dd if d < 0)
 render("A_underwater", page("The Long Way Back", "07",
-    "The 1929 crash took 25 years to recover? Not with dividends: 8.",
-    f"The famous 25 years counts the price index alone. Counting reinvested dividends, here is how far stocks sat below their last high at each year-end, 1928–2025.", 268,
+    "After 1929: back to even in 8 years. Back for good in 16.",
+    f"S&P 500 with dividends reinvested: how far stocks sat below their last high at each year-end, 1928–2025. Recovered in 1936, fell 35% in 1937, above the 1928 high for good from 1944.", 268,
     ca, 430, 1000, "Aswath Damodaran, NYU Stern; annual data"))
 
 # ---------- B. Every year since 1928 ----------
@@ -47,7 +47,7 @@ cb = save(f, "B")
 near = sum(1 for r in R if 10 <= r < 14); avg = sum(R) / len(R)
 render("B_every_year", page("Sounds Wrong. It's True.", "03",
     f"Stocks averaged +{avg:.0f}% a year. Only {near} of 98 years came close.",
-    "Every calendar year of S&P 500 total returns since 1928, grouped by return. <b style='color:#C08A1E'>Gold</b>: years between +10% and +14%. <b style='color:#B23A2E'>Red</b>: losing years.", 268,
+    "Every calendar year of S&P 500 total returns since 1928, grouped by return. That's the average year; compounded, it's about 10% a year. <b style='color:#C08A1E'>Gold</b>: years between +10% and +14%. <b style='color:#B23A2E'>Red</b>: losing years.", 268,
     cb, 430, 1000, "Aswath Damodaran, NYU Stern"))
 
 # ---------- C. Range of outcomes by holding period ----------

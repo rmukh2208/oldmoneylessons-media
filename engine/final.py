@@ -39,13 +39,13 @@ ax.set_yscale("log"); gline(ax, yb, vb, GOLD, 7); gline(ax, yb, vs, MUTED, 5)
 ax.set_yticks([1e3, 1e4, 1e5, 1e6, 1e7, 1e8]); ax.set_yticklabels(["$1k", "$10k", "$100k", "$1M", "$10M", "$100M"])
 ax.minorticks_off(); ax.set_xlim(1963, 2026); ax.set_ylim(500, 2e8); ax.set_xticks([1965, 1985, 2005, 2025])
 ax.text(2026.5, vb[-1], f"Berkshire\n${vb[-1]/1e6:.0f}M", fontsize=26, fontweight="bold", color=GOLD, va="center", clip_on=False)
-ax.text(2026.5, vs[-1], "S&P 500\n$462k", fontsize=26, fontweight="bold", color=MUTED, va="center", clip_on=False)
-ann_ax(ax, (1974, vb[10]), (1976, 400000), "1974: −49%.\nHe kept going.")
-ann_ax(ax, (1999, vb[35]), (1985, 3.5e7), "1999: −20% as dot-com\nsoared. Called a has-been.", ha="left")
+ax.text(2026.5, vs[-1], f"S&P 500\n${vs[-1]/1e3:,.0f}k", fontsize=26, fontweight="bold", color=MUTED, va="center", clip_on=False)
+ann_ax(ax, (1974, vb[10]), (1979, 2.5e4), "1974: −49%.\nHe kept going.")
+ann_ax(ax, (1999, vb[35]), (1985, 3.5e7), "1999: −20% as dot-com\nsoared. Critics wrote him off.", ha="left")
 c = save(f, "IF01")
 render("IF01_buffett", page(IF, "01",
     f"$1,000 with Warren Buffett in 1965 became ${vb[-1]/1e6:.0f} million.",
-    f"Warren Buffett, 1930–2026. Berkshire Hathaway stock vs. the S&P 500 with dividends, 1965–2025, log scale. He lagged the index in {lag} of 61 years, yet ended up with about 130× as much money.", 268,
+    f"Warren Buffett, 1930–2026. Berkshire Hathaway stock vs. the S&P 500 with dividends, 1965–2025, log scale. He lagged the index in {lag} of 61 years, yet ended up with about {vb[-1]/vs[-1]:.0f}× as much money.", 268,
     c, 440, 1000, "Berkshire Hathaway shareholder letters"))
 
 theme('plum')
@@ -55,8 +55,8 @@ quiz_css = f""".tf{{position:absolute;left:72px;right:72px;top:560px;display:fle
 .swipe{{position:absolute;left:72px;right:72px;top:900px;font-size:32px;font-weight:700}}"""
 quiz = lambda: f"""<div class=tf><div style="border-color:{GREEN};color:{GREEN}">TRUE</div><div style="border-color:{RED};color:{RED}">FALSE</div></div>
 <div class=swipe>Comment your answer, then swipe for the data →</div>"""
-render("SW01_a", page(SW, "01", "True or false: up 50%, then down 50%, puts you back where you started.",
-    "Same size gain, same size loss.", 330, None, 0, 0, "Swipe for the answer", quiz(), quiz_css))
+render("SW01_a", page(SW, "01", "True or false: up 50%, then down 50%, leaves you 25% poorer.",
+    "Same size gain, same size loss.", 330, None, 0, 0, "Simple arithmetic", quiz(), quiz_css))
 sw = [10, 20, 30, 40, 50, 60, 70, 80]
 f = fig(1000, 700); ax = f.add_axes([0.1, 0.12, 0.88, 0.84]); style(ax)
 loss = [s * s / 100 for s in sw]
@@ -66,7 +66,7 @@ for i, (s, l) in enumerate(zip(sw, loss)):
 ax.set_xticks(range(len(sw))); ax.set_xticklabels([f"±{s}%" for s in sw], fontsize=24, fontweight="semibold", color=INK)
 ax.set_yticks([0, 20, 40, 60]); ax.set_yticklabels(["0%", "−20%", "−40%", "−60%"]); ax.set_ylim(0, 72)
 c = save(f, "SW01")
-render("SW01_b", page(SW, "01", "False. You end up 25% poorer.",
+render("SW01_b", page(SW, "01", "True. You end up 25% poorer.",
     "Gain a percentage, then lose the same percentage: here's how far below your starting point you end up. Bigger swings dig deeper holes.", 200,
     c, 380, 1000, "Simple math: $100 × 1.5 × 0.5 = $75",
     f"<div style='position:absolute;left:72px;right:72px;top:1110px;font-size:30px;line-height:1.35'>That's why a 50% loss needs a <b style='color:{RED}'>100% gain</b> to get back to even.</div>"))
@@ -89,14 +89,14 @@ ax.set_yticks([0, 50, 100]); ax.set_yticklabels(["0%", "+50%", "+100%"]); ax.set
 ax.set_xticks([1975, 1985, 1995, 2005, 2015, 2024])
 c = save(f, "HR01")
 render("HR01_housing", page(HR, "01",
-    f"Since 1975, home prices have risen twice as fast as first-time buyers' incomes.",
-    f"After inflation: the median U.S. home price (+{pr[-1]:.0f}%) vs. the median income of households headed by someone under 40 (+{inc[-1]:.0f}%), the typical first-time buyer. A home went from 2.5 years of income to 3.5.", 268,
+    f"Since 1975, home prices have risen about twice as much as young households' incomes.",
+    f"After inflation: the median U.S. home price (+{pr[-1]:.0f}%) vs. the median income of households headed by someone under 40 (+{inc[-1]:.0f}%). A home went from {P[1975][0]/P[1975][1]:.1f} years of income to {P[2024][0]/P[2024][1]:.1f}.", 268,
     c, 450, 1000, "Pew Research Center analysis of Census data"))
 
 theme('plum')
 # ---- SW02 Santa rally (2 slides) ----
 render("SW02_a", page(SW, "02", "True or false: stocks usually rise over the holidays.",
-    "The 'Santa Claus rally': the last 5 trading days of the year plus the first 2 of the next. This year: Dec 24 – Jan 5.", 330, None, 0, 0, "Swipe for the answer", quiz(), quiz_css.replace("top:560px", "top:600px").replace("top:900px", "top:940px")))
+    "The 'Santa Claus rally': the last 5 trading days of the year plus the first 2 of the next. This year: Dec 24 – Jan 5.", 330, None, 0, 0, "Simple arithmetic", quiz(), quiz_css.replace("top:560px", "top:600px").replace("top:900px", "top:940px")))
 f = fig(1000, 380); ax = f.add_axes([0.25, 0.08, 0.62, 0.84]); style(ax, ygrid=False)
 ax.barh([1, 0], [1.3, 0.2], color=[GREEN, MUTED], height=0.56)
 ax.set_yticks([1, 0]); ax.set_yticklabels(["Santa Claus\nrally", "Typical\n7 days"], fontsize=26, fontweight="bold", color=INK)
@@ -124,7 +124,7 @@ def path(rs):
     for r in rs: v.append(v[-1] * (1 + r / 100))
     return v
 yy = list(range(1927, 2026))
-series = [("Stocks", path(R), INK, 7), ("Gold", path(GD), GOLD, 5), ("Bonds", path(TBD), GREEN, 5), ("Real estate", path(RE), "#8FB8FF", 5), ("Cash (T-bills)", path(TB), MUTED, 5)]
+series = [("Stocks", path(R), INK, 7), ("Gold", path(GD), GOLD, 5), ("10-yr Treasuries", path(TBD), GREEN, 5), ("Home prices", path(RE), "#8FB8FF", 5), ("Cash (T-bills)", path(TB), MUTED, 5)]
 f = fig(1000, 800); ax = f.add_axes([0.1, 0.07, 0.62, 0.9]); style(ax); ax.set_yscale("log")
 ends = []
 for n, v, c, w in series:
@@ -136,12 +136,12 @@ for n, val, c in ends:
     lab = f"${val:,.0f}" if val >= 10 else f"${val:.2f}"
     ax.text(2027, y, f"{n}  {lab}", fontsize=24, fontweight="bold", color=c, va="center", clip_on=False)
 ax.set_yticks([1, 10, 100, 1000, 10000]); ax.set_yticklabels(["$1", "$10", "$100", "$1k", "$10k"])
-ax.minorticks_off(); ax.set_xlim(1927, 2026); ax.set_xticks([1930, 1960, 1990, 2025]); ax.set_ylim(0.5, 2.5e4)
+ax.minorticks_off(); ax.set_xlim(1927, 2026); ax.set_xticks([1930, 1960, 1990, 2025]); ax.set_ylim(0.25, 2.5e4)
 c = save(f, "LV03")
 sv = path(R)[-1]; gv = path(GD)[-1]
 render("LV03_asset_classes", page(LV, "03",
     f"$1 invested in 1928. Stocks made it ${sv:,.0f}. Gold made it ${gv:,.0f}.",
-    "Growth of $1 with income reinvested, 1928–2025, before taxes. Over the same years, prices rose about 19×, so cash barely kept up. Log scale: each gridline is 10× the one below.", 268,
+    "Growth of $1, any income reinvested, 1928–2025. Prices rose about 19× over the same years. Home prices exclude rent; gold's price was fixed until the early 1970s. Log scale.", 268,
     c, 440, 1000, "Aswath Damodaran, NYU Stern"))
 
 theme('oxblood')

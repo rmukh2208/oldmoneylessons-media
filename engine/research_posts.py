@@ -47,9 +47,9 @@ ax.set_xlim(1925, 2028); ax.set_ylim(-0.75, 3.85); ax.set_yticks([])
 ax.set_xticks([1930, 1950, 1970, 1990, 2010]); ax.grid(axis="x", color=GRID, lw=2); ax.set_axisbelow(True)
 c = save(f, "LV04")
 render("LV04_safe_streaks", page(LV, "04",
-    "After inflation, the “safe” assets had the longest losing streaks.",
+    "After inflation, the “safe” assets spent the longest stretches underwater.",
     "The longest each asset went being worth less, after inflation, than at an earlier peak, 1928–2025.", 0,
-    c, 400, 1000, "Damodaran, NYU Stern; BLS CPI. *Gold measured from 1975, after the dollar's gold peg ended",
+    c, 400, 1000, "Damodaran, NYU Stern; BLS CPI. *Gold from 1975, once Americans could own it again",
     f"<div style='position:absolute;left:72px;right:72px;top:1080px;font-size:30px;line-height:1.35;border-left:6px solid {GOLD};padding-left:24px'>Cash peaked in real terms in 2008 and <b>still hasn't recovered</b>. “Safe” means smaller dips, not keeping up with prices.</div>"))
 
 # ================= LV05 same habit, 5x difference =================
