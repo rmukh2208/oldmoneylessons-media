@@ -21,6 +21,30 @@ Grow a faceless Instagram page (plus other platforms and a newsletter) that blen
 - Clarity matters most: every post must make sense to a first-time reader in 3 seconds. Define jargon in plain words ("60% stocks and 40% bonds", not "60/40"; "households headed by someone under 40", not "young families"). Prefer a concrete side-by-side (1981 vs 2024 with dollars) over an abstract ratio line. Set up a myth in the headline, then bust it.
 - Never publish two posts that make the same point with different numbers.
 
+## Formats (Dec 2026 strategy update)
+- CAROUSELS ARE THE DEFAULT for research posts: 3-5 slides. Slide 1 = hook with one giant number and "Swipe →" (no chart); slide 2 = the main chart; slide 3 = the twist or second chart; last slide = the one-line lesson plus "Save this" and "Follow" cards. Template: engine/carousel.py. Number slides "No. XX · 1/4". Captions say "Swipe →" near the top.
+- REELS: at least 1 per week. A 10-15 second 1080x1920 MP4 where the line draws itself and the number counts up, ending on the punchline and "Follow for a chart from market history every day". Template: engine/reel.py (matplotlib + ffmpeg, -preset veryfast). Host under reels/ and post via Buffer as instagram type "reel" with shouldShareToFeed true. Reels are silent; tell the owner which ones would benefit from adding a trending sound in the app.
+- QUIZ every week: a 2-slide Sounds Wrong true-or-false (question slide, answer slide).
+- Single-image posts are fine for news posts and simple comparisons.
+
+## Content rules that grow the page
+- Lead with a myth people believe, then bust it with data.
+- Make it personal: "find your birth year", "what did your house cost in hours of work", "where would you have sold".
+- One giant number per image: it must read at phone size in the feed.
+- Tie to the calendar: CPI and jobs-report days, Fed meetings, earnings season, crash anniversaries (Oct 19 1987, Sept 29 2008, Oct 29 1929, Mar 2020), tax season, year-end.
+- Recurring series to build: "Rates, explained" (mortgages, bonds, the Fed, the 30-year fixed) in the same history-and-data style. Purely educational: never about any firm, trading book or current trade.
+- Captions ask one specific question ("Which year were you born in?") to drive comments in the first hour.
+- Keep the profile grid looking curated: consistent covers per series.
+
+## Growth tactics (recommend to the owner; never do engagement automatically)
+- Pin the 3 best-performing posts to the profile (owner does this in the app).
+- Collab posts with similar-sized history or finance pages once there is traction (owner approves each pitch).
+- Pinterest and Threads as extra Buffer channels (owner decides; costs about $6 per channel per month).
+- Newsletter link in bio and a "Comment CHART" keyword DM once beehiiv and ManyChat are set up.
+
+## Measurement
+Rank posts by saves + shares per 1,000 reach (not likes). Report the top and bottom post each week with a one-line reason, and compare formats (carousel vs single vs Reel vs quiz).
+
 ## Visual system (engine/ in this repo)
 Copy engine/*.py to /home/claude/v2/ and run from there (paths are hardcoded). omlib.py has THEMES, page(), render(), gline(), fig(), style(), save(). 1080x1350, Playwright with /usr/bin/google-chrome --no-sandbox. Fonts: Lora 700 headlines, Anton big numbers, Inter body; text at least 24px, footer 22px.
 Series and themes:
@@ -59,7 +83,10 @@ Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treas
 ## Experiment log
 | Week | Test | Result | Keep? |
 |---|---|---|---|
-| Dec 7-14 | Launch week, icon style (v2) | pending | |
+| Dec 5 | Newton bubble, icon style, posted manually | pending | |
+| Dec 6-12 | Dark chart style, single images (Buffett, 50/50 quiz, every year, housing, 1929, asset classes, safe streaks) | pending | |
+| Dec 13 | First carousel (10 best years, 4 slides) | pending | |
+| next | First Reel (10 best years animation, reels/2026-12_bestyears.mp4): post it at least a week after the Dec 13 carousel | pending | |
 
 ## Performance by series and time slot
 (fill in from metrics)
