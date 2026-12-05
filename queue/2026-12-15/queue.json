@@ -12,7 +12,7 @@
    "facts": "Berkshire vs S&P 500 with dividends 1965-2025: $61M vs $462k; lagged the index in 21 of 61 years. Buffett died Dec 1, 2026 at 96: frame as a tribute.",
    "source": "Berkshire Hathaway shareholder letters",
    "buffer_id": "6b1478b01835e1e9e9e547ef",
-   "when_et": "2026-12-07 2pm"
+   "when_et": "2026-12-06 6pm"
   },
   {
    "id": "SW01",
@@ -26,7 +26,7 @@
    "facts": "Quiz slide then answer slide. A 50% loss needs a 100% gain to recover. Ask readers to comment True/False before swiping.",
    "source": "Arithmetic",
    "buffer_id": "6b1478b08f3fff7d7289715d",
-   "when_et": "2026-12-08 7pm"
+   "when_et": "2026-12-07 7pm"
   },
   {
    "id": "LV01",
@@ -39,7 +39,7 @@
    "facts": "Every S&P 500 calendar year 1928-2025 grouped by return. Losing years in red.",
    "source": "Damodaran, NYU Stern",
    "buffer_id": "6b1478b01c202fc1dc215c4c",
-   "when_et": "2026-12-09 12pm"
+   "when_et": "2026-12-08 12pm"
   },
   {
    "id": "HR01",
@@ -52,7 +52,7 @@
    "facts": "After inflation: median home price +127%, median income of under-40 households +60%. Price-to-income 2.5 to 3.5; 3.6 at the 2006 peak.",
    "source": "Pew Research Center analysis of Census data",
    "buffer_id": "6b1478b08f3fff7d728971b0",
-   "when_et": "2026-12-10 9am"
+   "when_et": "2026-12-09 9am"
   },
   {
    "id": "LV02",
@@ -65,7 +65,7 @@
    "facts": "Total return back above the 1928 high in 1936. The 25-year figure is the price index alone.",
    "source": "Damodaran, NYU Stern",
    "buffer_id": "6b1478b11835e1e9e9e54849",
-   "when_et": "2026-12-11 11am"
+   "when_et": "2026-12-10 11am"
   },
   {
    "id": "LV03",
@@ -78,7 +78,7 @@
    "facts": "Bonds $77, real estate $56, cash $26; prices rose about 19x over the same period.",
    "source": "Damodaran, NYU Stern",
    "buffer_id": "6b1478b1b4760ec00e14f15f",
-   "when_et": "2026-12-12 10am"
+   "when_et": "2026-12-11 2pm"
   },
   {
    "id": "LV04",
@@ -91,7 +91,7 @@
    "facts": "Longest spells below a prior real peak: stocks 14 yrs (1999-2013), gold 31 (1980-2011), 10-yr Treasuries 51 (1940-1991), T-bills 64 (1933-1997). Cash still below its 2008 real peak. Original analysis.",
    "source": "Damodaran, NYU Stern; BLS CPI",
    "buffer_id": "6b1478b11835e1e9e9e548b0",
-   "when_et": "2026-12-13 6pm"
+   "when_et": "2026-12-12 10am"
   },
   {
    "id": "SW02",
@@ -104,7 +104,7 @@
    "facts": "Original analysis. Best years: 1928, 1933, 1935, 1945, 1954, 1955, 1958, 1975, 1995, 1997.",
    "source": "Damodaran, NYU Stern",
    "buffer_id": "6b1478b18f3fff7d728971e4",
-   "when_et": "2026-12-14 8pm"
+   "when_et": "2026-12-13 6pm"
   },
   {
    "id": "SW03",
