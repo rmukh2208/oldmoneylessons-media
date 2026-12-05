@@ -14,6 +14,9 @@ Grow a faceless Instagram page (plus other platforms and a newsletter) that blen
 - No movie stills, logos, copyrighted characters, photos of real people, or photorealistic AI images. Instagram AI label not needed for code-drawn charts (isAiGenerated false).
 - Never copy other creators' or Reddit posts. Reddit and other pages are for spotting topics only.
 
+## The owner's standard (Dec 5, 2026): applies to every post, every week
+Every post must meet the level of the Dec 2026 carousel and Reel samples (posts/2026-12-13-carousel, reels/2026-12_bestyears.mp4): rich dark visuals with thick lines and giant numbers; multiple slides where the story has more than one beat; Reels every week; high-quality real data; content that is genuinely interesting and surprising; a mix of current events and history. No filler posts to hit the count: if a post isn't at this level, rebuild it or replace it. If a week can't reach 7 posts at this standard, post fewer and say so in the report.
+
 ## Quality control: 6 rounds before anything reaches the owner
 Errors caught on Dec 5 show why: a caption said today's price-to-income ratio was above the 2006 peak (3.5 vs 3.6: false); a caption called 1953 (-1%) a "terrible" year; a carousel chart paired 1928 with 2025's return because of a list wraparound (R[i-1] with i = 0). Each round below is a separate pass, written down, not a glance.
 1. DATA RECHECK. Recompute every number on the image and in the caption with a separate, fresh script that reads the raw series (not the build script's variables). Assert each one matches. Check edge cases: first and last years, index wraparound, units (nominal vs after inflation), date ranges.
