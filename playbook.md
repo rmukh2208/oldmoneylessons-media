@@ -14,6 +14,16 @@ Grow a faceless Instagram page (plus other platforms and a newsletter) that blen
 - No movie stills, logos, copyrighted characters, photos of real people, or photorealistic AI images. Instagram AI label not needed for code-drawn charts (isAiGenerated false).
 - Never copy other creators' or Reddit posts. Reddit and other pages are for spotting topics only.
 
+## Quality control: 6 rounds before anything reaches the owner
+Errors caught on Dec 5 show why: a caption said today's price-to-income ratio was above the 2006 peak (3.5 vs 3.6: false); a caption called 1953 (-1%) a "terrible" year; a carousel chart paired 1928 with 2025's return because of a list wraparound (R[i-1] with i = 0). Each round below is a separate pass, written down, not a glance.
+1. DATA RECHECK. Recompute every number on the image and in the caption with a separate, fresh script that reads the raw series (not the build script's variables). Assert each one matches. Check edge cases: first and last years, index wraparound, units (nominal vs after inflation), date ranges.
+2. CLAIM AUDIT. List every factual sentence in the image text and caption. For each, write the evidence (number, source, computation). Comparatives and quantifiers ("most", "never", "higher than", "twice", "every", "terrible") must be checked literally. Soften or cut anything not fully supported.
+3. VISUAL CHECK. Read each PNG at full size and at a third of size; for Reels, extract frames at 0s, middle and end. Look for overlaps, clipping, unreadable text, labels that don't match the data, and anything an axis or legend misstates.
+4. CLARITY CHECK. Read as a first-time follower: is the point clear in 3 seconds? Any jargon? Does the headline match the chart?
+5. INDEPENDENT REVIEW. Hand the final images, captions and raw data to a fresh reviewer that has not seen the work (a subagent with no prior context). Ask it to find factual errors, misleading framings, overclaims, typos and compliance problems. Fix everything it finds, then rerun rounds 1-3 on what changed.
+6. COMPLIANCE AND CONSISTENCY. No advice, picks or forecasts; the education line is present; sources on every image; no personal details anywhere in the repo; no two posts this week or last making the same point; series numbering correct; dates and times correct in Buffer.
+Log every error caught, and the round that caught it, in the Error log at the bottom. Report the count to the owner each week.
+
 ## What the audience has liked (owner feedback, Dec 2026)
 - Chart-first, data-heavy posts from real data. Original analysis beats borrowed stats. Decorative icon posts read as "generic AI slop".
 - Dark rich themes, thick glowing lines. White or cream backgrounds and thin lines look ugly.
@@ -90,3 +100,11 @@ Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treas
 
 ## Performance by series and time slot
 (fill in from metrics)
+
+## Error log
+| Date | Post | Error | Caught in |
+|---|---|---|---|
+| Dec 5 | Housing caption | Said ratio is above the 2006 peak (3.5 vs 3.6) | Claim audit |
+| Dec 5 | Best years caption | Called 1953 (-1%) a terrible year | Claim audit |
+| Dec 5 | Best years carousel slide 3 | 1928 paired with 2025's return (index wraparound) | Data recheck |
+| Dec 5 | Average-year post | Duplicated the every-year post with a different count (7 vs 6) | Consistency |
