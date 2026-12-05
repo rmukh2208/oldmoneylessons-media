@@ -111,3 +111,17 @@ Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treas
 | Dec 5 | Best years caption | Called 1953 (-1%) a terrible year | Claim audit |
 | Dec 5 | Best years carousel slide 3 | 1928 paired with 2025's return (index wraparound) | Data recheck |
 | Dec 5 | Average-year post | Duplicated the every-year post with a different count (7 vs 6) | Consistency |
+| Dec 5 | Buffett chart and caption | S&P comparison typed as $462k; data says $455k | Data recheck |
+| Dec 5 | Buffett slide 3 | "Losing years were mostly small": only 8 of 21 within 10 points | Claim audit |
+| Dec 5 | 1929 chart | Dot-com drop labeled -38%; data says -37.4% (hardcoded label) | Data recheck |
+| Dec 5 | 50/50 slide 3 | Gain needed typed as 186%; data says 184% | Data recheck |
+| Dec 5 | 50/50 quiz | "Sounds Wrong. It's True." banner on a quiz whose answer was "False" | Independent review |
+| Dec 5 | 1929 post | "25 years vs 8" compared a Sept-1929 price-only figure with year-end-1928 total return | Independent review |
+| Dec 5 | 1929 slide 3 | "Every 30%+ crash" left out intra-year crashes (1987, 2020); now "year-end drop" | Independent review |
+| Dec 5 | Asset classes slide 3 | "After inflation the gap is wider": false, inflation scales every asset equally | Independent review |
+| Dec 5 | Asset classes | "Cash doesn't protect from inflation" contradicted the data (T-bills $1.37 real) | Independent review |
+| Dec 5 | Housing | "First-time buyers" when data is all under-40 households; ratio ignores rates and home size | Independent review |
+| Dec 5 | Every-year post | 12% arithmetic average shown without the ~10% compounded rate | Independent review |
+| Dec 5 | 1929 slide 3 | "Took years, not decades" contradicted the post's own 16-year figure | Visual/claim re-read |
+
+Lessons: never type a number into a label or caption; compute it. Compare like with like (same start point, same measure). Check every "after inflation" and "every/all" claim literally.
