@@ -45,6 +45,6 @@ def up(t):
     nJ.set_text(f"{len(PJ)-1} years" if doneJ else f"Year {len(jj)-1}"); nM.set_text(f"{len(PM)-1} years" if doneM else f"Year {len(mm)-1}")
     end = t >= 9.6
     e1.set_text(f"Every start year from 1928 to {Y0} ({len(starts)} of them):" if end else "")
-    e2.set_text((f"Jay took {min(yJ)}-{max(yJ)} years (typical {medJ:.0f}). Maya took {min(yM)}-{max(yM)} (typical {medM:.0f}).\n"
+    e2.set_text((f"Jay took {min(yJ)} to {max(yJ)} years (typical {medJ:.0f}). Maya took {min(yM)} to {max(yM)} (typical {medM:.0f}).\n"
                  f"Maya's luckiest start was slower than Jay's unluckiest.") if t >= 10.4 else "")
 reelkit.save(f, card, BG, up, "REEL_FM02", T=16, card_at=14.0, seed=6)
