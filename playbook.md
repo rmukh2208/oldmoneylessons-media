@@ -239,7 +239,7 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 
 ## Daily idea lab (owner, Dec 6: "keep pushing and exploring new ideas daily")
 A scheduled task runs every day at 5:53pm ET. It researches one new idea, builds it as a finished draft with all 6 quality-control rounds, and saves it to queue/daily/ (queue.json, status "ready"). It never touches Buffer.
-Rotation: Mon FIRE, Tested · Thu The Mix · Tue History Rhymes or Rates, Explained (this week's news) · Wed The Long View or Sounds Wrong · Fri Investor Files or Money at the Movies · weekends wildcard.
+Rotation: Mon FIRE · Tue News vs. History or Interest Rates · Wed Market History or True or False · Thu Asset Allocation · Fri Famous Investors or Money at the Movies · Sat Population Trends · Sun Economic Signals (research and drafts only until the owner says go; check FRED releases that week for indicators at historical extremes or turning points). Also every day: if a FRED indicator released today hits a record or crosses a historical threshold, add it to the Economic Signals list.
 The weekly growth manager plans each week from the best "ready" items in queue/daily first, marks them used, and keeps the alternating Reel/carousel rhythm.
 
 ## The Mix research queue
