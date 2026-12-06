@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "id": "PT01",
+  "date_built": "2026-12-06",
+  "series": "Population Trends",
+  "format": "reel",
+  "status": "ready",
+  "file": "queue/population-trends/2026-12-PT01_65plus_vs_kids.mp4",
+  "point": "In 2024, Americans 65+ outnumbered kids under 15 for the first time in World Bank data back to 1960 (17.9% vs 17.3%).",
+  "qc": "6 rounds passed Dec 6",
+  "needs_caption": true
+ }
+]
