@@ -14,7 +14,9 @@ GRIDC = "#2A2F48"
 FPS = 30
 # Instagram Reels safe zone (1080x1920): keep text and data inside x 0.065-0.86, y 0.245-0.88
 SAFE_TOP, SAFE_BOTTOM, SAFE_RIGHT = 0.88, 0.245, 0.86
+from omlib import plain_series
 def setup(theme, series, title, source):
+    series = plain_series(series)
     BG = THEMES[theme]
     f = plt.figure(figsize=(1080 / 72, 1920 / 72), dpi=72, facecolor=BG)
     f.patches.append(Rectangle((0.022, 0.013), 0.956, 0.974, transform=f.transFigure, fill=False, ec=GOLD, lw=3, alpha=.6))

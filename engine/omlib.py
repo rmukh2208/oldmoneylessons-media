@@ -71,11 +71,18 @@ h1 em{{font-style:italic;color:{GOLD}}}
 .foot b{{color:{INK}}}"""
 
 css_ = None
+SERIES_RENAME = {"The Long View": "Market History", "Investor Files": "Famous Investors", "History Rhymes": "News vs. History",
+                 "Sounds Wrong. It's True.": "True or False", "FIRE, Tested": "Early Retirement (FIRE)", "Freedom Math": "Early Retirement (FIRE)",
+                 "The Mix": "Asset Allocation", "Rates, Explained": "Interest Rates"}
+def plain_series(s):
+    """Owner rule (Dec 6): print only plain series labels."""
+    for a, b in SERIES_RENAME.items(): s = s.replace(a, b)
+    return s
 def page(series, num, headline, dek, dek_top, chart_png, chart_top, chart_w, source, extra="", css=""):
     img = f'<img class=chart src="{chart_png.name}" style="top:{chart_top}px;width:{chart_w}px">' if chart_png else ""
     return f"""<!doctype html><html><head><meta charset=utf-8><style>{css_()}{css}</style></head><body>
 <div class=frame></div><div class=frame2></div><span class=orn style="left:19px;top:13px">✦</span><span class=orn style="right:19px;top:13px">✦</span><span class=orn style="left:19px;bottom:13px">✦</span><span class=orn style="right:19px;bottom:13px">✦</span>
-<div class=tag><span>✦ {series}</span><b>No. {num}</b></div>
+<div class=tag><span>✦ {plain_series(series)}</span><b>No. {num}</b></div>
 <div class=head><h1>{headline}</h1><div class=dek>{dek}</div></div>
 {img}{extra}
 <div class=foot><span>Source: {source}</span><div class=seal>{HOURGLASS}<i>Old Money Lessons</i></div></div>{GRAIN}</body></html>"""
