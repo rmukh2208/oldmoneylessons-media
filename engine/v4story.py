@@ -11,4 +11,4 @@ def line(coin_html, text, right=False):
     t = f"<div style='flex:1;font-size:38px;line-height:1.34;font-weight:500'>{text}</div>"
     return f"<div style='display:flex;align-items:center;gap:36px'>{t + coin_html if right else coin_html + t}</div>"
 def hero(label, value, color, size=150):
-    return f"<div><div style='font-size:26px;font-weight:800;letter-spacing:.2em;color:{MUTED}'>{label}</div><div style='font-family:Anton;font-size:{size}px;line-height:1;color:{color}'>{value}</div></div>"
+    return f"<div><div style='font-size:26px;font-weight:800;letter-spacing:.2em;color:{color}'>{label}</div><div style='font-family:Anton;font-size:{size}px;line-height:1;color:{color}'>{value}</div></div>"

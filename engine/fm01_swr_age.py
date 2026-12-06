@@ -32,6 +32,7 @@ ax.bar(xs, [r['worst'] * 100 for r in T], color=[C2 if r['age'] == 35 else (C1 i
 for i, r in enumerate(T): ax.text(i, r['worst'] * 100 - 0.1, f"{r['worst']*100:.1f}%", ha="center", va="top", fontsize=30, fontweight="bold", color=DARK)
 ax.axhline(4, color=RED, lw=2.5, ls=(0, (6, 4))); ax.text(-0.45, 4.07, "The \"4% rule\"", color=RED, fontsize=24, fontweight="bold", va="bottom")
 ax.set_ylim(0, 4.75); ax.set_yticks([]); ax.set_xticks(xs); ax.set_xticklabels([f"Retire\nat {r['age']}" for r in T], fontsize=24, fontweight="bold", color=INK)
+for tl, r in zip(ax.get_xticklabels(), T): tl.set_color(C2 if r['age'] == 35 else (C1 if r['age'] == 65 else INK))
 c = save(f, "FM01c2")
 render("FM01_2", page(FM, "01 · 2/4", "The worst-case safe rate <em>barely moves</em> with retirement age.",
  "Safe withdrawal rate: the most you could take out in year one, then raise with inflation, without running out by 95. Worst start year since 1928.", 0,
@@ -45,6 +46,7 @@ pct = [(r['n'] - r['ok4']) / r['n'] * 100 for r in T]
 ax.barh(ys, pct, color=[RED if r['age'] < 55 else "#3E7470" for r in T], height=0.66, zorder=3)
 for y, r, p in zip(ys, T, pct): ax.text(p + 0.8, y, f"{p:.0f}%  ({r['n'] - r['ok4']} of {r['n']})", va="center", fontsize=24, fontweight="bold", color=INK)
 ax.set_xlim(0, 32); ax.set_xticks([]); ax.set_yticks(ys); ax.set_yticklabels([f"Retire at {r['age']}" for r in T], fontsize=24, fontweight="bold", color=INK)
+for tl, r in zip(ax.get_yticklabels(), T): tl.set_color(C2 if r['age'] == 35 else (C1 if r['age'] == 65 else INK))
 ax.spines["bottom"].set_visible(False)
 c = save(f, "FM01c3")
 render("FM01_3", page(FM, "01 · 3/4", "Retire at 50 or younger, and 4% ran out in <em>about 1 in 5</em> start years.",

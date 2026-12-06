@@ -53,6 +53,14 @@ Our identity is a vintage financial document, deliberately unlike flat-navy page
 - Caption sign-off before the disclaimer: "⌛ Old Money Lessons: market history, one chart a day."
 - Template: engine/v4story.py (story layout); example samples/V4_SAMPLE_1.png. engine/v3lib.py is retired.
 
+## Color key rule (owner, Dec 6): instantly understandable, every post
+Whenever a post compares two or more things (U.S. vs international, stocks vs bonds, two people, two ages), each one gets ONE color and every word that names it wears that color:
+- the label above or below a big number (v4story.hero now does this automatically),
+- headline words that name it (<span style='color:...'>), and key words in callouts,
+- chart lines are named AT THEIR ENDS in their color (no separate legend to decode); bars that matter get a colored name label; tick labels for highlighted bars take the bar's color,
+- in Reels, counter labels are colored, moving labels ride the line tips, and payoff lines are colored by the thing they describe.
+Gray is only for neutral context (sources, assumptions, axis numbers). QC round 4 (clarity) must check: can someone tell which color is which within 1 second, with no legend?
+
 ## Simplicity rules (owner, Dec 5): make each point simply and effectively
 - ONE point per post. If it needs a paragraph to explain, split it or cut it.
 - Few words, big text: story text at least 36px, at most about 25 words per text block, numbers highlighted in color.

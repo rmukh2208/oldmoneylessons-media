@@ -38,7 +38,7 @@ assert round(-mdd[4])==32 and round(-mdd[5])==32 and max(mdd) in (mdd[4],mdd[5])
 print(dict(dS=dS, dB=dB, mdd=[round(m, 1) for m in mdd], best=best_w, inner_ok=inner_ok, cagr={k: round(v, 2) for k, v in cg.items()}))
 assert inner_ok
 # ---- slide 1
-render("MX01_1", page(MX, "01 · 1/4", "After inflation, “safe” bonds fell <em>just as far as stocks.</em>", "", 0, None, 0, 0, SRC,
+render("MX01_1", page(MX, "01 · 1/4", f"After inflation, <span style='color:{BLUE}'>“safe” bonds</span> fell just as far as <span style='color:{GOLD}'>stocks.</span>", "", 0, None, 0, 0, SRC,
 f"""<div style='position:absolute;left:72px;right:72px;top:420px'>
 <div style='font-size:30px;font-weight:700;color:{DEK}'>Biggest drop from a peak, after inflation (year-end values):</div>
 <div style='display:flex;gap:70px;margin-top:26px'><div style='width:400px'>{hero('ALL STOCKS', f"{dS[0]:.0f}%".replace('-', '−'), GOLD, 170)}</div>{hero('ALL BONDS', f"{dB[0]:.0f}%".replace('-', '−'), BLUE, 170)}</div>
@@ -55,20 +55,22 @@ ax.set_ylim(-60, 3); ax.set_xlim(1927, 2026); ax.set_yticks([0, -20, -40, -60]);
 ax.set_xticks([1930, 1950, 1970, 1990, 2010])
 ax.text(1934.5, -50, "Stocks", color=GOLD, fontsize=26, fontweight="bold"); ax.text(1958, -46, "Bonds", color=BLUE, fontsize=26, fontweight="bold")
 c = save(f, "MX01c2")
-render("MX01_2", page(MX, "01 · 2/4", f"Bonds took <em>{dB[3]-dB[1]} years</em> to get back to their {dB[1]} peak.",
+render("MX01_2", page(MX, "01 · 2/4", f"<span style='color:{BLUE}'>Bonds</span> took <em>{dB[3]-dB[1]} years</em> to get back to their {dB[1]} peak.",
  "How far each was below its own previous high, after inflation.", 0, c, 360, 1000, SRC,
  callout(f"Stocks fell {-dS[0]:.0f}% from {dS[1]} to {dS[2]} and were back by {dS[3]}, though they slipped below again in 1937 and 1940–43. Bonds fell {-dB[0]:.0f}% from {dB[1]} to {dB[2]} as inflation outran their returns, and weren't back until {dB[3]}.", 950) + sfoot(1188)))
 # ---- slide 3: max drawdown by mix
 f = fig(1000, 600); ax = f.add_axes([0.02, 0.16, 0.96, 0.78]); style(ax, ygrid=False)
 cols = [BLUE if w == 0 else (GOLD if w == 1 else (GREEN if w in (0.4, 0.5) else "#5A544C")) for w in mixes]
 ax.bar(range(11), [-m for m in mdd], color=cols, width=0.7, zorder=3)
-for i, m in enumerate(mdd): ax.text(i, -m + 1.2, f"−{-m:.0f}%", ha="center", va="bottom", fontsize=22, fontweight="bold", color=INK)
-ax.set_ylim(0, 66); ax.set_yticks([]); ax.set_xticks(range(11)); ax.set_xticklabels([f"{int(w*100)}%" for w in mixes], fontsize=22, fontweight="bold", color=INK)
+for i, m in enumerate(mdd): ax.text(i, -m + 1.2, f"−{-m:.0f}%", ha="center", va="bottom", fontsize=22, fontweight="bold", color=cols[i] if i in (0, 10) else INK)
+ax.text(0, -mdd[0] + 6, "All\nbonds", ha="center", va="bottom", fontsize=24, fontweight="bold", color=BLUE); ax.text(10, -mdd[10] + 6, "All\nstocks", ha="center", va="bottom", fontsize=24, fontweight="bold", color=GOLD)
+ax.set_ylim(0, 80); ax.set_yticks([]); ax.set_xticks(range(11)); ax.set_xticklabels([f"{int(w*100)}%" for w in mixes], fontsize=22, fontweight="bold", color=INK)
+for tl, w in zip(ax.get_xticklabels(), mixes): tl.set_color(BLUE if w == 0 else (GOLD if w == 1 else (GREEN if w in (0.4, 0.5) else INK)))
 ax.set_xlabel("Share in stocks (rest in 10-year Treasuries)", fontsize=24, color=MUTED, labelpad=12)
 c = save(f, "MX01c3")
 render("MX01_3", page(MX, "01 · 3/4", "Every mix fell <em>less than either one alone.</em>",
  "Biggest drop from a peak, after inflation, for each stock and bond mix.", 0, c, 360, 1000, SRC,
- callout(f"Every mix from 10% to 90% stocks had a smaller worst drop than all stocks or all bonds. The smallest, about −32%, came at 40% to 50% stocks.", 1010) + sfoot(1188)))
+ callout(f"Every mix from 10% to 90% stocks had a smaller worst drop than <b style='color:{GOLD}'>all stocks</b> or <b style='color:{BLUE}'>all bonds</b>. The smallest, <b style='color:{GREEN}'>about −32%</b>, came at 40% to 50% stocks.", 1010) + sfoot(1188)))
 # ---- slide 4: lesson
 render("MX01_4", page(MX, "01 · 4/4", "The lesson", "", 0, None, 0, 0, SRC + ". Educational only, not financial advice. Past returns don't guarantee future results",
 f"""<div style='position:absolute;left:72px;right:72px;top:320px;font-family:Lora;font-weight:700;font-size:60px;line-height:1.16'>Stocks can crash in a few years. <span style='color:{BLUE}'>Bonds can lose to inflation for decades.</span> <span style='color:{GOLD}'>Together, they fell less.</span></div>

@@ -40,7 +40,7 @@ print(dict(beat=beat, N=N, cU=round(cU, 2), cI=round(cI, 2), pre=(round(pre_U, 2
 assert abs(pre_I - pre_U) < 0.2 and post_U > post_I
 pct = lambda x: f"{x:.1f}%"
 # ---- slide 1
-render("MX02_1", page(MX, "02 · 1/4", f"For 41 years, U.S. and international stocks <em>were roughly tied.</em>", "", 0, None, 0, 0, SRC,
+render("MX02_1", page(MX, "02 · 1/4", f"For 41 years, <span style='color:{GOLD}'>U.S.</span> and <span style='color:{BLUE}'>international</span> stocks <em>were roughly tied.</em>", "", 0, None, 0, 0, SRC,
 f"""<div style='position:absolute;left:72px;right:72px;top:400px'>
 <div style='font-size:30px;font-weight:700;color:{DEK}'>Compounded yearly return, {Y0}–2010:</div>
 <div style='display:flex;gap:80px;margin-top:20px'>{hero('U.S.', pct(pre_U), GOLD, 150)}{hero('INTERNATIONAL', pct(pre_I), BLUE, 150)}</div>
@@ -60,7 +60,7 @@ ax.text(2.6, 24.5, "U.S.", color=GOLD, fontsize=26, fontweight="bold"); ax.text(
 c = save(f, "MX02c2")
 render("MX02_2", page(MX, "02 · 2/4", "Neither side <em>led every decade.</em>",
  "Compounded yearly return in each decade, with dividends, in U.S. dollars. 2020–25 is six years.", 0, c, 360, 1000, SRC,
- callout(f"International stocks led in the {', '.join(intl_led[:-1])} and {intl_led[-1]}. The U.S. led in the 1990s, 2010s and 2020–25.", 1010)))
+ callout(f"<b style='color:{BLUE}'>International</b> led in the {', '.join(intl_led[:-1])} and {intl_led[-1]}. <b style='color:{GOLD}'>The U.S.</b> led in the 1990s, 2010s and 2020–25.", 1010)))
 # ---- slide 3: growth of $1, log
 f = fig(1000, 600); ax = f.add_axes([0.11, 0.09, 0.76, 0.86]); style(ax)
 X = list(range(Y0 - 1, Y0 + N))
@@ -71,13 +71,13 @@ ax.text(2026.5, pU[-1], f"U.S.\n${pU[-1]:.0f}", color=GOLD, fontsize=26, fontwei
 ax.text(2026.5, pI[-1], f"Intl.\n${pI[-1]:.0f}", color=BLUE, fontsize=26, fontweight="bold", ha="left", va="center", clip_on=False)
 ax.text(Y0 + 0.5, 300, "Log scale", color=MUTED, fontsize=22)
 c = save(f, "MX02c3")
-render("MX02_3", page(MX, "02 · 3/4", f"International was ahead <em>in {lead_I} of the first {k10} years.</em>",
+render("MX02_3", page(MX, "02 · 3/4", f"<span style='color:{BLUE}'>International</span> was ahead <em>in {lead_I} of the first {k10} years.</em>",
  f"Growth of $1 invested at the start of {Y0} (year-end values), with dividends, in U.S. dollars.", 0, c, 360, 1000, SRC,
- callout(f"Year-end values, {Y0}–2010: international was ahead in {lead_I} of {k10} years. The U.S. has been ahead every year since {us_for_good} and finished 2025 at ${pU[-1]:.0f} vs ${pI[-1]:.0f}.", 1010)))
+ callout(f"Year-end values, {Y0}–2010: <b style='color:{BLUE}'>international</b> was ahead in {lead_I} of {k10} years. <b style='color:{GOLD}'>The U.S.</b> has been ahead every year since {us_for_good} and finished 2025 at <b style='color:{GOLD}'>${pU[-1]:.0f}</b> vs <b style='color:{BLUE}'>${pI[-1]:.0f}</b>.", 1010)))
 # ---- slide 4: lesson
 render("MX02_4", page(MX, "02 · 4/4", "The takeaway", "", 0, None, 0, 0, SRC + ". Educational only, not financial advice",
 f"""<div style='position:absolute;left:72px;right:72px;top:320px;font-family:Lora;font-weight:700;font-size:60px;line-height:1.16'>The U.S. lead is <span style='color:{GOLD}'>mostly a post-2010 story.</span> Through 2010, <span style='color:{BLUE}'>the two were roughly even.</span></div>
-<div style='position:absolute;left:72px;right:72px;top:700px;font-size:32px;line-height:1.4;color:{DEK}'>Over the full {N} years: {pct(cU)} a year for the U.S., {pct(cI)} for international. International beat the U.S. in {beat} of the {N} single years, and which one was ahead overall changed {changes} times.</div>
+<div style='position:absolute;left:72px;right:72px;top:700px;font-size:32px;line-height:1.4;color:{DEK}'>Over the full {N} years: <b style='color:{GOLD}'>{pct(cU)} a year for the U.S.</b>, <b style='color:{BLUE}'>{pct(cI)} for international</b>. International beat the U.S. in {beat} of the {N} single years, and which one was ahead overall changed {changes} times.</div>
 <div style='position:absolute;left:72px;right:72px;top:880px;display:flex;gap:28px'>
 <div style='flex:1;border:3px solid {GOLD};border-radius:20px;padding:26px;font-size:32px;font-weight:800'>📌 Save this<div style='font-size:24px;font-weight:500;color:{DEK};margin-top:8px'>for reference</div></div>
 <div style='flex:1;border:3px solid {INK};border-radius:20px;padding:26px;font-size:32px;font-weight:800'>➕ Follow<div style='font-size:24px;font-weight:500;color:{DEK};margin-top:8px'>a century of stocks, bonds and cash, tested</div></div></div>
