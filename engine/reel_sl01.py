@@ -22,16 +22,16 @@ SC, LC = GOLD, BLUE
 km = lambda v: f"${v/1e6:.2f}M" if v >= 1e6 else f"${v/1e3:,.0f}K"
 kd = lambda v: km(v).replace("$", r"\$")
 f, card, BG = setup("navy", "Market History", "Sam starts investing at 25.\nLee waits until 35.", "Damodaran (NYU Stern) S&P 500 returns; BLS CPI")
-ax = f.add_axes([0.17, 0.445, 0.62, 0.16]); style_ax(ax, BG); ax.set_xlim(X[0], X[-1] + 9); zoom = ZoomFollow(ax, min_top=60000)
+ax = f.add_axes([0.17, 0.44, 0.62, 0.155]); style_ax(ax, BG); ax.set_xlim(X[0], X[-1] + 9); zoom = ZoomFollow(ax, min_top=60000)
 ax.set_xticks([X[0], X[10], X[20], X[30], X[40]]); ax.set_xticklabels(["Age 25", "35", "45", "55", "65"])
 gS, = ax.plot([], [], color=SC, lw=24, alpha=.15, solid_capstyle="round"); lS, = ax.plot([], [], color=SC, lw=7, solid_capstyle="round")
 gL, = ax.plot([], [], color=LC, lw=24, alpha=.15, solid_capstyle="round"); lL, = ax.plot([], [], color=LC, lw=7, solid_capstyle="round")
 tips = TipLabels(ax, [("Sam", SC), ("Lee", LC)], fontsize=28)
-nS = f.text(0.07, 0.655, "", fontsize=96, family="Anton", color=SC); nL = f.text(0.50, 0.655, "", fontsize=96, family="Anton", color=LC)
-f.text(0.07, 0.647, "SAM, FROM 25", fontsize=26, fontweight="bold", color=SC, va="top"); f.text(0.50, 0.647, "LEE, FROM 35", fontsize=26, fontweight="bold", color=LC, va="top")
+nS = f.text(0.07, 0.643, "", fontsize=96, family="Anton", color=SC); nL = f.text(0.50, 0.643, "", fontsize=96, family="Anton", color=LC)
+f.text(0.07, 0.636, "SAM, FROM 25", fontsize=26, fontweight="bold", color=SC, va="top"); f.text(0.50, 0.636, "LEE, FROM 35", fontsize=26, fontweight="bold", color=LC, va="top")
 f.text(0.07, 0.742, "Both invest \\$500 a month in the S&P 500 until 65.", fontsize=30, color=INK, va="top")
-f.text(0.07, 0.719, f"Actual returns {Y[S0]}-{Y[-1]}, after inflation (2025 dollars). No taxes or fees.", fontsize=24, color=MUTED, va="top")
-note = f.text(0.07, 0.392, f"Actual returns {Y[S0]}-{Y[-1]}, after inflation (2025 dollars).\n\\$500 a month raised with inflation; no taxes or fees.\nPast returns don't guarantee future results.", fontsize=22, color=MUTED, va="top", linespacing=1.3)
+f.text(0.07, 0.721, f"Real returns {Y[S0]} to {Y[-1]}, in 2025 dollars. No taxes or fees.\nPast returns don't guarantee future results.", fontsize=22, color=MUTED, va="top", linespacing=1.3)
+note = f.text(0.07, 0.392, "Modeled as \\$6,000 a year added each January,\nraised with inflation.", fontsize=22, color=MUTED, va="top", linespacing=1.3)
 e1 = f.text(0.07, 0.385, "", fontsize=31, fontweight="bold", color=SC, va="top", linespacing=1.2)
 e2 = f.text(0.07, 0.322, "", fontsize=27, fontweight="bold", color=INK, va="top")
 def up(t):
@@ -45,5 +45,5 @@ def up(t):
     end = t >= 9.3
     note.set_visible(not end)
     e1.set_text(f"Sam put in {kd(put_s - put_l)} more,\nand ended with {kd(SAM[-1] - LEE[-1])} more." if end else "")
-    e2.set_text(f"Every 40-year stretch since 1928: Sam ahead in {sam_ahead} of {n_win}.\nTypical finish: {kd(med_s)} vs {kd(med_l)}." if t >= 10.3 else "")
+    e2.set_text(f"In every 40-year stretch since 1928, Sam ended with\n{lo_r:.1f}x to {hi_r:.1f}x as much. Median: {kd(med_s)} vs {kd(med_l)}." if t >= 10.3 else "")
 import reelkit; reelkit.save(f, card, BG, up, "REEL_SL01", T=16, card_at=14.0, seed=3)
