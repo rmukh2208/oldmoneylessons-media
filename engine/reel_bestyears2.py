@@ -12,8 +12,8 @@ lost = (1 - B[-1] / A[-1]) * 100
 print(dict(A=round(A[-1]), B=round(B[-1]), lost=round(lost, 1)))
 assert round(A[-1]) == 11576 and round(B[-1]) == 370
 f, card, BG = setup("plum", "True or False", "$1 in stocks in 1928. What if\nyou missed the 10 best years?", "Damodaran (NYU Stern), S&P 500 with dividends, 1928–2025")
-ax = f.add_axes([0.17, 0.405, 0.67, 0.235]); style_ax(ax, BG); ax.set_xlim(1927, 2049); ax.set_ylim(0, 13000)
-ax.set_yticks([0, 4000, 8000, 12000]); ax.set_yticklabels(["$0", "$4K", "$8K", "$12K"]); ax.set_xticks([1930, 1960, 1990, 2025])
+ax = f.add_axes([0.17, 0.405, 0.67, 0.235]); style_ax(ax, BG); ax.set_xlim(1927, 2049); zoom = ZoomFollow(ax, min_top=2.0)
+ax.set_xticks([1930, 1960, 1990, 2025])
 gA, = ax.plot([], [], color=INK, lw=24, alpha=.12, solid_capstyle="round"); lA, = ax.plot([], [], color=INK, lw=7, solid_capstyle="round")
 gB, = ax.plot([], [], color=RED, lw=24, alpha=.16, solid_capstyle="round"); lB, = ax.plot([], [], color=RED, lw=7, solid_capstyle="round")
 nA = f.text(0.07, 0.68, "", fontsize=84, family="Anton", color=INK); nB = f.text(0.48, 0.68, "", fontsize=84, family="Anton", color=RED)
@@ -26,7 +26,7 @@ e2 = f.text(0.07, 0.322, "", fontsize=30, fontweight="bold", color=INK, va="top"
 money = lambda v: f"${v:,.0f}" if v >= 10 else f"${v:.2f}"
 def up(t):
     a = ease(min(t / 5, 1)); n = max(2, int(a * (N + 1)))
-    gA.set_data(Y[:n], A[:n]); lA.set_data(Y[:n], A[:n]); nA.set_text(money(A[n - 1]))
+    gA.set_data(Y[:n], A[:n]); lA.set_data(Y[:n], A[:n]); nA.set_text(money(A[n - 1])); zoom.update(max(A[:n]))
     if t >= 5.5:
         b = ease(min((t - 5.5) / 4, 1)); m = max(2, int(b * (N + 1)))
         gB.set_data(Y[:m], B[:m]); lB.set_data(Y[:m], B[:m]); nB.set_text(money(B[m - 1])); labB.set_text("Missed the 10 best years"); yr.set_text(str(Y[m - 1]))

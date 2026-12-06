@@ -55,6 +55,7 @@ Our identity is a vintage financial document, deliberately unlike flat-navy page
 
 ## Scale rule (owner, Dec 6: "Why do log scales? Avg person wants to see the real diffs")
 Never use log scales. Growth-of-$1 and price charts use a normal (linear) axis starting at $0 or 0%, so the real gap is visible: the line that ends at $493K towers over the one at $15K. Early decades will look flat; that's fine. If an early-period point matters (e.g. who led before 2010), make it in the text or a separate zoomed chart of that period, still on a linear axis. Put the moving year counter top-left so it never collides with line-tip labels.
+ZOOM (owner idea, Dec 6): in Reels, growth lines use reelkit.ZoomFollow: the linear y-axis starts zoomed in on the early years and zooms out as values grow (it only expands), so viewers see who led early AND the real gap at the end. Use it for every animated growth or price line.
 
 ## Color key rule (owner, Dec 6): instantly understandable, every post
 Whenever a post compares two or more things (U.S. vs international, stocks vs bonds, two people, two ages), each one gets ONE color and every word that names it wears that color:

@@ -128,3 +128,24 @@ class TipLabels:
             ty = max(tr(ys[i]), floor)
             if prev is not None and ty - prev < minsep: ty = prev + minsep
             prev = ty; self.t[i].set_position((xs[i] + pad, inv(ty)))
+
+class ZoomFollow:
+    """Owner idea (Dec 6): zoom in on the early years, then zoom out as values grow.
+    The y-axis (linear, from 0) tracks the running max of what's drawn, so early decades fill the chart
+    and the end shows the real gap. Only ever expands (no jitter). Tick labels reformat as $/$K/$M or %."""
+    def __init__(self, ax, kind="money", headroom=1.18, min_top=None, nticks=4):
+        from matplotlib.ticker import MaxNLocator, FuncFormatter
+        self.ax, self.h, self.top, self.min_top, self.last = ax, headroom, (min_top or 0), (min_top or 0), -1
+        ax.yaxis.set_major_locator(MaxNLocator(nticks, steps=[1, 2, 2.5, 5, 10]))
+        def money(v, _):
+            if v == 0: return "$0"
+            a = abs(v)
+            if a >= 1e6: return f"${v/1e6:g}M"
+            if a >= 1e3: return f"${v/1e3:g}K"
+            return f"${v:g}"
+        ax.yaxis.set_major_formatter(FuncFormatter(money if kind == "money" else (lambda v, _: f"{v:g}%")))
+    def update(self, visible_max):
+        if visible_max < self.last: self.top = self.min_top  # animation restarted (e.g. after safety previews)
+        self.last = visible_max
+        self.top = max(self.top, visible_max * self.h)
+        self.ax.set_ylim(0, self.top)
