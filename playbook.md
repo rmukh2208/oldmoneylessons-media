@@ -168,6 +168,7 @@ Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treas
 - Money at the Movies series (titles and real data only, no stills): Wall Street 1987 ($1,000 that year became about $63k by 2025), Mary Poppins 1964, Back to the Future 1985 to 2015, The Big Short.
 
 ## Week of Dec 6 (set up Dec 5)
+Dec 6 update 4 (owner approved): Mon Dec 7 7pm = Prices vs pay since 2000 Reel (reels/2026-12-07_P2000_v2.mp4), replacing the 50/50 quiz; Wed Dec 9 9am = Interest Rates No. 01 carousel (posts/2026-12-09-ir01), replacing the housing post. Quiz (W1B) and housing (W1D) are backups. Week: 6 Reels, 2 carousels.
 Dec 6 update 3: Sun Dec 13 6pm is now the best-years story as a Reel (reels/2026-12-13_H_bestyears.mp4), making this week 5 Reels of 8 posts. The W1H carousel is a backup.
 Dec 6 update 2: Thu Dec 10 11am is now the U.S. vs international Reel (reels/2026-12-10_X_intl_v3.mp4), replacing the 1929 Reel, which overlapped Monday's quiz slide 3. The 1929 Reel (reels/2026-12-week1d_E_1929.mp4) is a backup for a later week.
 Dec 6 update: Dec 11 2pm slot is now FIRE, Tested No. 01 (posts/2026-12-11-fire01), replacing the cash-after-inflation carousel W1F, which overlapped Saturday's cash Reel. W1F is a backup; don't reuse it within a week of a cash-vs-inflation post.
