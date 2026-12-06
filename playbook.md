@@ -157,6 +157,7 @@ Series numbering continues under the new labels. Older notes below may still use
 Gold rule tag with series name and "No. XX". Callout box with gold left border for the one-line lesson. Check every render with the Read tool, also at a third of size, for overlaps and clipped text.
 
 ## Series numbering (last used)
+- Economic Signals: 01 (Dec 6: consumer mood bottomed after every recession since 1978, Reel, queue/daily, ON HOLD)
 - Interest Rates: 01 (Dec 9: is 7.21% high?)
 - Asset Allocation: 03 (No. 03 small value vs big growth Reel, queued)
 - The Mix: 02 (No. 01 bonds vs stocks after inflation; No. 02 U.S. vs international; both in queue/the-mix, not yet scheduled)
@@ -167,6 +168,8 @@ Gold rule tag with series name and "No. XX". Callout box with gold left border f
 - FIRE, Tested: 02 (Dec 11: No. 01 safe withdrawal rate by retirement age; Dec 6: No. 02 Maya 10% vs Jay 50% Reel, published Dec 6 then DELETED by owner: too obvious; exclude from analytics, never repost)
 
 ## Data on hand
+ENGINE NOTE (Dec 6 daily lab): engine/omlib.py imports build3.py, which imports build.py and build2.py; those two files are NOT in the repo, so omlib (and reelkit, which imports plain_series from it) fails on a fresh clone. Workaround in engine/reel_es01.py: stub omlib before importing reelkit. Fix: commit build.py/build2.py or make the import lazy.
+AUDIO NOTE: Reels from the daily lab ship with a silent AAC track (owner rule: no generated synth); add a licensed sound in the app.
 LIVE DATA SOURCES (allowed Dec 6; tested from the workspace):
 - FRED (fred.stlouisfed.org/graph/fredgraph.csv?id=SERIES): works, no key. Rates, mortgage rates (MORTGAGE30US from 1971), CPI, wages, home prices, unemployment.
 - Ken French Data Library (mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/*_CSV.zip): works. U.S. size/value since 1926; international and developed markets since 1990.
@@ -220,10 +223,16 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 5 | Newton bubble, icon style, posted manually | pending | |
 | Dec 6-12 | Dark chart style, single images (Buffett, 50/50 quiz, every year, housing, 1929, asset classes, safe streaks) | pending | |
 | Dec 13 | First carousel (10 best years, 4 slides) | pending | |
+| Dec 6 (daily lab) | First metrics: Buffett Reel reached 109 people with 9.5s average watch of 15s (63%), 1 share; the Newton icon image reached 0. Too few posts to call a winner. Early read: a timely news hook (Buffett's death) plus a Reel got non-follower reach; a static image got none. Keep Reels as the default, keep news-tied hooks. | early | yes |
 | next | First Reel (10 best years animation, reels/2026-12_bestyears.mp4) already sits in Buffer as an undated draft, post id 6b14cad1917a597feb7eb4dc; Buffer accepted the MP4 (Dec 5 test). Give it a date at least a week after the Dec 13 carousel (Dec 20 or later) in a plan the owner approves; don't create a duplicate | pending | |
 
 ## Performance by series and time slot
-(fill in from metrics)
+(fill in from metrics; times ET; s+s/1k = (saves+shares) per 1,000 reach)
+| Date | Format | Series | Hook (first caption line) | Time | Reach | Views | Likes | Comments | Saves | Shares | Follows | s+s/1k |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Dec 5 | Single image | Market History | Even the man who explained gravity couldn't escape it. | 4:19pm | 0 | 0 | 1 | 0 | 0 | 0 | 0 | n/a |
+| Dec 6 | Reel | Famous Investors | Warren Buffett, 1930 to 2026. | 7:17am | 109 | 122 | 1 | 0 | 0 | 1 | n/a | 9.2 |
+Not yet measured (Buffer had no metrics at the Dec 6 evening run; posts under ~24h old): Buffett 7:00am copy (6b1478b0, metrics null), FM02 (deleted, excluded), STOP01 v1 and v2, S1 Bea vs Carl, S2 Goldie vs Stan, S3 Bonnie vs Stan, S4 Pat vs Fran. Review them in the Dec 7 run.
 
 ## Error log
 | Date | Post | Error | Caught in |
@@ -313,6 +322,14 @@ Built: Prices vs pay since 2000 (Reel, Mon Dec 7), Interest Rates No. 01 (carous
 SCRAPPED: "Minutes of work for groceries, 1980 vs today" True or False Reel. From 1980 every staple takes less work; from 2000 eggs, coffee, gas and ground beef take MORE. 1980 was an oil-shock year, so the verdict depended on the start year. Never revive it with a single base year; a fair version would show the full minutes-of-work line for each item over time.
 Ideas waiting on more data: generational wealth at the same age (Fed DFA: Boomers held 19.9% of U.S. wealth at avg age 35, Millennials 9.2%) needs Census population by generation to adjust for each generation's share of adults before it can be published. Mortgage payment vs income is done (IR01). Minimum wage in real terms: factual, but politically charged; skip unless purely historical.
 Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with nominal prices. MSPUS is the median price of NEW houses sold, not all homes. BLS CPI tech categories are quality-adjusted; say so on screen.
+| Dec 6 | ES01 money line | "Record gloom ... came too late to warn" false: only the 1980 recession low was a record; also read as a call that a recession has started | Independent review |
+| Dec 6 | ES01 headline | "after every recession" had no scope (chart is 1978 on); now "Since 1978" | Independent review |
+| Dec 6 | ES01 caption | "Sparser readings back to 1953 show the same pattern" overstated (1973 low came 14 months in); cut | Independent review |
+| Dec 6 | ES01 caption | "Lowest readings on record" needed the 2024 survey-change caveat and Michigan's own view next to it | Independent review |
+| Dec 6 | ES01 caption | "66.9 to 89.1, nowhere near those lows" ambiguous; now "well above where it later bottomed" | Independent review |
+| Dec 6 | ES01 footnote | Window definition ambiguous; NBER after-the-fact dating not mentioned | Independent review |
+| Dec 6 | ES01 frames | +7 and +1 labels collided with line; recession bands showed before the line reached them; x ticks 1980/2000/2026 uneven | Independent review + visual check |
+| Dec 6 | ES01 animation | Eased line race put 2 of 6 dots on screen by 0.5s; switched to a linear race | Visual check |
 | Dec 6 | Deep dive | Real income series (MEHOINUSA672N) paired with nominal prices; caught before build, switched to MEHOINUSA646N | Data recheck |
 | Dec 6 | Interest Rates 01 | "7.2% is normal" held since 1971 but since 2000 rates were higher only 5% of weeks; now says both. "1984 peak" was just the first year of data; low year was 2020 not 2021 | Independent review |
 | Dec 6 | Groceries Reel | Verdict flipped with base year (1980 oil shock); gas isn't a grocery; scrapped | Independent review |
@@ -330,6 +347,14 @@ Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with 
 - Leading indicators at historical extremes or turning points as data releases: yield curve, Sahm rule, claims, permits, sentiment, hours, CFNAI, NFCI, HY spreads, lending standards.
 - Rules: history only. Show the full hit AND miss record. Never say what happens next; no recession, rate or asset calls. Caption line: "Past signals, not a forecast."
 - Do not publish until the owner gives the go-ahead.
+- No. 01 built Dec 6 (HOLD): queue/daily/2026-12-06-es01-sentiment-lows. U. of Michigan sentiment low came 1 to 10 months after the start of all 6 recessions since 1978; 2022 phone-era low had no recession. Caveat: 2024 phone-to-online switch.
+- Signals list (records and thresholds seen in releases):
+  * Consumer sentiment (UMCSENT): 44.8 in May 2026 is the lowest since the survey began in 1952; the 5 lowest readings are all 2026 (after the 2024 online switch). Latest on FRED: 48.0 (Oct 2026).
+  * Initial jobless claims (ICSA): 181,000 for the week of Nov 28, 2026 (released Dec 3), the lowest since 1969. Idea: claims at 50-year lows vs the record of what came after, scaled per worker (the labor force is far bigger than in 1969).
+  * Building permits (PERMIT): 1.297M in Oct 2026, down from 1.398M in Sept. Watch for a sustained drop.
+  * Yield curve: 10-year minus 3-month (T10Y3M) +0.67 on Dec 4, 2026; positive.
+- Next ideas: claims at 1969 lows (above); Sahm rule full record incl. the 2024 false trigger; yield curve inversions and lead times; high-yield spreads (FRED BAMLH0A0HYM2 only covers about 3 years now: need another source for history).
+- Window rule learned on ES01: test every "low/peak came before/after X" claim with several windows (6/0, 12/6, 12/12, 24/12) and both recession conventions (NBER peak month vs FRED USREC first month); report the one used in the footnote.
 
 ## Every post must be useful for decisions (owner, Dec 6)
 - Owner: "give content people can use to make actual investment decisions." Population Trends posts must also explain why the data matters for the economy and markets, not just show it.
