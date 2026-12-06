@@ -161,3 +161,11 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 5 | 1929 slide 3 | "Took years, not decades" contradicted the post's own 16-year figure | Visual/claim re-read |
 
 Lessons: never type a number into a label or caption; compute it. Compare like with like (same start point, same measure). Check every "after inflation" and "every/all" claim literally.
+
+## Reels safe zone (added Dec 6, after the first Reel went live)
+- Instagram covers the bottom ~450px (caption, name, "View insights"), the right ~150px (like, comment, share) and the top ~230px of a 1080×1920 Reel.
+- Every title, number, chart, payoff line and the brand bar stays inside x 0.065–0.86, y 0.245–0.88 (figure fractions). The space below that is background only.
+- `reelkit.check_safe()` runs automatically on 5 frames of every Reel before rendering and stops the build if anything crosses the line. Never bypass it.
+- QC round 3 for Reels includes a frame sheet with the unsafe zones shaded red.
+- Titles max 2 lines, payoff max 2 lines.
+- Carousels (1080×1350) have no overlay in the feed. The profile grid crops to 3:4 (about 34px off each side), so keep text ≥ 70px from the left/right edges.
