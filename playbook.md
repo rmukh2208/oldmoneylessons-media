@@ -20,6 +20,14 @@ Grow a faceless Instagram page (plus other platforms and a newsletter) that blen
 ## The owner's standard (Dec 5, 2026): applies to every post, every week
 Every post must meet the level of the Dec 2026 carousel and Reel samples (posts/2026-12-13-carousel, reels/2026-12_bestyears.mp4): rich dark visuals with thick lines and giant numbers; multiple slides where the story has more than one beat; Reels every week; high-quality real data; content that is genuinely interesting and surprising; a mix of current events and history. No filler posts to hit the count: if a post isn't at this level, rebuild it or replace it. If a week can't reach 7 posts at this standard, post fewer and say so in the report.
 
+## No AI tells (owner, Dec 6: "Make sure reels and posts have zero signs of ai/ai slop, no dashes or other hints")
+Applies to every image, Reel and caption. Part of QC round 6; a post that fails is fixed before it goes out.
+- No em dashes or en dashes anywhere. Ranges use "to" ("1984 to 2025", "9 to 23 years"), never a dash or a hyphen between numbers. Normal hyphenated words ("40-year", "S&P 500") are fine.
+- No stock AI phrases: "Here's the thing", "Let's dive in", "game-changer", "unlock", "the secret", "In today's world", "It's not X, it's Y", "buckle up", "the truth about". No rhetorical triplets for rhythm.
+- Captions read like a person wrote them: plain sentences, varied length, no template symmetry. At most one emoji in a caption besides the ⌛ sign-off; none is fine.
+- Visuals stay code-drawn charts and coin medallions; no generic AI imagery.
+- Check: run a search for "–" and "—" and digit-hyphen-digit ranges in every caption and on-image string before scheduling.
+
 ## Quality control: 6 rounds before anything reaches the owner
 Errors caught on Dec 5 show why: a caption said today's price-to-income ratio was above the 2006 peak (3.5 vs 3.6: false); a caption called 1953 (-1%) a "terrible" year; a carousel chart paired 1928 with 2025's return because of a list wraparound (R[i-1] with i = 0). Each round below is a separate pass, written down, not a glance.
 1. DATA RECHECK. Recompute every number on the image and in the caption with a separate, fresh script that reads the raw series (not the build script's variables). Assert each one matches. Check edge cases: first and last years, index wraparound, units (nominal vs after inflation), date ranges.

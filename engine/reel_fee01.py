@@ -19,7 +19,7 @@ km = lambda v: f"${v/1e6:.2f}M" if v >= 1e6 else f"${v/1e3:,.0f}K"
 kd = lambda v: km(v).replace("$", r"\$")
 f, card, BG = setup("slate", "Asset Allocation", "Kim pays 0.05% a year in fees.\nRob pays 1%.", "Damodaran (NYU Stern) S&P 500 returns; BLS CPI")
 f.text(0.07, 0.742, "Both invest \\$500 a month in the S&P 500 for 40 years.", fontsize=30, color=INK, va="top")
-f.text(0.07, 0.721, f"Real returns {Y[S0]} to {Y[-1]}, in 2025 dollars. No taxes.\nFees are a yearly share of the balance. Past returns don't guarantee future results.", fontsize=22, color=MUTED, va="top", linespacing=1.3)
+f.text(0.07, 0.721, f"Real returns {Y[S0]} to {Y[-1]}, in 2025 dollars. No taxes. Fees are\na yearly share of the balance. Past returns don't guarantee future results.", fontsize=20, color=MUTED, va="top", linespacing=1.3)
 nK = f.text(0.07, 0.643, "", fontsize=96, family="Anton", color=KC); nR = f.text(0.50, 0.643, "", fontsize=96, family="Anton", color=RC)
 f.text(0.07, 0.636, "KIM, 0.05% FEES", fontsize=26, fontweight="bold", color=KC, va="top"); f.text(0.50, 0.636, "ROB, 1% FEES", fontsize=26, fontweight="bold", color=RC, va="top")
 ax = f.add_axes([0.17, 0.44, 0.62, 0.155]); style_ax(ax, BG); ax.set_xlim(X[0], X[-1] + 9); zoom = ZoomFollow(ax, min_top=60000)
