@@ -167,6 +167,10 @@ Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treas
 - March 2026: gasoline CPI +21.2% in one month, the largest since the series began in 1967 (BLS). History Rhymes vs the 1970s oil shocks.
 - Prices in hours of work (Model T, 1950s house, college): need a solid source first.
 - Money at the Movies series (titles and real data only, no stills): Wall Street 1987 ($1,000 that year became about $63k by 2025), Mary Poppins 1964, Back to the Future 1985 to 2015, The Big Short.
+- From the Content thread (Dec 6, ideas only; each needs real data and all 6 QC rounds before use):
+  * Steady monthly investing: $500 a month in the S&P 500 over every 40-year window since 1928 (Damodaran), worst, median and best ending values after inflation vs the $240k put in. Check it doesn't repeat FIRE No. 02.
+  * Famous Investors / Market History: family fortunes that faded (Vanderbilt, d. 1877) vs those that lasted. Only with a sourced number per claim; the "no millionaires at the 1973 reunion" line is a family anecdote (Fortune's Children, 1989), so label it as such or skip it.
+  * Cost per wear vs price, only if built from a published data source (e.g. BLS CPI apparel vs durable goods), never invented prices.
 
 ## Week of Dec 6 (set up Dec 5)
 Dec 6 update 4 (owner approved): Mon Dec 7 7pm = Prices vs pay since 2000 Reel (reels/2026-12-07_P2000_v2.mp4), replacing the 50/50 quiz; Wed Dec 9 9am = Interest Rates No. 01 carousel (posts/2026-12-09-ir01), replacing the housing post. Quiz (W1B) and housing (W1D) are backups. Week: 6 Reels, 2 carousels.
