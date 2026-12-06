@@ -280,6 +280,7 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 - engine/simple4.py: 1 hook, fully visible; 2 one line per person, in color, with medallion; 3 two bars with big numbers only (no line chart, years or captions); 4 one plain takeaway held about 10s. About 25 to 30s. Caveats go in the caption, not on screen. Takeaways state a lesson, never a directive.
 - Every sentence about a person stays in that person's color (see Person color coding).
 - Accent icons (engine/icons.py, owner Dec 6: "add some bright accent icons"): flat shapes drawn in code, never clip art or emoji. One icon to the right of each person line in that person's color (pick one that shows their rule: record_high, hourglass), a green coin by the put-in line, a bright bulb by the takeaway. Each pops in with its beat. Max 4 icons per Reel.
+- Music (owner, Dec 6: "a little less sad"): engine/music.py is a hopeful major-key bed (C G Am F or C F C G, 4s chords), warm pad, soft rising piano arpeggio every 0.5s, no drums. The older minor bed (music_calm_minor_old.py) and the synth (music_synth_old.py) are retired.
 
 ## Reels safe zone (added Dec 6, after the first Reel went live)
 - Instagram covers the bottom ~450px (caption, name, "View insights"), the right ~150px (like, comment, share) and the top ~230px of a 1080×1920 Reel.

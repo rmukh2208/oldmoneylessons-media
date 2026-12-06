@@ -5,9 +5,10 @@ import os
 T = float(sys.argv[1]); seed = int(sys.argv[2]); out = sys.argv[3]; swell = float(sys.argv[4]) if len(sys.argv) > 4 else float(os.environ.get("MUSIC_SWELL", T * 0.62))
 SR = 44100; rng = np.random.default_rng(seed); N = int(SR * (T + 1)); t = np.arange(N) / SR
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
-prog = [[45, 52, 57, 60, 64], [41, 48, 53, 57, 60], [48, 55, 60, 64, 67], [43, 50, 55, 59, 62]]  # Am F C G, low voicings
-if seed % 2: prog = [[45, 52, 57, 60, 64], [50, 57, 62, 65, 69], [41, 48, 53, 57, 60], [40, 47, 52, 56, 59]]  # Am Dm F E
-CH = 6.0
+# Hopeful major-key bed (owner, Dec 6: "a little less sad"). I V vi IV or I IV I V, warmer and brighter, 4s chords.
+prog = [[48, 55, 60, 64, 67], [43, 50, 55, 59, 62], [45, 52, 57, 60, 64], [41, 48, 53, 57, 60]]  # C G Am F
+if seed % 2: prog = [[48, 55, 60, 64, 67], [41, 48, 53, 57, 60], [48, 55, 60, 64, 67], [43, 50, 55, 59, 62]]  # C F C G
+CH = 4.0
 pad = np.zeros(N)
 for ci in range(int(T // CH) + 2):
     s0 = ci * CH; notes = prog[ci % 4]
@@ -29,19 +30,20 @@ def note(at, m, vel):
         sig += a * np.sin(2 * np.pi * fk * tt) * np.exp(-tt * (1.1 + 0.9 * k))
     sig *= np.clip(tt / 0.006, 0, 1) * vel
     piano[i0:i0 + L] += sig
-tm = 1.2
+# gentle rising arpeggio, one note every 0.5s, accent on the chord change: forward motion without drums
+tm = 1.0; k = 0
 while tm < T - 1:
     ci = int(tm // CH); chord = prog[ci % 4]
-    m = rng.choice(chord[2:]) + 12 * rng.choice([0, 0, 1])
-    note(tm, int(m), rng.uniform(0.10, 0.17))
-    tm += rng.choice([1.5, 2.0, 2.0, 3.0])
+    m = chord[2:][k % 3] + 12
+    note(tm, int(m), (0.16 if k % 8 == 0 else rng.uniform(0.08, 0.12)))
+    tm += 0.5; k += 1
 # warm low-pass (one-pole x2) and simple reverb
 def lp(x, fc):
     a = np.exp(-2 * np.pi * fc / SR); y = np.zeros_like(x); acc = 0.0
     from scipy.signal import lfilter
     return lfilter([1 - a], [1, -a], x)
 mix = 0.9 * pad + piano
-mix = lp(lp(mix, 2200), 2200)
+mix = lp(lp(mix, 3400), 3400)
 ir_len = int(SR * 2.2); ir = rng.standard_normal(ir_len) * np.exp(-np.arange(ir_len) / SR * 3.0); ir[0] = 1.0; ir /= np.sqrt(np.sum(ir ** 2))
 from scipy.signal import fftconvolve
 wet = fftconvolve(mix, ir)[:N]
