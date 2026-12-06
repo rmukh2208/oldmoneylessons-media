@@ -71,7 +71,7 @@ foot = ("Past signals, not a forecast. Low = lowest monthly reading from 12 mont
         "to 6 months after it ended. Recession months: NBER via FRED, dated after the fact. "
         "The survey moved online in 2024, so later readings may not compare directly.")
 f.text(0.07, 0.288, textwrap.fill(foot, 100), fontsize=17, color=MUTED, va="bottom", linespacing=1.3)
-RACE, T1, T2 = 10.0, 10.8, 16.4
+RACE, T1, T2 = 10.0, 10.8, 17.4  # 0.6s per word (owner, Dec 6): 11 words -> 6.6s
 
 def up(t):
     n = max(2, int(min(t / RACE, 1) * len(K)))  # linear so each red dot lands visibly
@@ -92,8 +92,5 @@ def up(t):
     e3.set_text("For your money: as a timing signal, mood" if b else ""); e4.set_text(f"lows came late 6 times and false once ({p_lo[0]})." if b else "")
 
 assert (min(lags), max(lags)) == (1, 10)
-reelkit.save(f, card, BG, up, "REEL_ES01", T=30, card_at=999, seed=7)
-if not os.environ.get("PREVIEW"):
-    # Owner rule (Dec 6): no generated synth. Ship with a silent track; owner adds a licensed sound in the app.
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", "final/REEL_ES01.mp4", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-shortest", "final/REEL_ES01_silent.mp4"], check=True)
+reelkit.save(f, card, BG, up, "REEL_ES01", T=31, card_at=999, seed=7)  # final hold 13.6s
+# Audio: engine/music.py calm bed (owner, Dec 6: no drums); a licensed track from the owner may replace it.

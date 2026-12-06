@@ -169,7 +169,6 @@ Gold rule tag with series name and "No. XX". Callout box with gold left border f
 
 ## Data on hand
 ENGINE NOTE (Dec 6 daily lab): engine/omlib.py imports build3.py, which imports build.py and build2.py; those two files are NOT in the repo, so omlib (and reelkit, which imports plain_series from it) fails on a fresh clone. Workaround in engine/reel_es01.py: stub omlib before importing reelkit. Fix: commit build.py/build2.py or make the import lazy.
-AUDIO NOTE: Reels from the daily lab ship with a silent AAC track (owner rule: no generated synth); add a licensed sound in the app.
 LIVE DATA SOURCES (allowed Dec 6; tested from the workspace):
 - FRED (fred.stlouisfed.org/graph/fredgraph.csv?id=SERIES): works, no key. Rates, mortgage rates (MORTGAGE30US from 1971), CPI, wages, home prices, unemployment.
 - Ken French Data Library (mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/*_CSV.zip): works. U.S. size/value since 1926; international and developed markets since 1990.
