@@ -12,40 +12,67 @@ THEMES = {"navy": "#0B1020", "green": "#0B1A14", "oxblood": "#1A0B0E", "plum": "
 INK, MUTED, GOLD, RED, GREEN, BLUE = "#F4EDE1", "#B5AFC2", "#F2C14E", "#FF6B5B", "#5FD3A6", "#8FB8FF"
 GRIDC = "#2A2F48"
 FPS = 30
+# Instagram Reels safe zone (1080x1920): keep text and data inside x 0.065-0.86, y 0.245-0.88
+SAFE_TOP, SAFE_BOTTOM, SAFE_RIGHT = 0.88, 0.245, 0.86
 def setup(theme, series, title, source):
     BG = THEMES[theme]
     f = plt.figure(figsize=(1080 / 72, 1920 / 72), dpi=72, facecolor=BG)
     f.patches.append(Rectangle((0.022, 0.013), 0.956, 0.974, transform=f.transFigure, fill=False, ec=GOLD, lw=3, alpha=.6))
     f.patches.append(Rectangle((0.03, 0.018), 0.94, 0.964, transform=f.transFigure, fill=False, ec=GOLD, lw=1.2, alpha=.3))
-    f.text(0.07, 0.94, series.upper(), fontsize=26, fontweight="bold", color=GOLD)
-    f.text(0.07, 0.905, title, fontsize=60, fontweight="bold", color=INK, va="top", linespacing=1.15)
+    f.text(0.07, 0.868, series.upper(), fontsize=24, fontweight="bold", color=GOLD)
+    f.text(0.07, 0.852, f"Source: {source}", fontsize=17, color=MUTED)
+    f.text(0.07, 0.842, "Educational only, not financial advice.", fontsize=17, color=MUTED)
+    f.text(0.07, 0.828, title, fontsize=52, fontweight="bold", color=INK, va="top", linespacing=1.12)
     bar = f.add_axes([0, 0, 1, 1], zorder=5); bar.set_xlim(0, 1); bar.set_ylim(0, 1); bar.axis("off"); bar.patch.set_alpha(0)
-    bar.plot([0.07, 0.93], [0.083, 0.083], color=GOLD, lw=2, alpha=.8)
-    hx, hy, hw, hh = 0.087, 0.062, 0.014, 0.013
+    bar.plot([0.07, 0.86], [0.275, 0.275], color=GOLD, lw=2, alpha=.8)
+    hx, hy, hw, hh = 0.087, 0.257, 0.014, 0.012
     bar.add_patch(Polygon([(hx - hw, hy + hh), (hx + hw, hy + hh), (hx, hy), (hx + hw, hy - hh), (hx - hw, hy - hh), (hx, hy)], closed=True, fill=False, ec=GOLD, lw=2.5))
     bar.add_patch(Polygon([(hx - hw * .6, hy + hh * .6), (hx + hw * .6, hy + hh * .6), (hx, hy + .002)], color=GOLD))
     bar.add_patch(Polygon([(hx - hw * .8, hy - hh * .95), (hx + hw * .8, hy - hh * .95), (hx, hy - hh * .45)], color=GOLD))
-    bar.text(0.112, hy, "Old Money Lessons", fontsize=34, fontweight="bold", color=INK, family="Lora", va="center")
-    bar.text(0.93, hy, "@oldmoneylessons", fontsize=28, fontweight="bold", color=GOLD, va="center", ha="right")
-    f.text(0.07, 0.036, f"Source: {source}", fontsize=18, color=MUTED); f.text(0.07, 0.022, "Educational only, not financial advice.", fontsize=18, color=MUTED)
+    bar.text(0.112, hy, "Old Money Lessons", fontsize=32, fontweight="bold", color=INK, family="Lora", va="center")
+    bar.text(0.86, hy, "@oldmoneylessons", fontsize=24, fontweight="bold", color=GOLD, va="center", ha="right")
     card = f.add_axes([0, 0, 1, 1]); card.set_xlim(0, 1); card.set_ylim(0, 1); card.axis("off"); card.set_zorder(10); card.set_visible(False)
     card.add_patch(Rectangle((0, 0), 1, 1, color=BG))
     card.add_patch(Rectangle((0.022, 0.013), 0.956, 0.974, fill=False, ec=GOLD, lw=3, alpha=.6))
-    hx, hy, hw, hh = 0.5, 0.60, 0.09, 0.085
+    hx, hy, hw, hh = 0.46, 0.65, 0.08, 0.075
     card.add_patch(Polygon([(hx - hw, hy + hh), (hx + hw, hy + hh), (hx, hy), (hx + hw, hy - hh), (hx - hw, hy - hh), (hx, hy)], closed=True, fill=False, ec=GOLD, lw=6))
     card.add_patch(Polygon([(hx - hw * .6, hy + hh * .6), (hx + hw * .6, hy + hh * .6), (hx, hy + .005)], color=GOLD))
     card.add_patch(Polygon([(hx - hw * .8, hy - hh * .95), (hx + hw * .8, hy - hh * .95), (hx, hy - hh * .45)], color=GOLD))
     for yy in (hy + hh + .008, hy - hh - .008): card.add_patch(Rectangle((hx - hw - .01, yy - .005), 2 * hw + .02, .01, color=GOLD))
-    card.text(.5, .43, "Old Money Lessons", ha="center", fontsize=70, fontweight="bold", color=INK, family="Lora")
-    card.text(.5, .37, "A chart from market history, every day.", ha="center", fontsize=34, color=MUTED)
-    card.text(.5, .27, "Follow @oldmoneylessons", ha="center", fontsize=42, fontweight="bold", color=GOLD)
+    card.text(.46, .50, "Old Money Lessons", ha="center", fontsize=64, fontweight="bold", color=INK, family="Lora")
+    card.text(.46, .45, "A chart from market history, every day.", ha="center", fontsize=32, color=MUTED)
+    card.text(.46, .38, "Follow @oldmoneylessons", ha="center", fontsize=40, fontweight="bold", color=GOLD)
     return f, card, BG
 def style_ax(ax, BG):
     ax.set_facecolor(BG)
     for s in ("top", "right", "left"): ax.spines[s].set_visible(False)
     ax.spines["bottom"].set_color(MUTED); ax.spines["bottom"].set_linewidth(3)
-    ax.tick_params(colors=MUTED, labelsize=30, length=0, pad=12); ax.grid(axis="y", color=GRIDC, lw=2); ax.set_axisbelow(True)
+    ax.tick_params(colors=MUTED, labelsize=26, length=0, pad=10); ax.grid(axis="y", color=GRIDC, lw=2); ax.set_axisbelow(True)
+def check_safe(f, name):
+    """Fail if any visible text or chart sits under Instagram's UI (top 230px, bottom 450px, right 150px)."""
+    f.canvas.draw(); r = f.canvas.get_renderer(); W, H = f.bbox.width, f.bbox.height; bad = []
+    x0, x1, y0, y1 = 0.06 * W, SAFE_RIGHT * W + 2, SAFE_BOTTOM * H - 2, SAFE_TOP * H + 4
+    for a in f.axes:
+        if not a.get_visible() or a.get_zorder() >= 10: continue
+        if a.axison:
+            bb = a.get_tightbbox(r)
+            if bb.x0 < x0 or bb.x1 > x1 or bb.y0 < y0 or bb.y1 > y1: bad.append(("axes", [round(v) for v in bb.extents]))
+        for t in a.texts:
+            if t.get_visible() and t.get_text().strip():
+                bb = t.get_window_extent(r)
+                if bb.x0 < x0 or bb.x1 > x1 or bb.y0 < y0 or bb.y1 > y1: bad.append((t.get_text()[:40], [round(v) for v in bb.extents]))
+    for t in f.texts:
+        if t.get_visible() and t.get_text().strip():
+            bb = t.get_window_extent(r)
+            if bb.x0 < x0 or bb.x1 > x1 or bb.y0 < y0 or bb.y1 > y1: bad.append((t.get_text()[:40], [round(v) for v in bb.extents]))
+    if bad: raise SystemExit(f"SAFE-ZONE FAIL {name}: {bad}")
 def save(f, card, BG, update, name, T=15, card_at=13.0, seed=0):
+    for t in (0.5, 5.0, 9.0, 10.0, 12.9):
+        update(t); card.set_visible(False); check_safe(f, f"{name}@{t}s")
+    if os.environ.get("PREVIEW"):
+        for t in (10.0, 13.5):
+            update(t); card.set_visible(t >= card_at); f.savefig(f"final/{name}_t{int(t)}.png", facecolor=BG, dpi=72)
+        return
     def upd(k):
         t = k / FPS; update(t); card.set_visible(t >= card_at); return []
     raw = f"final/{name}_raw.mp4"
