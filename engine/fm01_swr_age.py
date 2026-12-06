@@ -55,7 +55,7 @@ render("FM01_3", page(FM, "01 · 3/4", "Retire at 50 or younger, and 4% ran out 
          f"(A 60-year retirement fits in the data only for start years 1928–{1928+a35['n']-1}.)", 1010)))
 # ---- slide 4: lesson
 render("FM01_4", page(FM, "01 · 4/4", "The lesson", "", 0, None, 0, 0, SRC + ". Educational only, not financial advice. Past returns don't guarantee future results",
-f"""<div style='position:absolute;left:72px;right:72px;top:320px;font-family:Lora;font-weight:700;font-size:62px;line-height:1.16'>In the worst start year since 1928, <span style='color:{GOLD}'>{a35['worst']*100:.1f}% lasted 60 years.</span> {a65['worst']*100:.1f}% lasted 30.</div>
+f"""<div style='position:absolute;left:72px;right:72px;top:320px;font-family:Lora;font-weight:700;font-size:62px;line-height:1.16'>In the worst start year since 1928, <span style='color:{GOLD};white-space:nowrap'>{a35['worst']*100:.1f}% lasted 60 years.</span> <span style='white-space:nowrap'>{a65['worst']*100:.1f}% lasted 30.</span></div>
 <div style='position:absolute;left:72px;right:72px;top:640px;font-size:34px;line-height:1.4;color:{DEK}'>Retiring decades early changed the worst-case safe rate by about half a point. What changed more: how often the 4% rule ran out ({(a65['n']-a65['ok4'])/a65['n']*100:.0f}% of start years at 65, {(a35['n']-a35['ok4'])/a35['n']*100:.0f}% at 35).</div>
 <div style='position:absolute;left:72px;right:72px;top:930px;display:flex;gap:28px'>
 <div style='flex:1;border:3px solid {GOLD};border-radius:20px;padding:26px;font-size:32px;font-weight:800'>📌 Save this<div style='font-size:24px;font-weight:500;color:{DEK};margin-top:8px'>for reference</div></div>

@@ -75,7 +75,7 @@ render("MX01_3", page(MX, "01 · 3/4", "Every mix fell <em>less than either one 
 # ---- slide 4: lesson
 render("MX01_4", page(MX, "01 · 4/4", "The lesson", "", 0, None, 0, 0, SRC + ". Educational only, not financial advice. Past returns don't guarantee future results",
 f"""<div style='position:absolute;left:72px;right:72px;top:320px;font-family:Lora;font-weight:700;font-size:60px;line-height:1.16'>Stocks can crash in a few years. <span style='color:{BLUE}'>Bonds can lose to inflation for decades.</span> <span style='color:{GOLD}'>Together, they fell less.</span></div>
-<div style='position:absolute;left:72px;right:72px;top:740px;font-size:32px;line-height:1.4;color:{DEK}'>The trade-off: compounded growth after inflation was {cg[1.0]:.1f}% a year for all stocks, {cg[0.5]:.1f}% for 50/50 and {cg[0.0]:.1f}% for all bonds.</div>
+<div style='position:absolute;left:72px;right:72px;top:620px;font-size:32px;line-height:1.4;color:{DEK}'>The trade-off: compounded growth after inflation was {cg[1.0]:.1f}% a year for all stocks, {cg[0.5]:.1f}% for 50/50 and {cg[0.0]:.1f}% for all bonds.</div>
 <div style='position:absolute;left:72px;right:72px;top:930px;display:flex;gap:28px'>
 <div style='flex:1;border:3px solid {GOLD};border-radius:20px;padding:26px;font-size:32px;font-weight:800'>📌 Save this<div style='font-size:24px;font-weight:500;color:{DEK};margin-top:8px'>for reference</div></div>
 <div style='flex:1;border:3px solid {INK};border-radius:20px;padding:26px;font-size:32px;font-weight:800'>➕ Follow<div style='font-size:24px;font-weight:500;color:{DEK};margin-top:8px'>a century of stocks, bonds and cash, tested</div></div></div>

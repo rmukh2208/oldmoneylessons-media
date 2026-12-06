@@ -58,7 +58,8 @@ html,body{{width:1080px;height:1350px;overflow:hidden;background:{BG};color:{INK
 .orn{{position:absolute;color:{GOLD};font-size:18px;opacity:.8}}
 .tag{{position:absolute;left:72px;right:72px;top:62px;display:flex;justify-content:space-between;align-items:baseline;font-size:21px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:{GOLD}}}
 .tag b{{font-family:Lora;font-style:italic;font-weight:700;letter-spacing:.02em;text-transform:none;font-size:26px;color:{GOLD}}}
-h1{{font-family:Lora;font-weight:700;font-size:60px;line-height:1.08;letter-spacing:-.01em}}
+h1{{font-family:Lora;font-weight:700;font-size:60px;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}}
+body div{{text-wrap:pretty}}
 h1 em{{font-style:italic;color:{GOLD}}}
 .head{{position:absolute;left:72px;right:72px;top:128px}}
 .dek{{margin-top:16px;font-size:28px;line-height:1.38;color:{DEK}}}

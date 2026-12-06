@@ -43,9 +43,9 @@ pct = lambda x: f"{x:.1f}%"
 render("MX02_1", page(MX, "02 · 1/4", f"For 41 years, <span style='color:{GOLD}'>U.S.</span> and <span style='color:{BLUE}'>international</span> stocks <em>were roughly tied.</em>", "", 0, None, 0, 0, SRC,
 f"""<div style='position:absolute;left:72px;right:72px;top:400px'>
 <div style='font-size:30px;font-weight:700;color:{DEK}'>Compounded yearly return, {Y0}–2010:</div>
-<div style='display:flex;gap:80px;margin-top:20px'>{hero('U.S.', pct(pre_U), GOLD, 150)}{hero('INTERNATIONAL', pct(pre_I), BLUE, 150)}</div>
+<div style='display:flex;gap:80px;margin-top:20px'><div style='width:420px'>{hero('U.S.', pct(pre_U), GOLD, 150)}</div>{hero('INTERNATIONAL', pct(pre_I), BLUE, 150)}</div>
 <div style='font-size:30px;font-weight:700;color:{DEK};margin-top:50px'>2011–2025:</div>
-<div style='display:flex;gap:80px;margin-top:20px'>{hero('U.S.', pct(post_U), GOLD, 150)}{hero('INTERNATIONAL', pct(post_I), BLUE, 150)}</div></div>
+<div style='display:flex;gap:80px;margin-top:20px'><div style='width:420px'>{hero('U.S.', pct(post_U), GOLD, 150)}</div>{hero('INTERNATIONAL', pct(post_I), BLUE, 150)}</div></div>
 {foot(1070)}<div style='position:absolute;right:72px;top:1190px;font-size:30px;font-weight:800;color:{GOLD}'>Swipe →</div>"""))
 # ---- slide 2: decades
 f = fig(1000, 600); ax = f.add_axes([0.02, 0.14, 0.96, 0.80]); style(ax, ygrid=False)
@@ -76,7 +76,7 @@ render("MX02_3", page(MX, "02 · 3/4", f"<span style='color:{BLUE}'>Internationa
  callout(f"Year-end values, {Y0}–2010: <b style='color:{BLUE}'>international</b> was ahead in {lead_I} of {k10} years. <b style='color:{GOLD}'>The U.S.</b> has been ahead every year since {us_for_good} and finished 2025 at <b style='color:{GOLD}'>${pU[-1]:.0f}</b> vs <b style='color:{BLUE}'>${pI[-1]:.0f}</b>.", 1010)))
 # ---- slide 4: lesson
 render("MX02_4", page(MX, "02 · 4/4", "The takeaway", "", 0, None, 0, 0, SRC + ". Educational only, not financial advice",
-f"""<div style='position:absolute;left:72px;right:72px;top:320px;font-family:Lora;font-weight:700;font-size:60px;line-height:1.16'>The U.S. lead is <span style='color:{GOLD}'>mostly a post-2010 story.</span> Through 2010, <span style='color:{BLUE}'>the two were roughly even.</span></div>
+f"""<div style='position:absolute;left:72px;right:72px;top:320px;font-family:Lora;font-weight:700;font-size:60px;line-height:1.16'>The U.S. lead is <span style='color:{GOLD}'>mostly a <span style='white-space:nowrap'>post-2010</span> story.</span> Through 2010, <span style='color:{BLUE}'>the two were roughly even.</span></div>
 <div style='position:absolute;left:72px;right:72px;top:700px;font-size:32px;line-height:1.4;color:{DEK}'>Over the full {N} years: <b style='color:{GOLD}'>{pct(cU)} a year for the U.S.</b>, <b style='color:{BLUE}'>{pct(cI)} for international</b>. International beat the U.S. in {beat} of the {N} single years, and which one was ahead overall changed {changes} times.</div>
 <div style='position:absolute;left:72px;right:72px;top:880px;display:flex;gap:28px'>
 <div style='flex:1;border:3px solid {GOLD};border-radius:20px;padding:26px;font-size:32px;font-weight:800'>📌 Save this<div style='font-size:24px;font-weight:500;color:{DEK};margin-top:8px'>for reference</div></div>

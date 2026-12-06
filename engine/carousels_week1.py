@@ -4,6 +4,7 @@ exec(open('research_posts.py').read().split('# ================= LV04')[0])
 from omlib import plt
 IF = "Investor Files"
 def big(t, c, s=200): return f"<div style='font-family:Anton;font-size:{s}px;line-height:1.02;color:{c}'>{t}</div>"
+def yl(t, c): return f"<div style='font-size:40px;font-weight:800;letter-spacing:.08em;color:{c};margin-top:34px'>{t}</div>"
 def lbl(t): return f"<div style='font-size:34px;font-weight:700;color:{DEK};margin-top:28px'>{t}</div>"
 def hook(name, series, num, head, body, src):
     render(name, page(series, num, head, "", 0, None, 0, 0, src,
@@ -96,8 +97,8 @@ theme('oxblood')
 P = {int(y): (int(p), int(i)) for y, p, i in re.findall(r"(\d{4}):\((\d+),(\d+)\)", src)}
 rat = {y: P[y][0] / P[y][1] for y in sorted(P)}; pkY = max(rat, key=rat.get)
 print("D", round(rat[1975], 2), pkY, round(rat[pkY], 2), round(rat[2006], 2), round(rat[2024], 2))
-hook("W1D_1", HR, "01 · 1/4", "What a home costs, in years of pay", lbl("Median home, in years of a typical under-40 household's income. 1975:")
-     + big(f"{rat[1975]:.1f} years", INK, 190) + lbl("2024:") + big(f"{rat[2024]:.1f} years", RED, 230), "Pew Research Center analysis of Census data, inflation-adjusted")
+hook("W1D_1", HR, "01 · 1/4", "What a home costs, <em>in years of pay</em>", lbl("A median home, in years of a typical under-40 household's income:")
+     + yl("1975", INK) + big(f"{rat[1975]:.1f} years", INK, 190) + yl("2024", RED) + big(f"{rat[2024]:.1f} years", RED, 230), "Pew Research Center analysis of Census data, inflation-adjusted")
 shutil.copy("final/HR01_housing.png", "final/W1D_2.png")
 f = fig(1000, 620); ax = f.add_axes([0.08, 0.12, 0.84, 0.84]); style(ax)
 xs, ys = list(rat), list(rat.values()); ax.fill_between(xs, ys, 2, color=RED, alpha=.12); gline(ax, xs, ys, RED, 7)
