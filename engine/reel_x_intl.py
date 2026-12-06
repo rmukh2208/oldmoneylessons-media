@@ -32,4 +32,4 @@ def up(t):
     tips.update(yrs[n - 1], [pU[n - 1], pI[n - 1]])
     e1.set_text(f"International led in {lead_I} of the first 41 years." if t >= 9.0 else ""); e2.set_text(f"The U.S. has led every year since {us_since}." if t >= 9.0 else "")
 hk = make_hook(f, BG, [(f"${pU[-1]:.0f}", "U.S. STOCKS", GOLD), (f"${pI[-1]:.0f}", "INTERNATIONAL", BLUE)], "$1 each in 1970.\nSo why was it a tie for 41 years?")
-save(f, card, BG, up, "REEL_X_intl", seed=5, hook=hk)
+save(f, card, BG, up, "REEL_X_intl", seed=5)

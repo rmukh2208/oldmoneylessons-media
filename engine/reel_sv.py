@@ -40,4 +40,4 @@ def up(t):
     e2.set_text(f"But big growth won every one starting {since} or later." if t >= 9 else "")
 kfmt = lambda v: f"${v/1000:,.0f}K"
 hk = make_hook(f, BG, [(kfmt(SV[-1]), "SMALL VALUE", GREEN), (kfmt(BG_[-1]), "BIG GROWTH", BLUE)], f"Same $1. Same {len(Y)} years.\nBut watch the last 20.")
-save(f, card, BG, up, "REEL_SV", seed=8, hook=hk)
+save(f, card, BG, up, "REEL_SV", seed=8)

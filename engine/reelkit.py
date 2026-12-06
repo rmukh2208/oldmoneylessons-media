@@ -119,7 +119,8 @@ class TipLabels:
         x0, x1 = self.ax.get_xlim(); pad = (x1 - x0) * 0.015
         lo, hi = self.ax.get_ylim(); log = self.ax.get_yscale() == "log"
         tr = (lambda v: math.log10(v)) if log else (lambda v: v); inv = (lambda v: 10 ** v) if log else (lambda v: v)
-        minsep = (tr(hi) - tr(lo)) * 0.09
+        nl = max(t.get_text().count("\n") + 1 for t in self.t)
+        minsep = (tr(hi) - tr(lo)) * 0.075 * nl
         order = sorted([i for i in range(len(ys)) if show[i]], key=lambda i: ys[i], reverse=True)
         placed = []
         for i in order:

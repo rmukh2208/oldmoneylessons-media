@@ -35,4 +35,4 @@ def up(t):
         x = v * a; b.set_width(x); l.set_text(fmt(x) if t > 0.3 else ""); l.set_position(((x + 8) if x >= 0 else 8, l.get_position()[1])); l.set_ha("left")
     e1.set_text("Hospitals, tuition, child care and gas outran pay." if t >= 8 else ""); e2.set_text("Adjusted for quality, TVs and computers fell 90%+." if t >= 8 else "")
 hk = make_hook(f, BG, [(fmt(vals[0][1]), "HOSPITAL SERVICES", RED), (fmt(vals[-1][1]), "TELEVISIONS", GREEN)], "Jan 2000 to Oct 2026. Pay: " + fmt(PAY) + ".\nWhere did your money go?")
-save(f, card, BG, up, "REEL_P2000", seed=7, hook=hk)
+save(f, card, BG, up, "REEL_P2000", seed=7)
