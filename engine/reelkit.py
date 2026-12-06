@@ -8,7 +8,7 @@ from matplotlib.patches import Rectangle, Polygon
 for p in ["/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf", "/usr/share/fonts/truetype/google-fonts/Lora-Variable.ttf"] + ["/usr/share/fonts/opentype/inter/Inter-%s.otf" % w for w in ("Regular", "Bold", "SemiBold")]:
     fm.fontManager.addfont(p)
 plt.rcParams.update({"font.family": "Inter"})
-THEMES = {"navy": "#0B1020", "green": "#0B1A14", "oxblood": "#1A0B0E", "plum": "#120C22", "teal": "#071718"}
+THEMES = {"navy": "#0B1020", "green": "#0B1A14", "oxblood": "#1A0B0E", "plum": "#120C22", "teal": "#071718", "slate": "#11100E"}
 INK, MUTED, GOLD, RED, GREEN, BLUE = "#F4EDE1", "#B5AFC2", "#F2C14E", "#FF6B5B", "#5FD3A6", "#8FB8FF"
 GRIDC = "#2A2F48"
 FPS = 30
