@@ -262,7 +262,8 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 - Every text beat stays on screen for 0.4s per word, with a 2.5s minimum. Captions that follow a chart race get their own time slice, so the race slows down for each one (see seg_x in hook_bea.py / hook_ath.py, stored in project files research/ath-vs-dips/).
 - Open with a short, grabbing text hook, not just the numbers. Owner's pick: "The worst investor in history still won."
 - A/B test running: word-by-word hook reveal (Bea vs Carl) vs the whole hook at once (Hank vs Dina). Tags "Hook test: word reveal" and "Hook test: instant". Neither is the default until Growth reads the skip rates.
-- Music: no generated synth. Use real licensed tracks the owner supplies (this workspace's network blocks free music sites). Keep a license note per track.
+- Music (owner, Dec 6: "Just make sound that doesnt have as much terrible fake drum"): engine/music.py is now a calm bed with a soft pad, slow chords and sparse piano-like notes, warm low-pass, no drums or beat, and a gentle swell at the bar reveal (MUSIC_SWELL env). The old synth is kept as music_synth_old.py, never use it. Real licensed tracks from the owner may replace it.
+- Hank vs Dina timing: 0.6s per word with a 3.5s minimum (owner said 0.4s was still too fast). Use 0.6s per word for all beats.
 
 ## Reels safe zone (added Dec 6, after the first Reel went live)
 - Instagram covers the bottom ~450px (caption, name, "View insights"), the right ~150px (like, comment, share) and the top ~230px of a 1080×1920 Reel.

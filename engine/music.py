@@ -1,44 +1,55 @@
-"""Original lo-fi background loop, generated in code (fully owned, no licensing)."""
-import numpy as np, wave, sys
-SR = 44100; dur = float(sys.argv[1]) if len(sys.argv) > 1 else 13.0
-seed = int(sys.argv[2]) if len(sys.argv) > 2 else 0
-out_path = sys.argv[3] if len(sys.argv) > 3 else "final/music.wav"
-BPM = [84, 78, 90, 96, 80][seed % 5]; beat = 60 / BPM
-n = int(SR * dur); t = np.arange(n) / SR; out = np.zeros(n)
-def env(L, a=0.01, r=0.3):
-    e = np.ones(L); A = int(a * SR); e[:A] = np.linspace(0, 1, A); e *= np.exp(-np.arange(L) / (r * SR)); return e
-def note(f, start, length, vol, r=0.8, harm=(1, .5, .25)):
-    s = int(start * SR); L = min(int(length * SR), n - s)
+"""Calm organic bed (owner, Dec 6: no fake drums, less cheesy synth). Soft pad, sparse piano-like notes, warm low-pass,
+slow chords, gentle swell. Usage: python3 music.py T seed out.wav [swell_time]"""
+import sys, numpy as np, wave
+import os
+T = float(sys.argv[1]); seed = int(sys.argv[2]); out = sys.argv[3]; swell = float(sys.argv[4]) if len(sys.argv) > 4 else float(os.environ.get("MUSIC_SWELL", T * 0.62))
+SR = 44100; rng = np.random.default_rng(seed); N = int(SR * (T + 1)); t = np.arange(N) / SR
+def hz(m): return 440 * 2 ** ((m - 69) / 12)
+prog = [[45, 52, 57, 60, 64], [41, 48, 53, 57, 60], [48, 55, 60, 64, 67], [43, 50, 55, 59, 62]]  # Am F C G, low voicings
+if seed % 2: prog = [[45, 52, 57, 60, 64], [50, 57, 62, 65, 69], [41, 48, 53, 57, 60], [40, 47, 52, 56, 59]]  # Am Dm F E
+CH = 6.0
+pad = np.zeros(N)
+for ci in range(int(T // CH) + 2):
+    s0 = ci * CH; notes = prog[ci % 4]
+    seg = (t >= s0 - 1.5) & (t < s0 + CH + 1.5); tt = t[seg] - s0
+    env = np.clip((tt + 1.5) / 2.0, 0, 1) * np.clip((CH + 1.5 - tt) / 2.0, 0, 1)
+    for m in notes[:4]:
+        f = hz(m)
+        for det in (-0.12, 0.0, 0.11):
+            ff = f * 2 ** (det / 12)
+            ph = rng.uniform(0, 6.28)
+            pad[seg] += env * (np.sin(2 * np.pi * ff * tt + ph) + 0.25 * np.sin(4 * np.pi * ff * tt + ph) + 0.08 * np.sin(6 * np.pi * ff * tt)) / 12
+piano = np.zeros(N)
+def note(at, m, vel):
+    i0 = int(at * SR); L = int(SR * 4.0); L = min(L, N - i0)
     if L <= 0: return
-    tt = np.arange(L) / SR
-    w = sum(h * np.sin(2 * np.pi * f * (k + 1) * tt) for k, h in enumerate(harm))
-    out[s:s + L] += vol * w * env(L, 0.02, r)
-# chords (Am7 - Fmaj7 - Cmaj7 - G6), 2 bars each... 1 bar each, 4 beats
-PROGS = [
- [[220, 261.6, 329.6, 392], [174.6, 220, 261.6, 329.6], [130.8, 196, 246.9, 329.6], [196, 246.9, 293.7, 329.6]],
- [[146.8, 174.6, 220, 261.6], [196, 246.9, 293.7, 349.2], [130.8, 164.8, 196, 246.9], [220, 261.6, 329.6, 392]],
- [[164.8, 196, 246.9, 293.7], [130.8, 164.8, 196, 246.9], [146.8, 185, 220, 261.6], [196, 246.9, 293.7, 349.2]],
- [[174.6, 220, 261.6, 329.6], [196, 233.1, 293.7, 349.2], [220, 261.6, 329.6, 392], [130.8, 164.8, 196, 233.1]],
- [[196, 246.9, 293.7, 369.9], [164.8, 196, 246.9, 293.7], [130.8, 164.8, 196, 246.9], [146.8, 185, 220, 293.7]]]
-prog = PROGS[seed % 5]
-bar = 4 * beat; i = 0; tm = 0
-while tm < dur:
-    for f in prog[i % 4]: note(f, tm, bar, 0.055, r=1.6, harm=(1, .3, .1))
-    note(prog[i % 4][0] / 2, tm, bar, 0.12, r=1.0, harm=(1, .2))  # bass
-    for b in range(4):  # kick + hat
-        s = int((tm + b * beat) * SR)
-        if b in (0, 2) and s < n:
-            L = min(int(0.25 * SR), n - s); tt = np.arange(L) / SR
-            out[s:s + L] += 0.5 * np.sin(2 * np.pi * (55 + 60 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 14)
-        for h in (0, 0.5):
-            s2 = int((tm + (b + h) * beat) * SR)
-            if s2 < n:
-                L = min(int(0.05 * SR), n - s2); out[s2:s2 + L] += 0.04 * np.random.default_rng(s2).standard_normal(L) * np.exp(-np.arange(L) / (0.01 * SR))
-    tm += bar; i += 1
-# soft fade in/out, vinyl warmth (gentle lowpass via moving average)
-k = 6; out = np.convolve(out, np.ones(k) / k, mode="same")
-fi, fo = int(0.6 * SR), int(1.2 * SR); out[:fi] *= np.linspace(0, 1, fi); out[-fo:] *= np.linspace(1, 0, fo)
-out = out / np.max(np.abs(out)) * 0.6
-st = (np.stack([out, out], 1) * 32767).astype(np.int16)
-with wave.open(out_path, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(st.tobytes())
-print("ok", dur)
+    tt = np.arange(L) / SR; f = hz(m); sig = np.zeros(L)
+    for k, a in enumerate((1.0, 0.45, 0.22, 0.12, 0.06), 1):
+        fk = f * k * np.sqrt(1 + 0.0004 * k * k)
+        sig += a * np.sin(2 * np.pi * fk * tt) * np.exp(-tt * (1.1 + 0.9 * k))
+    sig *= np.clip(tt / 0.006, 0, 1) * vel
+    piano[i0:i0 + L] += sig
+tm = 1.2
+while tm < T - 1:
+    ci = int(tm // CH); chord = prog[ci % 4]
+    m = rng.choice(chord[2:]) + 12 * rng.choice([0, 0, 1])
+    note(tm, int(m), rng.uniform(0.10, 0.17))
+    tm += rng.choice([1.5, 2.0, 2.0, 3.0])
+# warm low-pass (one-pole x2) and simple reverb
+def lp(x, fc):
+    a = np.exp(-2 * np.pi * fc / SR); y = np.zeros_like(x); acc = 0.0
+    from scipy.signal import lfilter
+    return lfilter([1 - a], [1, -a], x)
+mix = 0.9 * pad + piano
+mix = lp(lp(mix, 2200), 2200)
+ir_len = int(SR * 2.2); ir = rng.standard_normal(ir_len) * np.exp(-np.arange(ir_len) / SR * 3.0); ir[0] = 1.0; ir /= np.sqrt(np.sum(ir ** 2))
+from scipy.signal import fftconvolve
+wet = fftconvolve(mix, ir)[:N]
+mix = 0.65 * mix + 0.35 * wet * 0.6
+gain = 0.75 + 0.35 * np.exp(-((t - swell - 1.0) / 2.5) ** 2) + 0.15 * np.clip((t - swell) / 3, 0, 1)
+mix *= gain
+mix *= np.clip(t / 1.0, 0, 1) * np.clip((T - t) / 1.5, 0, 1)
+mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.5
+st = np.stack([mix, np.roll(mix, int(SR * 0.012))], 1)
+with wave.open(out, 'wb') as w:
+    w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((st * 32767).astype(np.int16).tobytes())

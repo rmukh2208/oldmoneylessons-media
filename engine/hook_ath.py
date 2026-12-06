@@ -39,7 +39,7 @@ pt = bx.text(1.62, PUT, "", ha="right", va="center", fontsize=20, fontweight="bo
 cap = f.text(0.07, 0.398, "", fontsize=34, fontweight="bold", color=INK, va="top", linespacing=1.2)
 f.text(0.07, 0.288, __import__('textwrap').fill("Not adjusted for inflation. S&P 500 with dividends, Dec 1986 to Nov 2026. Cash waits in 3-month T-bills. Since 1950, record-high buying beat waiting for a 20% drop in 59% of 40-year periods, and in all starting 1970 or later. No taxes or fees. Past returns don't guarantee future results.", 100), fontsize=16, color=MUTED, va="bottom", linespacing=1.3)
 
-def rd(txt): return max(2.5, 0.4 * len(txt.replace("\n", " ").split()))  # reading time rule
+def rd(txt): return max(3.5, 0.6 * len(txt.replace("\n", " ").split()))  # reading time rule
 def seg_x(t, keys):
     """keys: list of (time, x). Piecewise linear x(t) so each caption segment gets its own reading time."""
     if t <= keys[0][0]: return keys[0][1]
@@ -67,17 +67,16 @@ def beats(t, plan):
         if s0 <= t < s1: art.set_text(txt); art.set_color(col); used.add(id(art))
     return used
 
-H_END = 3.6
+H_END = 5.4
 B2 = "Hank only buys at\nrecord highs."; B3 = "Dina waits for\na 20% drop."
 T2 = H_END + rd(B2); T3 = T2 + rd(B3)
-CAPS = [("Hank buys at record highs.", 1987.83, A_C), ("1987 crash.\nDina finally buys.", 1988.42, B_C),
-        ("No 20% drop for 13 years.\nDina waits.", 2001.17, B_C), ("2000 to 2013: almost no\nrecord highs. Hank waits.", 2013.17, A_C),
-        ("No 20% drop for 11 years.\nDina waits again.", 2022.75, B_C), ("2022: Dina buys.\nThen waits again.", X[-1], B_C)]
+CAPS = [("1987 crash.\nDina finally buys.", 1988.42, B_C), ("No 20% drop for 13 years.\nDina waits.", 2001.17, B_C),
+        ("2000 to 2013: almost no\nrecord highs. Hank waits.", 2013.17, A_C), ("No 20% drop for 11 years.\nDina waits again.", X[-1], B_C)]
 keys = [(T3, X[0])]; tt = T3
 for txt, xe, _ in CAPS: tt += rd(txt) + 0.2; keys.append((tt, xe))
 R1 = tt; OL = "Both put in \\$240K.\nWho came out ahead?"; TB = R1 + rd(OL)
 C1 = f"Waiting for the dip cost\nDina {km(A[-1] - B[-1])}.".replace("$", "\\$"); TW = f"Buying every single month\nbeat both: {km(DCA)}.".replace("$", "\\$")
-TC1 = TB + 2.0; TW0 = TC1 + 6.0; T = TW0 + 8.0
+TC1 = TB + 2.0; TW0 = TC1 + 6.5; T = TW0 + 9.0
 print("timeline", dict(T2=T2, T3=T3, race_end=round(R1, 1), bars=round(TB, 1), T=round(T, 1)))
 def up(t):
     if t < H_END: k = len(HOOK); hk.set_text(" ".join(HOOK[:k]).replace("\n ", "\n"))
@@ -107,4 +106,5 @@ def up(t):
     if t < TC1: cap.set_text("")
     elif t < TW0: cap.set_color(B_C); cap.set_text(C1)
     else: cap.set_color(INK); cap.set_text(TW)
+import os; os.environ["MUSIC_SWELL"] = str(TB)
 reelkit.save(f, card, BG, up, "REEL_H2_ATH", T=T, card_at=999, seed=52)

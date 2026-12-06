@@ -107,4 +107,5 @@ def up(t):
     elif t < TK0: cap.set_color(RED); cap.set_text(C1)
     elif t < RW0: cap.set_color(INK); cap.set_text(TK)
     else: cap.set_color(A_C); cap.set_text(RW)
+import os; os.environ["MUSIC_SWELL"] = str(TB)
 reelkit.save(f, card, BG, up, "REEL_H1_BEA", T=T, card_at=999, seed=51)
