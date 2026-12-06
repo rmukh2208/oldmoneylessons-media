@@ -184,3 +184,8 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 | Dec 6 | FIRE 01 slides 2, 4 | "Barely moves" / "half a point" true only for the worst case; now say "worst-case" | Independent review |
 | Dec 6 | FIRE 01 slide 3 | Headline said "failed" while chart showed share that lasted; chart flipped to share that ran out | Visual/clarity check |
 | Dec 6 | FIRE 01 slide 4 | Missing past-performance line; CTA "before you pick a number" nudged personal use | Independent review |
+
+## Daily idea lab (owner, Dec 6: "keep pushing and exploring new ideas daily")
+A scheduled task runs every day at 5:53pm ET. It researches one new idea, builds it as a finished draft with all 6 quality-control rounds, and saves it to queue/daily/ (queue.json, status "ready"). It never touches Buffer.
+Rotation: Mon/Thu FIRE, Tested · Tue History Rhymes or Rates, Explained (this week's news) · Wed The Long View or Sounds Wrong · Fri Investor Files or Money at the Movies · weekends wildcard.
+The weekly growth manager plans each week from the best "ready" items in queue/daily first, marks them used, and keeps the alternating Reel/carousel rhythm.
