@@ -88,10 +88,12 @@ Series and themes:
 - Sounds Wrong. It's True. (plum): counterintuitive truths, quizzes (2-slide: question, then answer).
 - History Rhymes (oxblood): today's news against history. Use for the 2 news posts per week.
 - Investor Files (forest green): famous investors and their numbers.
+- The Mix (slate, added Dec 6 at the owner's request): asset allocation and historical returns. Stocks vs bonds vs cash mixes, AND what goes inside the stock side: U.S. vs international, emerging markets, small vs large, value vs growth, REITs, gold. Always say which index stands for each asset, the period, nominal or after inflation, and year-end vs intra-year. Engine: mix_research.py (1928-2025 stock/bond/cash), intl_data.py (1970-2025 S&P 500 and MSCI EAFE, MSCI EM from 1988).
 - FIRE, Tested (teal; renamed from Freedom Math on Dec 6 at the owner's request): FIRE, financial independence and early retirement, tested against real history: savings rate vs years to independence, safe withdrawal rates over 40-50 year retirements, Coast FI, sequence risk for early retirees, what fees and taxes do to the timeline. Educational and generic only: never tell anyone when they can retire or what to do; always state the assumptions (real returns, 25x spending, no taxes or fees) on the image.
 Gold rule tag with series name and "No. XX". Callout box with gold left border for the one-line lesson. Check every render with the Read tool, also at a third of size, for overlaps and clipped text.
 
 ## Series numbering (last used)
+- The Mix: 02 (No. 01 bonds vs stocks after inflation; No. 02 U.S. vs international; both in queue/the-mix, not yet scheduled)
 - The Long View: 07
 - Sounds Wrong. It's True.: 05
 - History Rhymes: 02
@@ -187,5 +189,14 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 
 ## Daily idea lab (owner, Dec 6: "keep pushing and exploring new ideas daily")
 A scheduled task runs every day at 5:53pm ET. It researches one new idea, builds it as a finished draft with all 6 quality-control rounds, and saves it to queue/daily/ (queue.json, status "ready"). It never touches Buffer.
-Rotation: Mon/Thu FIRE, Tested · Tue History Rhymes or Rates, Explained (this week's news) · Wed The Long View or Sounds Wrong · Fri Investor Files or Money at the Movies · weekends wildcard.
+Rotation: Mon FIRE, Tested · Thu The Mix · Tue History Rhymes or Rates, Explained (this week's news) · Wed The Long View or Sounds Wrong · Fri Investor Files or Money at the Movies · weekends wildcard.
 The weekly growth manager plans each week from the best "ready" items in queue/daily first, marks them used, and keeps the alternating Reel/carousel rhythm.
+
+## The Mix research queue
+- DONE No. 01: after inflation, 10-yr Treasuries fell 56% (1940-81) vs stocks 55% (1928-31); every 10-90% mix fell less.
+- DONE No. 02: international (MSCI EAFE) beat the U.S. in 27 of 56 years; ahead in 31 of the first 41 year-ends; U.S. ahead for good since 2011.
+- Emerging markets since 1988: biggest swings, best and worst years (intl_data.EM).
+- REITs vs stocks since 1972; gold vs stocks; small vs large; value vs growth (needs a source: Ken French library is blocked from the shell; use the cloud browser on a page that shows the table, cross-check 2 years against the index provider).
+- A U.S./international 50/50 split vs either alone (1970-2025: 10.4% a year vs 11.1% and 9.3%).
+- Cash (T-bills) after inflation by decade.
+Data note: intl_data.py comes from Novel Investor's historical-returns table (read in the cloud browser), with MSCI EAFE 2012/2013 cross-checked against MSCI's factsheet. Its S&P 500 column differs from Damodaran by up to 1.1 points a year: never mix the two sources in one post.
