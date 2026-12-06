@@ -40,6 +40,18 @@ Log every error caught, and the round that caught it, in the Error log at the bo
 - QUIZ every week: a 2-slide Sounds Wrong true-or-false (question slide, answer slide).
 - Single-image posts are fine for news posts and simple comparisons.
 
+## Simplicity rules (owner, Dec 5): make each point simply and effectively
+Inspired by the best faceless finance pages, in our own brand:
+- ONE point per post. If it needs a paragraph to explain, split it or cut it.
+- Few words, big text: body text at least 36px, at most about 25 words per text block, numbers highlighted in color.
+- Tell it as a mini story where possible: named fictional characters (Ann, Ben...) shown with Noto emoji people (free license; never Apple emoji art), walking through the scenario step by step, ending on one huge number.
+- One hero number per slide, as large as fits (150px+), gradient or accent color.
+- Charts only when they add something the story can't: thick bars, few labels, the story's characters labeled on the chart.
+- Template: engine/v3lib.py (story layout: Lora headline with gold accent word, gold rules, letter-spaced OLD MONEY LESSONS footer); example: samples/SAMPLE_1.png and SAMPLE_2.png.
+
+## Posting rhythm (owner, Dec 5)
+Alternate formats daily: a Reel every other day (about 3-4 per week, they reach non-followers) and a carousel or quiz on the days between. Reels use the same simple story: characters, a few short lines, the number counting up, under 15 seconds.
+
 ## Content rules that grow the page
 - Lead with a myth people believe, then bust it with data.
 - Make it personal: "find your birth year", "what did your house cost in hours of work", "where would you have sold".
