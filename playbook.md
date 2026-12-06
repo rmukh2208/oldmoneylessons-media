@@ -280,3 +280,10 @@ Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with 
 - Leading indicators at historical extremes or turning points as data releases: yield curve, Sahm rule, claims, permits, sentiment, hours, CFNAI, NFCI, HY spreads, lending standards.
 - Rules: history only. Show the full hit AND miss record. Never say what happens next; no recession, rate or asset calls. Caption line: "Past signals, not a forecast."
 - Do not publish until the owner gives the go-ahead.
+
+## Every post must be useful for decisions (owner, Dec 6)
+- Owner: "give content people can use to make actual investment decisions." Population Trends posts must also explain why the data matters for the economy and markets, not just show it.
+- Every post ends with a "Why it matters" or "What this means" beat that links the data to a real money decision: how much to save, how long money has to last, how much risk a mix carried, how often a rule held up, what a choice cost historically.
+- Write it as a tradeoff or a base rate the reader applies themselves ("a 60/40 mix lost X% in its worst year, stocks alone lost Y%"; "a 4% withdrawal ran out in Z of N 40-year periods").
+- Limits stay the same: no buy/sell calls, no named funds or stocks to buy, no forecasts, no "you should" aimed at a reader's own situation. Caption keeps "Educational only, not financial advice."
+- The weekly growth manager and the daily idea lab both apply this to every draft; QC round 1 now checks it ("Would a reader know what to do with this?").

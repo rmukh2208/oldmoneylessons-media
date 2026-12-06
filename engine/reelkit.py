@@ -87,10 +87,10 @@ def save(f, card, BG, update, name, T=15, card_at=13.0, seed=0, hook=None, hook_
         def update(t):
             hook.set_visible(t < hook_s); inner(max(0.0, t - hook_s))
         hook.set_visible(True); inner(0.0); check_safe(f, f"{name}@hook")
-    for t in (0.5, 5.0, 9.0, 10.0, 12.9):
+    for t in (0.5, 5.0, 9.0, 10.0, 12.9, min(T - 2.5, 16.0)):
         update(t + (hook_s if hook is not None else 0)); card.set_visible(False); check_safe(f, f"{name}@{t}s")
     if os.environ.get("PREVIEW"):
-        for t in ((0.7,) if hook is not None else ()) + (10.0 + (hook_s if hook is not None else 0), 13.5 + (hook_s if hook is not None else 0)):
+        for t in ((0.7,) if hook is not None else ()) + (10.0 + (hook_s if hook is not None else 0), min(T - 2.5, 15.0) + (hook_s if hook is not None else 0), T - 1 + (hook_s if hook is not None else 0)):
             update(t); card.set_visible(t >= card_at); f.savefig(f"final/{name}_t{int(t)}.png", facecolor=BG, dpi=72)
         return
     def upd(k):
