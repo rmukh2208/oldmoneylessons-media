@@ -120,6 +120,7 @@ Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treas
 - Money at the Movies series (titles and real data only, no stills): Wall Street 1987 ($1,000 that year became about $63k by 2025), Mary Poppins 1964, Back to the Future 1985 to 2015, The Big Short.
 
 ## Week of Dec 6 (set up Dec 5)
+Dec 6 update: Dec 11 2pm slot is now FIRE, Tested No. 01 (posts/2026-12-11-fire01), replacing the cash-after-inflation carousel W1F, which overlapped Saturday's cash Reel. W1F is a backup; don't reuse it within a week of a cash-vs-inflation post.
 Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); carousels Dec 7, 9, 11, 13. The carousel versions of the four Reel stories (posts/2026-12-06-v4/W1A, W1C, W1E, W1G) are unused backups; reuse them only weeks later and fix W1E first: its slides say "1928 high", which must become "end-1928 level" with the note that the Sept 1929 peak was higher. Daily post checks run 20 minutes after each slot; if a post fails, the backup goes out and the owner is told.
 
 ## Growth loop (every Sunday)
