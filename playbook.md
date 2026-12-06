@@ -84,6 +84,16 @@ Rank posts by saves + shares per 1,000 reach (not likes). Report the top and bot
 ## Visual system (engine/ in this repo)
 Copy engine/*.py to /home/claude/v2/ and run from there (paths are hardcoded). omlib.py has THEMES, page(), render(), gline(), fig(), style(), save(). 1080x1350, Playwright with /usr/bin/google-chrome --no-sandbox. Fonts: Lora 700 headlines, Anton big numbers, Inter body; text at least 24px, footer 22px.
 Series and themes:
+SERIES LABELS (owner, Dec 6: names must be plain so someone flipping through instantly knows the topic; no cute titles). Print exactly these labels on images:
+- Market History (navy) [was The Long View]
+- Famous Investors (green) [was Investor Files]
+- News vs. History (oxblood) [was History Rhymes]
+- True or False (plum) [was Sounds Wrong. It's True.]
+- Early Retirement (FIRE) (teal) [was FIRE, Tested]
+- Asset Allocation (slate) [was The Mix]
+- Interest Rates [was Rates, Explained]
+- Money at the Movies
+Series numbering continues under the new labels. Older notes below may still use the old names; they mean the same series.
 - The Long View (navy): long-run data, 1928-today.
 - Sounds Wrong. It's True. (plum): counterintuitive truths, quizzes (2-slide: question, then answer).
 - History Rhymes (oxblood): today's news against history. Use for the 2 news posts per week.

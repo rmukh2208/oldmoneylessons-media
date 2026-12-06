@@ -4,7 +4,7 @@ from swr_age import table
 import v4story as vs
 from v4story import coin, line, hero
 theme('teal'); vs.theme('teal')
-FM = "FIRE, Tested"; MIX = 0.75
+FM = "Early Retirement (FIRE)"; MIX = 0.75
 T = table(MIX); by = {r['age']: r for r in T}
 a65, a35 = by[65], by[35]
 sp65, sp35 = round(a65['worst'] * 1e6, -2), round(a35['worst'] * 1e6, -2)

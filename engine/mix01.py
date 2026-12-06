@@ -4,7 +4,7 @@ from mix_research import series, stats
 import v4story as vs
 from v4story import hero
 theme('slate'); vs.theme('slate')
-MX = "The Mix"; BLUE = "#8FB4E3"
+MX = "Asset Allocation"; BLUE = "#8FB4E3"
 SRC = "Original analysis of Damodaran (NYU Stern) returns; BLS CPI"
 ASSUME = "S&amp;P 500 with dividends and 10-year U.S. Treasuries, total returns after inflation. Year-end data, 1928–2025, rebalanced yearly. No fees or taxes."
 SHORT = "S&amp;P 500 and 10-yr Treasuries, after inflation, year-end 1928–2025. No fees or taxes."

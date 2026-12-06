@@ -4,7 +4,7 @@ from intl_data import SP, EAFE, Y0
 import v4story as vs
 from v4story import hero
 theme('slate'); vs.theme('slate')
-MX = "The Mix"; BLUE = "#8FB4E3"
+MX = "Asset Allocation"; BLUE = "#8FB4E3"
 SRC = "MSCI EAFE and S&amp;P 500 total returns in USD, via Novel Investor. Past returns don't guarantee future results"
 ASSUME = "International = MSCI EAFE: developed markets outside the U.S. and Canada; excludes emerging markets. U.S. = S&amp;P 500. Total returns with dividends, in U.S. dollars (currency moves included), before inflation and fees. Yearly returns are compounded. 1970–2025."
 foot = lambda top: f"<div style='position:absolute;left:72px;right:72px;top:{top}px;font-size:22px;line-height:1.35;color:{MUTED}'>{ASSUME}</div>"
