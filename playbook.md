@@ -273,6 +273,12 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 - Music (owner, Dec 6: "Just make sound that doesnt have as much terrible fake drum"): engine/music.py is now a calm bed with a soft pad, slow chords and sparse piano-like notes, warm low-pass, no drums or beat, and a gentle swell at the bar reveal (MUSIC_SWELL env). The old synth is kept as music_synth_old.py, never use it. Real licensed tracks from the owner may replace it.
 - Hank vs Dina timing: 0.6s per word with a 3.5s minimum (owner said 0.4s was still too fast). Use 0.6s per word for all beats.
 
+## Person color coding (owner, Dec 6: "Going forward, color code every sentence about the person so it matches with the chart and legend")
+- QC check: every on-screen sentence about one person is in that person's color (same as their line, bar, medallion and legend). Hooks about one person use their color. Sentences about both, or neither, stay white. Never put two people's sentences in one text block; split them into separate lines.
+
+## Simple 4-beat template (owner, Dec 6: "Something about our charts got overly complicated", trial)
+- engine/simple4.py: 1 hook, fully visible; 2 one line per person, in color, with medallion; 3 two bars with big numbers only (no line chart, years or captions); 4 one plain takeaway held about 10s. About 25 to 30s. Caveats go in the caption, not on screen. Takeaways state a lesson, never a directive.
+
 ## Reels safe zone (added Dec 6, after the first Reel went live)
 - Instagram covers the bottom ~450px (caption, name, "View insights"), the right ~150px (like, comment, share) and the top ~230px of a 1080×1920 Reel.
 - Every title, number, chart, payoff line and the brand bar stays inside x 0.065–0.86, y 0.245–0.88 (figure fractions). The space below that is background only.
