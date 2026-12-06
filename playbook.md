@@ -287,3 +287,4 @@ Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with 
 - Write it as a tradeoff or a base rate the reader applies themselves ("a 60/40 mix lost X% in its worst year, stocks alone lost Y%"; "a 4% withdrawal ran out in Z of N 40-year periods").
 - Limits stay the same: no buy/sell calls, no named funds or stocks to buy, no forecasts, no "you should" aimed at a reader's own situation. Caption keeps "Educational only, not financial advice."
 - The weekly growth manager and the daily idea lab both apply this to every draft; QC round 1 now checks it ("Would a reader know what to do with this?").
+- Backup: Cash Reel (reels/2026-12-week1d_G_cash.mp4), bumped from Sat Dec 12 by Population Trends No. 01; reuse in a later week.
