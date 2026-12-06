@@ -9,7 +9,7 @@ import icons
 ACC = GREEN  # coin accent
 BULB = "#FFE27A"  # bright bulb accent, lighter than Hank's gold
 def rd(txt): return max(3.5, 0.6 * len(txt.replace("\n", " ").split()))
-def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1, iconA="record_high", iconB="hourglass"):
+def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1, iconA="record_high", iconB="hourglass", labels=None):
     f, card, BG = setup("navy", "Market History", "", src)
     ov = f.add_axes([0, 0, 1, 1]); ov.set_xlim(0, 1); ov.set_ylim(0, 1); ov.axis("off"); ov.patch.set_alpha(0); ov.set_zorder(3)
     hk = f.text(0.07, 0.70, hook, fontsize=88, fontweight="bold", color=hook_col, va="top", linespacing=1.12)
@@ -20,8 +20,7 @@ def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeawa
         tx = f.text(0.175, cy, txt, fontsize=40, fontweight="bold", color=c, va="center", linespacing=1.15)
         rows.append([e, l, tx])
     def mk(kind, cx, cy, sz, c):
-        fn = getattr(icons, kind)
-        return fn(f, cx, cy, sz, c) if kind == "record_high" else fn(f, cx, cy, sz, c, BG)
+        return getattr(icons, kind)(f, cx, cy, sz, c, BG)
     icA = mk(iconA, 0.80, 0.775, 0.085, A_C); icB = mk(iconB, 0.80, 0.69, 0.085, B_C)
     icC = icons.coin(f, 0.10, 0.625, 0.058, ACC, BG)
     icK = icons.bulb(f, 0.105, 0.338, 0.075, BULB, BG)
@@ -43,7 +42,7 @@ def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeawa
         if on:
             p = ease(min((t - TBAR) / 1.6, 1))
             for i, v in enumerate(vals):
-                bars[i].set_height(v * p); vt[i].set_position((i, v * p + top * .03)); vt[i].set_text(km(v * p))
+                bars[i].set_height(v * p); vt[i].set_position((i, v * p + top * .03)); vt[i].set_text(km(v * p) if not labels or p < 1 else labels[i])
         icons.pop(icA, H, t); icons.pop(icB, TA, t); icons.pop(icC, TBAR, t); icons.pop(icK, TK, t)
         for k, o in enumerate(tks): o.set_text(takeaway[k][0] if t >= TK else "")
     reelkit.save(f, card, BG, up, name, T=T, card_at=999, seed=seed)
