@@ -40,14 +40,22 @@ Log every error caught, and the round that caught it, in the Error log at the bo
 - QUIZ every week: a 2-slide Sounds Wrong true-or-false (question slide, answer slide).
 - Single-image posts are fine for news posts and simple comparisons.
 
+## Brand v4 "Old Money" (owner, Dec 5): distinct, never a copy of other pages
+Our identity is a vintage financial document, deliberately unlike flat-navy pages with thin uppercase sans headlines, centered layouts, coral-teal gradients and emoji people (that look belongs to another account; never imitate it).
+- Every image: a thin gold double "certificate" border with ✦ corner ornaments; gold letter-spaced series label top left with ✦; serif italic "No. XX · n/N" top right; headline in Lora, left-aligned, key phrase in gold italic (<em>); footer with the source on the left and the gold hourglass seal plus "Old Money Lessons" in small caps on the right. All built into omlib.page().
+- Series keep their background colors (navy, green, oxblood, plum); gold is the constant on every post.
+- Characters are gold coin medallions with an initial and name (v4story.coin), never emoji or drawings of people. Each character keeps one color through the whole post (coin, highlights and hero number).
+- Hero numbers in Anton, left-aligned.
+- Reels: the same gold border, series label at top, and a 2-second end card with the hourglass, "Old Money Lessons", "A chart from market history, every day." and "Follow @oldmoneylessons" (built into engine/reel.py).
+- Caption sign-off before the disclaimer: "⌛ Old Money Lessons: market history, one chart a day."
+- Template: engine/v4story.py (story layout); example samples/V4_SAMPLE_1.png. engine/v3lib.py is retired.
+
 ## Simplicity rules (owner, Dec 5): make each point simply and effectively
-Inspired by the best faceless finance pages, in our own brand:
 - ONE point per post. If it needs a paragraph to explain, split it or cut it.
-- Few words, big text: body text at least 36px, at most about 25 words per text block, numbers highlighted in color.
-- Tell it as a mini story where possible: named fictional characters (Ann, Ben...) shown with Noto emoji people (free license; never Apple emoji art), walking through the scenario step by step, ending on one huge number.
-- One hero number per slide, as large as fits (150px+), gradient or accent color.
-- Charts only when they add something the story can't: thick bars, few labels, the story's characters labeled on the chart.
-- Template: engine/v3lib.py (story layout: Lora headline with gold accent word, gold rules, letter-spaced OLD MONEY LESSONS footer); example: samples/SAMPLE_1.png and SAMPLE_2.png.
+- Few words, big text: story text at least 36px, at most about 25 words per text block, numbers highlighted in color.
+- Tell it as a mini story where possible: named fictional characters as coin medallions, step by step, ending on one huge number.
+- One hero number per slide, as large as fits.
+- Charts only when they add something the story can't: thick bars, few labels, the characters labeled on the chart.
 
 ## Posting rhythm (owner, Dec 5)
 Alternate formats daily: a Reel every other day (about 3-4 per week, they reach non-followers) and a carousel or quiz on the days between. Reels use the same simple story: characters, a few short lines, the number counting up, under 15 seconds.

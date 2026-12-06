@@ -47,16 +47,24 @@ def save(f, name):
     f.savefig(p, dpi=144, transparent=True); plt.close(f)
     return p
 
+HOURGLASS = """<svg width="30" height="38" viewBox="0 0 30 38" style="vertical-align:-9px"><rect x="2" y="1" width="26" height="3" rx="1.5" fill="currentColor"/><rect x="2" y="34" width="26" height="3" rx="1.5" fill="currentColor"/><path d="M5 5 H25 C25 13 17 16 17 19 C17 22 25 25 25 33 H5 C5 25 13 22 13 19 C13 16 5 13 5 5 Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M9 9 H21 C20 13 16 15 15 17 C14 15 10 13 9 9 Z M8 32 C9 27 13 25 15 24 C17 25 21 27 22 32 Z" fill="currentColor"/></svg>"""
 def css():
     return f"""*{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:1080px;height:1350px;overflow:hidden;background:{BG};color:{INK};font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}}
-.tag{{position:absolute;left:72px;right:72px;top:60px;display:flex;justify-content:space-between;font-size:22px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border-top:4px solid {GOLD};padding-top:16px;color:{INK}}}
-.tag b{{color:{GOLD}}}
+.frame{{position:absolute;inset:24px;border:2px solid {GOLD};opacity:.55;border-radius:4px;pointer-events:none}}
+.frame2{{position:absolute;inset:32px;border:1px solid {GOLD};opacity:.28;border-radius:2px;pointer-events:none}}
+.orn{{position:absolute;color:{GOLD};font-size:18px;opacity:.8}}
+.tag{{position:absolute;left:72px;right:72px;top:62px;display:flex;justify-content:space-between;align-items:baseline;font-size:21px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:{GOLD}}}
+.tag b{{font-family:Lora;font-style:italic;font-weight:700;letter-spacing:.02em;text-transform:none;font-size:26px;color:{GOLD}}}
 h1{{font-family:Lora;font-weight:700;font-size:60px;line-height:1.08;letter-spacing:-.01em}}
+h1 em{{font-style:italic;color:{GOLD}}}
 .head{{position:absolute;left:72px;right:72px;top:128px}}
 .dek{{margin-top:16px;font-size:28px;line-height:1.38;color:{DEK}}}
 .chart{{position:absolute;left:40px}}
-.foot{{position:absolute;left:72px;right:72px;bottom:50px;display:flex;justify-content:space-between;font-size:22px;color:{MUTED};border-top:2px solid {GRID};padding-top:16px}}
+.foot{{position:absolute;left:72px;right:72px;bottom:52px;display:flex;justify-content:space-between;align-items:center;gap:30px;font-size:20px;color:{MUTED};border-top:1.5px solid {GOLD};padding-top:14px}}
+.foot span{{max-width:600px;line-height:1.3}}
+.seal{{display:flex;align-items:center;gap:12px;color:{GOLD};white-space:nowrap}}
+.seal i{{font-family:Lora;font-style:normal;font-weight:700;font-size:25px;letter-spacing:.04em;color:{INK};font-variant:small-caps}}
 .grain{{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.35}}
 .foot b{{color:{INK}}}"""
 
@@ -64,10 +72,11 @@ css_ = None
 def page(series, num, headline, dek, dek_top, chart_png, chart_top, chart_w, source, extra="", css=""):
     img = f'<img class=chart src="{chart_png.name}" style="top:{chart_top}px;width:{chart_w}px">' if chart_png else ""
     return f"""<!doctype html><html><head><meta charset=utf-8><style>{css_()}{css}</style></head><body>
-<div class=tag><span>{series}</span><b>No. {num}</b></div>
+<div class=frame></div><div class=frame2></div><span class=orn style="left:19px;top:13px">✦</span><span class=orn style="right:19px;top:13px">✦</span><span class=orn style="left:19px;bottom:13px">✦</span><span class=orn style="right:19px;bottom:13px">✦</span>
+<div class=tag><span>✦ {series}</span><b>No. {num}</b></div>
 <div class=head><h1>{headline}</h1><div class=dek>{dek}</div></div>
 {img}{extra}
-<div class=foot><span>Source: {source}</span><b>@oldmoneylessons</b></div>{GRAIN}</body></html>"""
+<div class=foot><span>Source: {source}</span><div class=seal>{HOURGLASS}<i>Old Money Lessons</i></div></div>{GRAIN}</body></html>"""
 
 def render(name, html):
     p = OUT / f"{name}.html"; p.write_text(html)

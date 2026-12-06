@@ -86,7 +86,7 @@ ax.set_yticks(range(5)[::-1]); ax.set_yticklabels([a for a, _, _ in bk], fontsiz
 for y, (_, b, _) in zip(range(5)[::-1], bk): ax.text(b + 0.8, y, f"{b} years", va="center", fontsize=28, fontweight="bold")
 ax.set_xticks([]); ax.spines["bottom"].set_visible(False); ax.set_xlim(0, 46)
 c = save(f, "W1C3")
-render("W1C_3", page(LV, "01 · 3/4", f"Big years and down years: {bk[4][1] + bk[0][1]} of {N}.",
+render("W1C_3", page(LV, "01 · 3/4", f"{bk[4][1]} years up 20% or more. {bk[0][1]} years down.",
     "Every S&P 500 calendar year since 1928, by how much it returned.", 0, c, 400, 1000, "Damodaran, NYU Stern",
     callout(f"More than a third of years were up 20% or more. More than a quarter were down. The {avg:.0f}% average is made of extremes.")))
 lesson("W1C_4", LV, "01 · 4/4", f"The average is real. <span style='color:{GOLD}'>The smooth ride isn't.</span> Plan for the swings, not the average.", "Damodaran, NYU Stern. Educational only, not financial advice")
@@ -144,7 +144,7 @@ nom = {"Stocks": path([r / 100 for r in STK])[-1], "Cash (T-bills)": path([r / 1
 RR = real(grab("RE")); realv = [("Stocks", path(RS)[-1], INK), ("Gold", path(RG)[-1], GOLD), ("10-yr Treasuries", path(RB)[-1], GREEN), ("Home prices", path(RR)[-1], "#8FB8FF"), ("Cash (T-bills)", path(RT)[-1], RED)]
 print("F", {k: round(x, 2) for k, x in nom.items()}, [(a, round(b, 2)) for a, b, _ in realv])
 hook("W1F_1", LV, "03 · 1/4", "$1 in cash (T-bills) in 1928 grew to $26.", lbl("Sounds like growth. After inflation, that $1 is worth just")
-     + big(f"${realv[4][1]:.2f}", RED, 260) + lbl(f"Stocks, after inflation: ${realv[0][1]:,.0f}."), "Damodaran, NYU Stern; BLS CPI")
+     + big(f"${realv[4][1]:.2f}", RED, 230) + lbl("The same $1 in stocks, after inflation:") + big(f"${realv[0][1]:,.0f}", GOLD, 230), "Damodaran, NYU Stern; BLS CPI")
 shutil.copy("final/LV03_asset_classes.png", "final/W1F_2.png")
 f = fig(1000, 600); ax = f.add_axes([0.3, 0.06, 0.62, 0.9]); style(ax, ygrid=False)
 ax.barh(range(5)[::-1], [b for _, b, _ in realv], color=[c for *_, c in realv], height=0.6, zorder=3); ax.set_xscale("log")
