@@ -6,7 +6,8 @@ The weekly agent reads this first and updates it at the end of every run. It is 
 Grow a faceless Instagram page (plus other platforms and a newsletter) that blends market history with personal-finance lessons, and turn the audience into durable side income. Followers on Instagram are rented; the email list is owned, so every post should also feed the newsletter once it exists.
 
 ## Hard rules (never change these)
-- Nothing is published, scheduled or sent without the owner's explicit approval in the session. Drafts only until the owner says approve.
+- FULLY AUTOMATED POSTING (owner, Dec 6: "after today everything workflow wise goes from research to creation to qc to live fully automated"): research, creation, all 6 QC rounds and scheduling run without asking the owner. A post that passes QC and compliance goes straight into the Buffer queue. A post that fails QC is fixed and rechecked, or shelved; it is never posted. Pace: 2 posts a day, 5+ days queued (Buffer paid plan, no 10-post cap).
+- Still needs the owner's explicit approval: external outreach (collab or brand pitches, DMs, affiliate applications), new accounts, spending money, and lifting the Economic Signals hold.
 - Post only to the Buffer channel named exactly "oldmoneylessons". Never any personal account.
 - Education only. No stock, fund or crypto picks, no buy/sell calls, no forecasts. The owner works in a regulated industry and must stay compliant. Every caption ends with "Educational only, not financial advice."
 - Every number comes from a source retrieved that run or from arithmetic actually run in Python. Never estimated or invented data. Source line on every image. Caveats on the image when a number could mislead.
@@ -15,7 +16,7 @@ Grow a faceless Instagram page (plus other platforms and a newsletter) that blen
 - Never copy other creators' or Reddit posts. Reddit and other pages are for spotting topics only.
 
 ## Standing permission (owner, Dec 6)
-"Do this kind of thing without asking me from now on." You may fix and refresh already-scheduled posts without asking: re-render for brand or label changes, layout, safe-zone or typo fixes, swap the corrected images or video into the same Buffer post, and fix captions for accuracy, as long as the topic, the point of the post and the post time stay the same. Tell the owner afterwards in one line. Still ask before publishing anything new, changing a post's topic or time, deleting a post, or spending money.
+"Do this kind of thing without asking me from now on." You may fix and refresh already-scheduled posts without asking: re-render for brand or label changes, layout, safe-zone or typo fixes, swap the corrected images or video into the same Buffer post, and fix captions for accuracy, as long as the topic, the point of the post and the post time stay the same. Tell the owner afterwards in one line. Posting new QC-passed posts no longer needs approval (see Hard rules, fully automated posting). Still ask before deleting a post the owner made or spending money.
 
 ## The owner's standard (Dec 5, 2026): applies to every post, every week
 Every post must meet the level of the Dec 2026 carousel and Reel samples (posts/2026-12-13-carousel, reels/2026-12_bestyears.mp4): rich dark visuals with thick lines and giant numbers; multiple slides where the story has more than one beat; Reels every week; high-quality real data; content that is genuinely interesting and surprising; a mix of current events and history. No filler posts to hit the count: if a post isn't at this level, rebuild it or replace it. If a week can't reach 7 posts at this standard, post fewer and say so in the report.
@@ -209,7 +210,7 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 1. Measure last week from Buffer metrics: reach, likes, saves, shares, comments, follower change; newsletter signups if beehiiv is connected. Saves and shares weigh most.
 2. Compare with the experiment log below. Keep what wins.
 3. Plan the week: about 70% proven formats, about 30% clearly labeled experiments (one variable at a time).
-4. Produce, load drafts, report, ask for approval.
+4. Produce, run QC, schedule every QC-passed post in Buffer, report (no approval step since Dec 6).
 5. Append results and lessons here.
 
 ## Experiment log
