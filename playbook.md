@@ -58,6 +58,10 @@ Never use log scales. Growth-of-$1 and price charts use a normal (linear) axis s
 ZOOM (owner idea, Dec 6): in Reels, growth lines use reelkit.ZoomFollow: the linear y-axis starts zoomed in on the early years and zooms out as values grow (it only expands), so viewers see who led early AND the real gap at the end. Use it for every animated growth or price line.
 ZOOM-IN PANEL (owner request, Dec 6): on carousel charts where the early years are squashed, add a magnified inset of that period in the chart's empty upper-left (gold border, 'ZOOM: years' label, its tick labels on the RIGHT so they don't sit beside the main axis, a dashed box on the main chart marking the zoomed region). Shade the stretch the headline is about in the series' color. Example: queue/the-mix/mx02-us-vs-international/MX02_3.png (engine/mix02.py).
 
+## Plain terms (owner, Dec 6: "What is big growth? Is that a common term")
+Use the standard market term a reader could search for, never academic shorthand: "small-cap value" and "large-cap growth", not "small value" / "big growth"; "10-year Treasuries", not "bonds" alone. Define each in plain words on screen the first time (e.g. "Large-cap growth: big companies priced richly, often fast growers").
+LEAD METER (owner liked trying it, Dec 6): for head-to-head stories, end the Reel with one bar per rolling 10-year stretch (above zero = first side ahead, below = second side), colored by series. Example: engine/reel_sv.py.
+
 ## Color key rule (owner, Dec 6): instantly understandable, every post
 Whenever a post compares two or more things (U.S. vs international, stocks vs bonds, two people, two ages), each one gets ONE color and every word that names it wears that color:
 - the label above or below a big number (v4story.hero now does this automatically),
