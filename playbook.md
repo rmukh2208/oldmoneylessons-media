@@ -268,3 +268,14 @@ Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with 
 | Dec 6 | Groceries Reel | Verdict flipped with base year (1980 oil shock); gas isn't a grocery; scrapped | Independent review |
 | Dec 6 | Prices vs pay Reel | Left out gasoline (+240%, a good that outran pay); "goods got cheaper by 90%" needed quality-adjustment caveat; wage measure not named | Independent review |
 | Dec 6 | Small value Reel | Missing past-performance line; value defined imprecisely | Independent review |
+
+## New categories (Dec 6)
+### Population Trends (theme: moss, label "Population Trends")
+- Demographics: aging, fertility, births, life expectancy, labor-force participation.
+- Data: FRED World Bank series (SPPOP65UPTOZSUSA, SPPOP0014TOZSUSA, SPDYNTFRTINUSA, SPDYNCBRTINUSA, SPDYNLE00INUSA), POPTHM, CIVPART. Census www2 still blocked; retest weekly.
+- No. 01 built: 65+ vs under-15 crossing (2024). queue/population-trends/.
+- Queue: fertility below replacement since 2008; birth rate halved since 1960; life expectancy +9 yrs; generational wealth at same age (needs Census).
+### Economic Signals (theme: graphite, label "Economic Signals") - ON HOLD
+- Leading indicators at historical extremes or turning points as data releases: yield curve, Sahm rule, claims, permits, sentiment, hours, CFNAI, NFCI, HY spreads, lending standards.
+- Rules: history only. Show the full hit AND miss record. Never say what happens next; no recession, rate or asset calls. Caption line: "Past signals, not a forecast."
+- Do not publish until the owner gives the go-ahead.
