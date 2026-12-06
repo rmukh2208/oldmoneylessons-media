@@ -200,3 +200,10 @@ The weekly growth manager plans each week from the best "ready" items in queue/d
 - A U.S./international 50/50 split vs either alone (1970-2025: 10.4% a year vs 11.1% and 9.3%).
 - Cash (T-bills) after inflation by decade.
 Data note: intl_data.py comes from Novel Investor's historical-returns table (read in the cloud browser), with MSCI EAFE 2012/2013 cross-checked against MSCI's factsheet. Its S&P 500 column differs from Damodaran by up to 1.1 points a year: never mix the two sources in one post.
+| Dec 6 | The Mix 01 slide 1 | "Bonds fell as far as stocks" true only for year-end data; added "(year-end values)" and an intra-year caveat | Independent review |
+| Dec 6 | The Mix 01 slides 1-2 | "41 years down" vs "51 years below" read as a contradiction; both now say falling years and recovery year | Independent review |
+| Dec 6 | The Mix 01 slide 2 | "Back by 1936" hid that stocks slipped below again in 1937 and 1940-43 | Independent review |
+| Dec 6 | The Mix 02 slide 3 | "Until 2008, international was ahead" false: U.S. was ahead 1997-2004; now "31 of the first 41 years" | Data recheck |
+| Dec 6 | The Mix 02 slide 2 | "Leader switched decade by decade" false (70s-80s and 2010s-20s had the same leader) | Independent review |
+| Dec 6 | The Mix 02 slides 1, 4 | 2007/2008 split started the second period at international's relative peak; re-split at 2010/2011 | Independent review |
+| Dec 6 | The Mix 02 | "Average yearly return" was compounded; "took the lead for good" read as a forecast | Independent review |
