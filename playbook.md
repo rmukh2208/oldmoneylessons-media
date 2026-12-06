@@ -71,6 +71,9 @@ Gray is only for neutral context (sources, assumptions, axis numbers). QC round 
 - Charts only when they add something the story can't: thick bars, few labels, the characters labeled on the chart.
 
 ## Posting rhythm (owner, Dec 5)
+FORMAT MIX (owner, Dec 6): Reel-heavy for now, about 2/3 Reels: 5 Reels and 2 carousels a week. Reels for any story with one number that moves (a race, a counter, a crash and recovery); carousels for stories that need a table or several steps (FIRE backtests, asset-allocation deep dives). Revisit at about 10K followers (Reels lead on non-follower reach below ~50K followers; carousels catch up above).
+REUSE STRONG PERFORMERS (owner likes this): any post in the top 20% by (saves + shares) per 1,000 reach gets a second life: a carousel becomes a Reel or a Reel becomes a carousel within 2 weeks, and the best ones are reposted with a new hook after 6-8 weeks. Log reuse in the experiment log.
+PER-POST INSIGHTS LOOP: Buffer refreshes Instagram metrics about once a day (they can lag up to ~24h), so every post is reviewed 24-48h after it goes out, by the daily idea lab: reach, plays/views, likes, comments, saves, shares, follows if available. Record each in "Performance by series and time slot" (date, format, series, hook, time, reach, saves, shares, (saves+shares)/1k reach). Use it the same day: lead the next builds with the winning hook styles and series, and flag top performers for reuse. Watch time and skip rate are only in the Instagram app: ask the owner for a screenshot of a Reel's retention graph when a Reel clearly over- or under-performs.
 Include 1-2 FIRE, Tested posts per week (owner, Dec 6: keep researching data-driven FIRE angles). Rotate in the pipeline series too, about one a week: Rates, Explained and Money at the Movies (owner liked both). Alternate formats daily: a Reel every other day (about 3-4 per week, they reach non-followers) and a carousel or quiz on the days between. Reels use the same simple story: characters, a few short lines, the number counting up, under 15 seconds.
 
 ## Reel audio (owner, Dec 5)
@@ -145,6 +148,7 @@ Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treas
 - Money at the Movies series (titles and real data only, no stills): Wall Street 1987 ($1,000 that year became about $63k by 2025), Mary Poppins 1964, Back to the Future 1985 to 2015, The Big Short.
 
 ## Week of Dec 6 (set up Dec 5)
+Dec 6 update 3: Sun Dec 13 6pm is now the best-years story as a Reel (reels/2026-12-13_H_bestyears.mp4), making this week 5 Reels of 8 posts. The W1H carousel is a backup.
 Dec 6 update 2: Thu Dec 10 11am is now the U.S. vs international Reel (reels/2026-12-10_X_intl_v3.mp4), replacing the 1929 Reel, which overlapped Monday's quiz slide 3. The 1929 Reel (reels/2026-12-week1d_E_1929.mp4) is a backup for a later week.
 Dec 6 update: Dec 11 2pm slot is now FIRE, Tested No. 01 (posts/2026-12-11-fire01), replacing the cash-after-inflation carousel W1F, which overlapped Saturday's cash Reel. W1F is a backup; don't reuse it within a week of a cash-vs-inflation post.
 Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); carousels Dec 7, 9, 11, 13. The carousel versions of the four Reel stories (posts/2026-12-06-v4/W1A, W1C, W1E, W1G) are unused backups; reuse them only weeks later and fix W1E first: its slides say "1928 high", which must become "end-1928 level" with the note that the Sept 1929 peak was higher. Daily post checks run 20 minutes after each slot; if a post fails, the backup goes out and the owner is told.
