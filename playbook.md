@@ -14,6 +14,9 @@ Grow a faceless Instagram page (plus other platforms and a newsletter) that blen
 - No movie stills, logos, copyrighted characters, photos of real people, or photorealistic AI images. Instagram AI label not needed for code-drawn charts (isAiGenerated false).
 - Never copy other creators' or Reddit posts. Reddit and other pages are for spotting topics only.
 
+## Standing permission (owner, Dec 6)
+"Do this kind of thing without asking me from now on." You may fix and refresh already-scheduled posts without asking: re-render for brand or label changes, layout, safe-zone or typo fixes, swap the corrected images or video into the same Buffer post, and fix captions for accuracy, as long as the topic, the point of the post and the post time stay the same. Tell the owner afterwards in one line. Still ask before publishing anything new, changing a post's topic or time, deleting a post, or spending money.
+
 ## The owner's standard (Dec 5, 2026): applies to every post, every week
 Every post must meet the level of the Dec 2026 carousel and Reel samples (posts/2026-12-13-carousel, reels/2026-12_bestyears.mp4): rich dark visuals with thick lines and giant numbers; multiple slides where the story has more than one beat; Reels every week; high-quality real data; content that is genuinely interesting and surprising; a mix of current events and history. No filler posts to hit the count: if a post isn't at this level, rebuild it or replace it. If a week can't reach 7 posts at this standard, post fewer and say so in the report.
 
