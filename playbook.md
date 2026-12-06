@@ -127,6 +127,14 @@ Gold rule tag with series name and "No. XX". Callout box with gold left border f
 - FIRE, Tested: 01 (Dec 11: safe withdrawal rate by retirement age)
 
 ## Data on hand
+LIVE DATA SOURCES (allowed Dec 6; tested from the workspace):
+- FRED (fred.stlouisfed.org/graph/fredgraph.csv?id=SERIES): works, no key. Rates, mortgage rates (MORTGAGE30US from 1971), CPI, wages, home prices, unemployment.
+- Ken French Data Library (mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/*_CSV.zip): works. U.S. size/value since 1926; international and developed markets since 1990.
+- Damodaran (pages.stern.nyu.edu/~adamodar): works. Refresh the 1928-present returns each January.
+- BLS: use api.bls.gov/publicAPI/v2/timeseries/data/SERIES (works); www.bls.gov blocks scripts (403).
+- Treasury (home.treasury.gov), Freddie Mac PMMS (freddiemac.com/pmms), FHFA (fhfa.gov), Federal Reserve DFA (federalreserve.gov), MSCI (msci.com): work.
+- Shiller (shillerdata.com): not reachable yet; owner may need to add *.shillerdata.com.
+- SEC EDGAR: blocks generic requests; needs a declared contact User-Agent. Don't use the owner's email in it; skip until a project email exists.
 Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treasuries, real estate, gold (in engine/final.py); CPI 1928-2025 (engine/research.py); Pew home price and under-40 income 1975-2024; Freddie Mac annual mortgage rates 1972-2025 (engine/proto_body.py).
 
 ## Research ideas not yet used
