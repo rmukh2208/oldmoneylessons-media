@@ -28,6 +28,15 @@ Applies to every image, Reel and caption. Part of QC round 6; a post that fails 
 - Visuals stay code-drawn charts and coin medallions; no generic AI imagery.
 - Check: run a search for "–" and "—" and digit-hyphen-digit ranges in every caption and on-image string before scheduling.
 
+## Per-frame design review (owner, Dec 6: "This is the level of attention to detail we need for each slide so it doesnt look like random ai crap")
+Part of QC round 3. For EVERY slide and for Reel frames at the start, mid-animation, the moment each new element appears, and the final hold, write down an answer to each question; any "no" means rebuild before posting:
+1. Is the one point instantly clear from this frame alone? (Sam vs Lee v2 failed: "Lee put in 3x more but ended behind" was not visible; v3 adds dashed money-put-in lines and a put-in vs growth bar finale.)
+2. Is every highlight consistent and meaningful? If one person's window, line or number is highlighted, the other's is too, in its own color. Nothing is highlighted without a reason a viewer can name.
+3. Is every word concrete? No vague phrases like "not always", "big", "a lot"; give the number ("ahead in 37 of 59 forty-year periods").
+4. Is this the best possible visual for the comparison? Show what was put in vs what it became when money in vs money out is the point; side-by-side bars for final amounts; lines only for paths over time.
+5. Color key: words naming each person wear that person's color.
+6. Labels never touch axes, bars or each other; no isolated captions far from what they describe.
+
 ## Quality control: 6 rounds before anything reaches the owner
 Errors caught on Dec 5 show why: a caption said today's price-to-income ratio was above the 2006 peak (3.5 vs 3.6: false); a caption called 1953 (-1%) a "terrible" year; a carousel chart paired 1928 with 2025's return because of a list wraparound (R[i-1] with i = 0). Each round below is a separate pass, written down, not a glance.
 1. DATA RECHECK. Recompute every number on the image and in the caption with a separate, fresh script that reads the raw series (not the build script's variables). Assert each one matches. Check edge cases: first and last years, index wraparound, units (nominal vs after inflation), date ranges.
