@@ -65,11 +65,10 @@ render("MX02_2", page(MX, "02 · 2/4", "Neither side <em>led every decade.</em>"
 f = fig(1000, 600); ax = f.add_axes([0.11, 0.09, 0.76, 0.86]); style(ax)
 X = list(range(Y0 - 1, Y0 + N))
 ax.plot(X, pI, color=BLUE, lw=4, zorder=3); ax.plot(X, pU, color=GOLD, lw=4, zorder=4)
-ax.set_yscale("log"); ax.set_yticks([1, 10, 100]); ax.set_yticklabels(["$1", "$10", "$100"]); ax.minorticks_off(); ax.set_xlim(Y0 - 1, 2025.5); ax.set_xticks([1970, 1990, 2010, 2025])
-ax.axvline(2010, color=MUTED, lw=1.5, ls=(0, (4, 4))); ax.text(2009, 1.15, "2010", color=MUTED, fontsize=22, ha="right")
+ax.set_ylim(0, 400); ax.set_yticks([0, 100, 200, 300, 400]); ax.set_yticklabels(["$0", "$100", "$200", "$300", "$400"]); ax.set_xlim(Y0 - 1, 2025.5); ax.set_xticks([1970, 1990, 2010, 2025])
+ax.axvline(2010, color=MUTED, lw=1.5, ls=(0, (4, 4))); ax.text(2009, 380, "2010", color=MUTED, fontsize=22, ha="right", va="top")
 ax.text(2026.5, pU[-1], f"U.S.\n${pU[-1]:.0f}", color=GOLD, fontsize=26, fontweight="bold", ha="left", va="center", clip_on=False)
 ax.text(2026.5, pI[-1], f"Intl.\n${pI[-1]:.0f}", color=BLUE, fontsize=26, fontweight="bold", ha="left", va="center", clip_on=False)
-ax.text(Y0 + 0.5, 300, "Log scale", color=MUTED, fontsize=22)
 c = save(f, "MX02c3")
 render("MX02_3", page(MX, "02 · 3/4", f"<span style='color:{BLUE}'>International</span> was ahead <em>in {lead_I} of the first {k10} years.</em>",
  f"Growth of $1 invested at the start of {Y0} (year-end values), with dividends, in U.S. dollars.", 0, c, 360, 1000, SRC,

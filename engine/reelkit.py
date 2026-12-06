@@ -121,10 +121,10 @@ class TipLabels:
         tr = (lambda v: math.log10(v)) if log else (lambda v: v); inv = (lambda v: 10 ** v) if log else (lambda v: v)
         nl = max(t.get_text().count("\n") + 1 for t in self.t)
         minsep = (tr(hi) - tr(lo)) * 0.075 * nl
-        order = sorted([i for i in range(len(ys)) if show[i]], key=lambda i: ys[i], reverse=True)
-        placed = []
-        for i in order:
-            ty = tr(ys[i])
-            for p in placed:
-                if abs(ty - p) < minsep: ty = p - minsep
-            placed.append(ty); self.t[i].set_position((xs[i] + pad, inv(ty)))
+        floor = tr(lo) + minsep * 0.6 if not log else tr(max(lo, 1e-9)) + minsep * 0.6
+        order = sorted([i for i in range(len(ys)) if show[i]], key=lambda i: ys[i])
+        prev = None
+        for i in order:  # stack upward from the lowest line so labels never fall below the chart floor
+            ty = max(tr(ys[i]), floor)
+            if prev is not None and ty - prev < minsep: ty = prev + minsep
+            prev = ty; self.t[i].set_position((xs[i] + pad, inv(ty)))

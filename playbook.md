@@ -53,6 +53,9 @@ Our identity is a vintage financial document, deliberately unlike flat-navy page
 - Caption sign-off before the disclaimer: "⌛ Old Money Lessons: market history, one chart a day."
 - Template: engine/v4story.py (story layout); example samples/V4_SAMPLE_1.png. engine/v3lib.py is retired.
 
+## Scale rule (owner, Dec 6: "Why do log scales? Avg person wants to see the real diffs")
+Never use log scales. Growth-of-$1 and price charts use a normal (linear) axis starting at $0 or 0%, so the real gap is visible: the line that ends at $493K towers over the one at $15K. Early decades will look flat; that's fine. If an early-period point matters (e.g. who led before 2010), make it in the text or a separate zoomed chart of that period, still on a linear axis. Put the moving year counter top-left so it never collides with line-tip labels.
+
 ## Color key rule (owner, Dec 6): instantly understandable, every post
 Whenever a post compares two or more things (U.S. vs international, stocks vs bonds, two people, two ages), each one gets ONE color and every word that names it wears that color:
 - the label above or below a big number (v4story.hero now does this automatically),
