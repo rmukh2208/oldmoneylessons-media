@@ -1,6 +1,9 @@
 """Original lo-fi background loop, generated in code (fully owned, no licensing)."""
 import numpy as np, wave, sys
-SR = 44100; BPM = 84; beat = 60 / BPM; dur = float(sys.argv[1]) if len(sys.argv) > 1 else 13.0
+SR = 44100; dur = float(sys.argv[1]) if len(sys.argv) > 1 else 13.0
+seed = int(sys.argv[2]) if len(sys.argv) > 2 else 0
+out_path = sys.argv[3] if len(sys.argv) > 3 else "final/music.wav"
+BPM = [84, 78, 90, 96, 80][seed % 5]; beat = 60 / BPM
 n = int(SR * dur); t = np.arange(n) / SR; out = np.zeros(n)
 def env(L, a=0.01, r=0.3):
     e = np.ones(L); A = int(a * SR); e[:A] = np.linspace(0, 1, A); e *= np.exp(-np.arange(L) / (r * SR)); return e
@@ -11,7 +14,13 @@ def note(f, start, length, vol, r=0.8, harm=(1, .5, .25)):
     w = sum(h * np.sin(2 * np.pi * f * (k + 1) * tt) for k, h in enumerate(harm))
     out[s:s + L] += vol * w * env(L, 0.02, r)
 # chords (Am7 - Fmaj7 - Cmaj7 - G6), 2 bars each... 1 bar each, 4 beats
-prog = [[220, 261.6, 329.6, 392], [174.6, 220, 261.6, 329.6], [130.8, 196, 246.9, 329.6], [196, 246.9, 293.7, 329.6]]
+PROGS = [
+ [[220, 261.6, 329.6, 392], [174.6, 220, 261.6, 329.6], [130.8, 196, 246.9, 329.6], [196, 246.9, 293.7, 329.6]],
+ [[146.8, 174.6, 220, 261.6], [196, 246.9, 293.7, 349.2], [130.8, 164.8, 196, 246.9], [220, 261.6, 329.6, 392]],
+ [[164.8, 196, 246.9, 293.7], [130.8, 164.8, 196, 246.9], [146.8, 185, 220, 261.6], [196, 246.9, 293.7, 349.2]],
+ [[174.6, 220, 261.6, 329.6], [196, 233.1, 293.7, 349.2], [220, 261.6, 329.6, 392], [130.8, 164.8, 196, 233.1]],
+ [[196, 246.9, 293.7, 369.9], [164.8, 196, 246.9, 293.7], [130.8, 164.8, 196, 246.9], [146.8, 185, 220, 293.7]]]
+prog = PROGS[seed % 5]
 bar = 4 * beat; i = 0; tm = 0
 while tm < dur:
     for f in prog[i % 4]: note(f, tm, bar, 0.055, r=1.6, harm=(1, .3, .1))
@@ -31,5 +40,5 @@ k = 6; out = np.convolve(out, np.ones(k) / k, mode="same")
 fi, fo = int(0.6 * SR), int(1.2 * SR); out[:fi] *= np.linspace(0, 1, fi); out[-fo:] *= np.linspace(1, 0, fo)
 out = out / np.max(np.abs(out)) * 0.6
 st = (np.stack([out, out], 1) * 32767).astype(np.int16)
-with wave.open("final/music.wav", "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(st.tobytes())
+with wave.open(out_path, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(st.tobytes())
 print("ok", dur)
