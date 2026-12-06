@@ -258,6 +258,12 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 - Bar charts of final outcomes are the default ending for any comparison where one is appropriate.
 - Name every asset exactly (owner asked "Cash or treasuries? Specify"): say "3-month Treasury bills", never "cash", when the data is T-bills.
 
+## Reading time and hooks (owner, Dec 6: "The timing of slide 2 and 3 of the first one is too fast to read"; "Just the money numbers seems stupid, what about a grabbing text"; "Less cheesy synth")
+- Every text beat stays on screen for 0.4s per word, with a 2.5s minimum. Captions that follow a chart race get their own time slice, so the race slows down for each one (see seg_x in hook_bea.py / hook_ath.py, stored in project files research/ath-vs-dips/).
+- Open with a short, grabbing text hook, not just the numbers. Owner's pick: "The worst investor in history still won."
+- A/B test running: word-by-word hook reveal (Bea vs Carl) vs the whole hook at once (Hank vs Dina). Tags "Hook test: word reveal" and "Hook test: instant". Neither is the default until Growth reads the skip rates.
+- Music: no generated synth. Use real licensed tracks the owner supplies (this workspace's network blocks free music sites). Keep a license note per track.
+
 ## Reels safe zone (added Dec 6, after the first Reel went live)
 - Instagram covers the bottom ~450px (caption, name, "View insights"), the right ~150px (like, comment, share) and the top ~230px of a 1080×1920 Reel.
 - Every title, number, chart, payoff line and the brand bar stays inside x 0.065–0.86, y 0.245–0.88 (figure fractions). The space below that is background only.
