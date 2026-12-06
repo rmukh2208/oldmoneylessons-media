@@ -36,4 +36,5 @@ def up(t):
         tips.update([Y[n - 1], Y[0]], [A[n - 1], 1.0], show=[True, False])
     e1.set_text(f"Missing 10 of {N} years cost {lost:.0f}% of the money." if t >= 10 else "")
     e2.set_text("Several best years came right after losing ones." if t >= 10 else "")
-save(f, card, BG, up, "REEL_H_bestyears", seed=6)
+hk = make_hook(f, BG, [(f"${A[-1]:,.0f}", "STAYED INVESTED", INK), (f"${B[-1]:,.0f}", "MISSED 10 BEST YEARS", RED)], "Same $1, same 98 years.\nThe difference: 10 years.")
+save(f, card, BG, up, "REEL_H_bestyears", seed=6, hook=hk)

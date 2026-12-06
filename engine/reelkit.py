@@ -50,6 +50,19 @@ def style_ax(ax, BG):
     for s in ("top", "right", "left"): ax.spines[s].set_visible(False)
     ax.spines["bottom"].set_color(MUTED); ax.spines["bottom"].set_linewidth(3)
     ax.tick_params(colors=MUTED, labelsize=26, length=0, pad=10); ax.grid(axis="y", color=GRIDC, lw=2); ax.set_axisbelow(True)
+def make_hook(f, BG, items, line, top=0.64):
+    """Opening hook card (owner test, Dec 6): the punchline first, in its colors, for the first ~1.5s.
+    items: [(big_text, label, color), ...] shown side by side; line: one short sentence under them (str or (str, color))."""
+    h = f.add_axes([0, 0, 1, 1]); h.set_xlim(0, 1); h.set_ylim(0, 1); h.axis("off"); h.set_zorder(8)
+    h.add_patch(Rectangle((0.03, 0.29), 0.94, 0.542, color=BG))
+    xs = [0.07, 0.48][:len(items)] if len(items) <= 2 else [0.07 + i * 0.27 for i in range(len(items))]
+    for x, (big, lab, c) in zip(xs, items):
+        h.text(x, top, big, fontsize=120, family="Anton", color=c, va="bottom")
+        h.text(x, top - 0.012, lab, fontsize=30, fontweight="bold", color=c, va="top")
+    txt, col = (line, INK) if isinstance(line, str) else line
+    h.text(0.07, top - 0.09, txt, fontsize=44, fontweight="bold", color=col, va="top", linespacing=1.2)
+    h.set_visible(False)
+    return h
 def check_safe(f, name):
     """Fail if any visible text or chart sits under Instagram's UI (top 230px, bottom 450px, right 150px)."""
     f.canvas.draw(); r = f.canvas.get_renderer(); W, H = f.bbox.width, f.bbox.height; bad = []
@@ -68,11 +81,16 @@ def check_safe(f, name):
             bb = t.get_window_extent(r)
             if bb.x0 < x0 or bb.x1 > x1 or bb.y0 < y0 or bb.y1 > y1: bad.append((t.get_text()[:40], [round(v) for v in bb.extents]))
     if bad: raise SystemExit(f"SAFE-ZONE FAIL {name}: {bad}")
-def save(f, card, BG, update, name, T=15, card_at=13.0, seed=0):
+def save(f, card, BG, update, name, T=15, card_at=13.0, seed=0, hook=None, hook_s=1.5):
+    if hook is not None:
+        inner = update; T = T + hook_s; card_at = card_at + hook_s
+        def update(t):
+            hook.set_visible(t < hook_s); inner(max(0.0, t - hook_s))
+        hook.set_visible(True); inner(0.0); check_safe(f, f"{name}@hook")
     for t in (0.5, 5.0, 9.0, 10.0, 12.9):
-        update(t); card.set_visible(False); check_safe(f, f"{name}@{t}s")
+        update(t + (hook_s if hook is not None else 0)); card.set_visible(False); check_safe(f, f"{name}@{t}s")
     if os.environ.get("PREVIEW"):
-        for t in (10.0, 13.5):
+        for t in ((0.7,) if hook is not None else ()) + (10.0 + (hook_s if hook is not None else 0), 13.5 + (hook_s if hook is not None else 0)):
             update(t); card.set_visible(t >= card_at); f.savefig(f"final/{name}_t{int(t)}.png", facecolor=BG, dpi=72)
         return
     def upd(k):

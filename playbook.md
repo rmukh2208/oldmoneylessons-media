@@ -161,6 +161,7 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 5. Append results and lessons here.
 
 ## Experiment log
+- EXPERIMENT (Dec 6, owner asked to try it): HOOK-FIRST REELS. reelkit.make_hook shows the punchline numbers in their colors for the first 1.5s, then the story plays. Test: Thu Dec 10 (U.S. vs intl) and Sun Dec 13 (best years) WITH the hook; Tue Dec 8 (average year) and Sat Dec 12 (cash) WITHOUT. Cover frame = the hook (thumbnailOffset ~700ms). Compare reach, views and (saves+shares)/1k reach; ask the owner for each Reel's retention graph (3-second hold rate). If hooks win, make them the default for every Reel.
 | Week | Test | Result | Keep? |
 |---|---|---|---|
 | Dec 5 | Newton bubble, icon style, posted manually | pending | |
