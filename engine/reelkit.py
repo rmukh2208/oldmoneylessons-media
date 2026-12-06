@@ -87,15 +87,25 @@ ease = lambda t: 1 - (1 - min(max(t, 0), 1)) ** 3
 
 class TipLabels:
     """Owner rule (Dec 6): every line in a Reel carries its name, in its color, riding its moving tip.
-    Usage: tips = TipLabels(ax, [("U.S.", GOLD), ("Intl.", BLUE)]); in update: tips.update(x, [yU, yI])
-    The higher line's label sits above its tip and the lower one below, so they never collide."""
-    def __init__(self, ax, items, fontsize=24, gap=1.35, log=True):
-        self.ax, self.gap, self.log = ax, gap, log
-        self.t = [ax.text(0, 1, name, color=c, fontsize=fontsize, fontweight="bold", ha="center", zorder=9) for name, c in items]
-    def update(self, x, ys):
-        order = sorted(range(len(ys)), key=lambda i: ys[i], reverse=True)
-        span = (self.ax.get_ylim()[1] - self.ax.get_ylim()[0]) * 0.06
-        for rank, i in enumerate(order):
-            above = rank == 0
-            y = ys[i] * (self.gap if above else 1 / self.gap) if self.log else ys[i] + (span if above else -span)
-            self.t[i].set_position((x, y)); self.t[i].set_va("bottom" if above else "top")
+    Labels sit just RIGHT of each tip (never on a line) and are pushed apart vertically if tips are close.
+    Leave room: set the x-limit about 20-25% past the last data year (tick labels stop at the data).
+    Usage: tips = TipLabels(ax, [("U.S.", GOLD), ("Intl.", BLUE)]); in update: tips.update(x or [x1, x2], [y1, y2], show=[...])"""
+    def __init__(self, ax, items, fontsize=24):
+        self.ax = ax
+        self.t = [ax.text(0, 1, name, color=c, fontsize=fontsize, fontweight="bold", ha="left", va="center", zorder=9, clip_on=False, linespacing=1.0) for name, c in items]
+    def update(self, x, ys, show=None):
+        import math
+        xs = x if isinstance(x, (list, tuple)) else [x] * len(ys)
+        show = show or [True] * len(ys)
+        for t, sh in zip(self.t, show): t.set_visible(sh)
+        x0, x1 = self.ax.get_xlim(); pad = (x1 - x0) * 0.015
+        lo, hi = self.ax.get_ylim(); log = self.ax.get_yscale() == "log"
+        tr = (lambda v: math.log10(v)) if log else (lambda v: v); inv = (lambda v: 10 ** v) if log else (lambda v: v)
+        minsep = (tr(hi) - tr(lo)) * 0.09
+        order = sorted([i for i in range(len(ys)) if show[i]], key=lambda i: ys[i], reverse=True)
+        placed = []
+        for i in order:
+            ty = tr(ys[i])
+            for p in placed:
+                if abs(ty - p) < minsep: ty = p - minsep
+            placed.append(ty); self.t[i].set_position((xs[i] + pad, inv(ty)))
