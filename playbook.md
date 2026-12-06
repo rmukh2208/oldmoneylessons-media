@@ -46,7 +46,7 @@ Our identity is a vintage financial document, deliberately unlike flat-navy page
 - Series keep their background colors (navy, green, oxblood, plum); gold is the constant on every post.
 - Characters are gold coin medallions with an initial and name (v4story.coin), never emoji or drawings of people. Each character keeps one color through the whole post (coin, highlights and hero number).
 - Hero numbers in Anton, left-aligned.
-- Reels: the same gold border, series label at top, and a 2-second end card with the hourglass, "Old Money Lessons", "A chart from market history, every day." and "Follow @oldmoneylessons" (built into engine/reel.py).
+- Reels: built with engine/reelkit.py. The same gold border, series label at top, a brand bar along the bottom for the WHOLE Reel (gold rule, hourglass, "Old Money Lessons", @oldmoneylessons), and a 2-second end card with the hourglass, "Old Money Lessons", "A chart from market history, every day." and "Follow @oldmoneylessons" (built into engine/reel.py).
 - Caption sign-off before the disclaimer: "⌛ Old Money Lessons: market history, one chart a day."
 - Template: engine/v4story.py (story layout); example samples/V4_SAMPLE_1.png. engine/v3lib.py is retired.
 

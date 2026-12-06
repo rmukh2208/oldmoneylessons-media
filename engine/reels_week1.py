@@ -21,7 +21,7 @@ if "A" in which:
     nB = f.text(0.07, 0.69, "", fontsize=96, family="Anton", color=GOLD); nS = f.text(0.56, 0.69, "", fontsize=96, family="Anton", color=INK)
     f.text(0.07, 0.675, "With Buffett", fontsize=28, fontweight="bold", color=MUTED, va="top"); f.text(0.56, 0.675, "S&P 500", fontsize=28, fontweight="bold", color=MUTED, va="top")
     yr = f.text(0.93, 0.635, "", fontsize=40, fontweight="bold", color=MUTED, ha="right")
-    e1 = f.text(0.07, 0.17, "", fontsize=50, fontweight="bold", color=INK, va="top", linespacing=1.2)
+    e1 = f.text(0.07, 0.197, "", fontsize=50, fontweight="bold", color=INK, va="top", linespacing=1.2)
     money = lambda v: f"${v/1e6:.0f}M" if v >= 1e7 else (f"${v/1e6:.1f}M" if v >= 1e6 else f"${v/1e3:,.0f}K")
     def upA(t):
         n = max(2, int(ease(t / 9) * len(yrs)))
@@ -44,8 +44,8 @@ if "C" in which:
         p = Rc((b + 0.15, k + 0.08), 1.7, 0.84, color=c, visible=False); ax.add_patch(p); cells.append(p)
     yr = f.text(0.07, 0.69, "", fontsize=96, family="Anton", color=INK); rv = f.text(0.45, 0.69, "", fontsize=96, family="Anton", color=INK)
     cn = f.text(0.07, 0.655, "", fontsize=32, fontweight="bold", color=GOLD, va="top")
-    e1 = f.text(0.07, 0.17, "", fontsize=50, fontweight="bold", color=INK, va="top", linespacing=1.2)
-    e2 = f.text(0.07, 0.075, "", fontsize=28, color=MUTED, va="top")
+    e1 = f.text(0.07, 0.197, "", fontsize=50, fontweight="bold", color=INK, va="top", linespacing=1.2)
+    e2 = f.text(0.07, 0.110, "", fontsize=26, color=MUTED, va="top")
     def upC(t):
         n = min(len(R), int(t / 9 * len(R)) + 1)
         for i, p in enumerate(cells): p.set_visible(i < n)
@@ -71,7 +71,7 @@ if "E" in which:
     for b in bars: b.set_visible(False)
     yr = f.text(0.07, 0.69, "", fontsize=96, family="Anton", color=INK); rv = f.text(0.45, 0.69, "", fontsize=96, family="Anton", color=INK)
     f.text(0.45, 0.675, "vs the end-1928 level", fontsize=28, fontweight="bold", color=MUTED, va="top")
-    e1 = f.text(0.07, 0.17, "", fontsize=44, fontweight="bold", color=INK, va="top", linespacing=1.25)
+    e1 = f.text(0.07, 0.197, "", fontsize=44, fontweight="bold", color=INK, va="top", linespacing=1.25)
     def upE(t):
         n = min(len(yrs), int(t / 9 * len(yrs)) + 1)
         for i, b in enumerate(bars): b.set_visible(i < n)
@@ -95,7 +95,7 @@ if "G" in which:
     yr = f.text(0.07, 0.69, "", fontsize=96, family="Anton", color=INK)
     cn = f.text(0.07, 0.655, "", fontsize=32, fontweight="bold", color=RED, va="top")
     lg = f.text(0.07, 0.225, "", fontsize=28, color=MUTED, va="top")
-    e1 = f.text(0.07, 0.17, "", fontsize=50, fontweight="bold", color=INK, va="top", linespacing=1.2)
+    e1 = f.text(0.07, 0.197, "", fontsize=50, fontweight="bold", color=INK, va="top", linespacing=1.2)
     def upG(t):
         n = min(len(real), int(t / 9 * len(real)) + 1)
         for i, (p, tx) in enumerate(sq): p.set_visible(i < n); tx.set_visible(i < n)
