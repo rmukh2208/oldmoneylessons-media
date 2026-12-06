@@ -250,6 +250,13 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 - No brand end card. Pass card_at beyond T in reelkit.save (e.g. card_at=999) so the hourglass card never shows; the brand bar along the bottom stays.
 - Hold the finished chart and payoff text on screen for at least 12 seconds after the last line appears. Typical Reel: animation done by ~10s, total length ~24s.
 
+## Simple comparison Reels (owner, Dec 6: "I still think these are too difficult to understand"; picked the small graph version: "Lets utilize bar graphs to visualize final outcomes where appropriate"; "Make sure the reels are long enough to let people process them")
+- Template: engine/simple.py. One-line title setup, one subtitle with the money put in, two big numbers, two plain lines racing, then a bar chart of the final outcomes with one dashed "put in" line, then ONE takeaway sentence. Details and caveats go in the small footnote and caption.
+- No dashed put-in lines on the line chart, no live counters, no year markers or shaded windows, no extra legends.
+- Timing: 2.5s opening hold showing what each person puts in, 9s line race, bars at ~13s, takeaway at ~15.5s, total 34s (about 18s on the final bars).
+- Bar charts of final outcomes are the default ending for any comparison where one is appropriate.
+- Name every asset exactly (owner asked "Cash or treasuries? Specify"): say "3-month Treasury bills", never "cash", when the data is T-bills.
+
 ## Reels safe zone (added Dec 6, after the first Reel went live)
 - Instagram covers the bottom ~450px (caption, name, "View insights"), the right ~150px (like, comment, share) and the top ~230px of a 1080×1920 Reel.
 - Every title, number, chart, payoff line and the brand bar stays inside x 0.065–0.86, y 0.245–0.88 (figure fractions). The space below that is background only.

@@ -46,6 +46,7 @@ gt = [bx.text(i, 0, "", ha="center", va="bottom", fontsize=24, fontweight="bold"
 gS, = ax.plot([], [], color=SC, lw=24, alpha=.15, solid_capstyle="round"); pS, = ax.plot([], [], color=SC, lw=7, solid_capstyle="round")
 gL, = ax.plot([], [], color=LC, lw=24, alpha=.15, solid_capstyle="round"); pL, = ax.plot([], [], color=LC, lw=7, solid_capstyle="round")
 tips = TipLabels(ax, [("Sam", SC), ("Lee", LC)], fontsize=28)
+ps = f.text(0.07, 0.383, "", fontsize=30, fontweight="bold", color=SC, va="top"); pl = f.text(0.07, 0.355, "", fontsize=30, fontweight="bold", color=LC, va="top")
 e0 = f.text(0.07, 0.383, "", fontsize=34, fontweight="bold", color=LC, va="top")
 e1 = f.text(0.07, 0.355, "", fontsize=34, fontweight="bold", color=SC, va="top", linespacing=1.2)
 e2 = f.text(0.07, 0.325, "", fontsize=25, fontweight="bold", color=INK, va="top", linespacing=1.25)
@@ -71,6 +72,8 @@ def up(t):
         nS.set_text(km(C * 10)); nL.set_text(km(C * 30)); lS.set_text("SAM PUTS IN"); lL.set_text("LEE PUTS IN")
     else:
         nS.set_text(km(SAM[n - 1])); nL.set_text(km(LEE[n - 1]) if LEE[n - 1] > 0 else "$0"); lS.set_text(f"SAM AT {age}"); lL.set_text(f"LEE AT {age}")
+    live = 2.2 <= t < 12.0
+    ps.set_text(f"Sam has put in {km(INS[n - 1])}" if live else ""); pl.set_text(f"Lee has put in {km(INL[n - 1]) if INL[n - 1] else '$0'}" if live else "")
     e0.set_text("Lee put in 3x as much money." if t >= 12.0 else "")
     e1.set_text("Sam still ended with more." if t >= 12.6 else "")
     e2.set_text(f"Since 1928, Sam ended ahead in {sam_wins} of {n_win}\nforty-year periods." if t >= 13.4 else "")
