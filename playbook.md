@@ -288,3 +288,5 @@ Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with 
 - Limits stay the same: no buy/sell calls, no named funds or stocks to buy, no forecasts, no "you should" aimed at a reader's own situation. Caption keeps "Educational only, not financial advice."
 - The weekly growth manager and the daily idea lab both apply this to every draft; QC round 1 now checks it ("Would a reader know what to do with this?").
 - Backup: Cash Reel (reels/2026-12-week1d_G_cash.mp4), bumped from Sat Dec 12 by Population Trends No. 01; reuse in a later week.
+- Dec 6 fix: the Dec 6 weekly run drafted Population Trends No. 01 again for Dec 16 (Buffer draft 6b15a2c8b623788d98c51a3e), but it is already scheduled for Dec 12. That draft is marked DUPLICATE. Fill the Dec 16 slot with Population Trends No. 02 (fertility below replacement since 2008, with a why-it-matters beat). Before drafting, always check Buffer for posts already scheduled with the same asset URL.
+- Dec 6 fix: Asset Allocation No. 03 draft (Dec 20) caption now has its "What it means for your money" line.
