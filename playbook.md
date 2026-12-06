@@ -111,7 +111,7 @@ Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treas
 | Dec 5 | Newton bubble, icon style, posted manually | pending | |
 | Dec 6-12 | Dark chart style, single images (Buffett, 50/50 quiz, every year, housing, 1929, asset classes, safe streaks) | pending | |
 | Dec 13 | First carousel (10 best years, 4 slides) | pending | |
-| next | First Reel (10 best years animation, reels/2026-12_bestyears.mp4): post it at least a week after the Dec 13 carousel | pending | |
+| next | First Reel (10 best years animation, reels/2026-12_bestyears.mp4) already sits in Buffer as an undated draft, post id 6b14cad1917a597feb7eb4dc; Buffer accepted the MP4 (Dec 5 test). Give it a date at least a week after the Dec 13 carousel (Dec 20 or later) in a plan the owner approves; don't create a duplicate | pending | |
 
 ## Performance by series and time slot
 (fill in from metrics)
