@@ -19,7 +19,7 @@ gI, = ax.plot([], [], color=BLUE, lw=24, alpha=.15, solid_capstyle="round"); lI,
 gU, = ax.plot([], [], color=GOLD, lw=24, alpha=.15, solid_capstyle="round"); lU, = ax.plot([], [], color=GOLD, lw=7, solid_capstyle="round")
 nU = f.text(0.07, 0.68, "", fontsize=84, family="Anton", color=GOLD); nI = f.text(0.48, 0.68, "", fontsize=84, family="Anton", color=BLUE)
 f.text(0.07, 0.672, "U.S. (S&P 500)", fontsize=26, fontweight="bold", color=GOLD, va="top"); f.text(0.48, 0.672, "International (EAFE)", fontsize=26, fontweight="bold", color=BLUE, va="top")
-tU = ax.text(0, 1, "U.S.", color=GOLD, fontsize=24, fontweight="bold", va="bottom", ha="center"); tI = ax.text(0, 1, "Intl.", color=BLUE, fontsize=24, fontweight="bold", va="top", ha="center")
+tips = TipLabels(ax, [("U.S.", GOLD), ("Intl.", BLUE)])
 yr = ax.text(0.97, 0.06, "", fontsize=36, fontweight="bold", color=MUTED, ha="right", transform=ax.transAxes)
 note = f.text(0.07, 0.385, "Year-end values, with dividends, in U.S. dollars.", fontsize=21, color=MUTED, va="top")
 e1 = f.text(0.07, 0.355, "", fontsize=32, fontweight="bold", color=BLUE, va="top")
@@ -29,8 +29,6 @@ def up(t):
     n = max(2, int(ease(t / 9) * len(yrs)))
     for g, l, p in ((gU, lU, pU), (gI, lI, pI)): g.set_data(yrs[:n], p[:n]); l.set_data(yrs[:n], p[:n])
     nU.set_text(money(pU[n - 1])); nI.set_text(money(pI[n - 1])); yr.set_text(str(yrs[n - 1]))
-    x = yrs[n - 1]; hiU = pU[n - 1] >= pI[n - 1]
-    tU.set_position((x, pU[n - 1] * (1.35 if hiU else 1 / 1.35))); tU.set_va("bottom" if hiU else "top")
-    tI.set_position((x, pI[n - 1] * (1 / 1.35 if hiU else 1.35))); tI.set_va("top" if hiU else "bottom")
+    tips.update(yrs[n - 1], [pU[n - 1], pI[n - 1]])
     e1.set_text(f"International led in {lead_I} of the first 41 years." if t >= 9.0 else ""); e2.set_text(f"The U.S. has led every year since {us_since}." if t >= 9.0 else "")
 save(f, card, BG, up, "REEL_X_intl", seed=5)

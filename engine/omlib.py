@@ -101,3 +101,19 @@ GRAIN = """<svg class="grain" width="1080" height="1350"><filter id="n"><feTurbu
 def gline(ax, x, y, c, lw=7, z=3):
     ax.plot(x, y, color=c, lw=lw * 3.2, alpha=.14, solid_capstyle="round", zorder=z)
     ax.plot(x, y, color=c, lw=lw, solid_capstyle="round", solid_joinstyle="round", zorder=z + 1)
+
+def end_labels(ax, items, x_pad=0.6, fontsize=26):
+    """Owner rule (Dec 6): name every line at its end, in its color, so no legend is needed.
+    items: list of (name, color, x_last, y_last). Labels sit just right of each line's last point;
+    if two would overlap vertically they are nudged apart. Leave room with ax.set_xlim(..., x_last + ~8% of span)."""
+    ys = sorted(((y, i) for i, (_, _, _, y) in enumerate(items)), reverse=True)
+    lo, hi = ax.get_ylim(); log = ax.get_yscale() == "log"
+    import math
+    tr = (lambda v: math.log10(v)) if log else (lambda v: v); inv = (lambda v: 10 ** v) if log else (lambda v: v)
+    minsep = (tr(hi) - tr(lo)) * 0.07; placed = []
+    for y, i in ys:
+        ty = tr(y)
+        for p in placed:
+            if abs(ty - p) < minsep: ty = p - minsep
+        placed.append(ty); name, c, x, _ = items[i]
+        ax.text(x + x_pad, inv(ty), name, color=c, fontsize=fontsize, fontweight="bold", va="center", ha="left", clip_on=False)

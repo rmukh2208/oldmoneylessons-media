@@ -58,7 +58,9 @@ Whenever a post compares two or more things (U.S. vs international, stocks vs bo
 - the label above or below a big number (v4story.hero now does this automatically),
 - headline words that name it (<span style='color:...'>), and key words in callouts,
 - chart lines are named AT THEIR ENDS in their color (no separate legend to decode); bars that matter get a colored name label; tick labels for highlighted bars take the bar's color,
-- in Reels, counter labels are colored, moving labels ride the line tips, and payoff lines are colored by the thing they describe.
+- in Reels, counter labels are colored, payoff lines are colored by the thing they describe, and EVERY animated line carries its name riding its moving tip: use reelkit.TipLabels (owner loved this, Dec 6: "do that always").
+- in carousel charts, EVERY line is named at its end in its color: use omlib.end_labels(ax, [(name, color, x_last, y_last), ...]) and leave room on the right. A chart with a legend box instead of end labels fails QC.
+Goal (owner): someone flipping through instantly comprehends what they're looking at.
 Gray is only for neutral context (sources, assumptions, axis numbers). QC round 4 (clarity) must check: can someone tell which color is which within 1 second, with no legend?
 
 ## Simplicity rules (owner, Dec 5): make each point simply and effectively

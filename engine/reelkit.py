@@ -84,3 +84,18 @@ def save(f, card, BG, update, name, T=15, card_at=13.0, seed=0):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", raw, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", f"final/{name}.mp4"], check=True)
     os.remove(raw); os.remove(wav)
 ease = lambda t: 1 - (1 - min(max(t, 0), 1)) ** 3
+
+class TipLabels:
+    """Owner rule (Dec 6): every line in a Reel carries its name, in its color, riding its moving tip.
+    Usage: tips = TipLabels(ax, [("U.S.", GOLD), ("Intl.", BLUE)]); in update: tips.update(x, [yU, yI])
+    The higher line's label sits above its tip and the lower one below, so they never collide."""
+    def __init__(self, ax, items, fontsize=24, gap=1.35, log=True):
+        self.ax, self.gap, self.log = ax, gap, log
+        self.t = [ax.text(0, 1, name, color=c, fontsize=fontsize, fontweight="bold", ha="center", zorder=9) for name, c in items]
+    def update(self, x, ys):
+        order = sorted(range(len(ys)), key=lambda i: ys[i], reverse=True)
+        span = (self.ax.get_ylim()[1] - self.ax.get_ylim()[0]) * 0.06
+        for rank, i in enumerate(order):
+            above = rank == 0
+            y = ys[i] * (self.gap if above else 1 / self.gap) if self.log else ys[i] + (span if above else -span)
+            self.t[i].set_position((x, y)); self.t[i].set_va("bottom" if above else "top")
