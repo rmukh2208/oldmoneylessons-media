@@ -19,6 +19,7 @@ THEMES = {
  "oxblood": dict(BG="radial-gradient(1300px 900px at 85% -10%,#5A2230 0%,#1E080D 62%) #1E080D", INK="#F7EDE4", MUTED="#C7ABA8", GRID="#4A2430", RED="#FF8A70", GREEN="#8FD6B0", GOLD="#F2C14E", DARK="#1E080D", DEK="#E6D2CC"),
  "plum":  dict(BG="radial-gradient(1300px 900px at 85% -10%,#3B2A66 0%,#120C22 62%) #120C22", INK="#F2EEF8", MUTED="#ABA3C6", GRID="#2F2650", RED="#FF6B7A", GREEN="#5FD3A6", GOLD="#F2C14E", DARK="#120C22", DEK="#D2CBE6"),
  "slate": dict(BG="radial-gradient(1300px 900px at 85% -10%,#3D3A35 0%,#11100E 62%) #11100E", INK="#F4EFE6", MUTED="#B3ABA0", GRID="#2E2B27", RED="#FF7A66", GREEN="#7FD8A8", GOLD="#F2C14E", DARK="#11100E", DEK="#D6CFC4"),
+ "steel": dict(BG="radial-gradient(1300px 900px at 85% -10%,#1E3A52 0%,#09131C 62%) #09131C", INK="#EEF3F7", MUTED="#9FB0BF", GRID="#203242", RED="#FF7A66", GREEN="#7FD8A8", GOLD="#F2C14E", DARK="#09131C", DEK="#CAD6E0"),
  "teal":  dict(BG="radial-gradient(1300px 900px at 85% -10%,#1C4F52 0%,#071718 62%) #071718", INK="#EEF5F2", MUTED="#A3BDB8", GRID="#1E3B3C", RED="#FF7A66", GREEN="#7FE3B8", GOLD="#F2C14E", DARK="#071718", DEK="#CCE2DD"),
 }
 BG = INK = MUTED = GRID = RED = GREEN = GOLD = DARK = DEK = None
@@ -117,4 +118,7 @@ def end_labels(ax, items, x_pad=0.6, fontsize=26):
         for p in placed:
             if abs(ty - p) < minsep: ty = p - minsep
         placed.append(ty); name, c, x, _ = items[i]
-        ax.text(x + x_pad, inv(ty), name, color=c, fontsize=fontsize, fontweight="bold", va="center", ha="left", clip_on=False)
+        try: xx = x + x_pad
+        except TypeError:
+            from datetime import timedelta; xx = x + timedelta(days=365 * x_pad)
+        ax.text(xx, inv(ty), name, color=c, fontsize=fontsize, fontweight="bold", va="center", ha="left", clip_on=False)

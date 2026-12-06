@@ -119,6 +119,8 @@ Series numbering continues under the new labels. Older notes below may still use
 Gold rule tag with series name and "No. XX". Callout box with gold left border for the one-line lesson. Check every render with the Read tool, also at a third of size, for overlaps and clipped text.
 
 ## Series numbering (last used)
+- Interest Rates: 01 (Dec 9: is 7.21% high?)
+- Asset Allocation: 03 (No. 03 small value vs big growth Reel, queued)
 - The Mix: 02 (No. 01 bonds vs stocks after inflation; No. 02 U.S. vs international; both in queue/the-mix, not yet scheduled)
 - The Long View: 07
 - Sounds Wrong. It's True.: 05
@@ -244,3 +246,14 @@ Data note: intl_data.py comes from Novel Investor's historical-returns table (re
 | Dec 6 | The Mix 02 slide 2 | "Leader switched decade by decade" false (70s-80s and 2010s-20s had the same leader) | Independent review |
 | Dec 6 | The Mix 02 slides 1, 4 | 2007/2008 split started the second period at international's relative peak; re-split at 2010/2011 | Independent review |
 | Dec 6 | The Mix 02 | "Average yearly return" was compounded; "took the lead for good" read as a forecast | Independent review |
+
+## Deep dive on new data (Dec 6)
+Built: Prices vs pay since 2000 (Reel, Mon Dec 7), Interest Rates No. 01 (carousel, Wed Dec 9), Asset Allocation No. 03 small value vs big growth (Reel, queued).
+SCRAPPED: "Minutes of work for groceries, 1980 vs today" True or False Reel. From 1980 every staple takes less work; from 2000 eggs, coffee, gas and ground beef take MORE. 1980 was an oil-shock year, so the verdict depended on the start year. Never revive it with a single base year; a fair version would show the full minutes-of-work line for each item over time.
+Ideas waiting on more data: generational wealth at the same age (Fed DFA: Boomers held 19.9% of U.S. wealth at avg age 35, Millennials 9.2%) needs Census population by generation to adjust for each generation's share of adults before it can be published. Mortgage payment vs income is done (IR01). Minimum wage in real terms: factual, but politically charged; skip unless purely historical.
+Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with nominal prices. MSPUS is the median price of NEW houses sold, not all homes. BLS CPI tech categories are quality-adjusted; say so on screen.
+| Dec 6 | Deep dive | Real income series (MEHOINUSA672N) paired with nominal prices; caught before build, switched to MEHOINUSA646N | Data recheck |
+| Dec 6 | Interest Rates 01 | "7.2% is normal" held since 1971 but since 2000 rates were higher only 5% of weeks; now says both. "1984 peak" was just the first year of data; low year was 2020 not 2021 | Independent review |
+| Dec 6 | Groceries Reel | Verdict flipped with base year (1980 oil shock); gas isn't a grocery; scrapped | Independent review |
+| Dec 6 | Prices vs pay Reel | Left out gasoline (+240%, a good that outran pay); "goods got cheaper by 90%" needed quality-adjustment caveat; wage measure not named | Independent review |
+| Dec 6 | Small value Reel | Missing past-performance line; value defined imprecisely | Independent review |
