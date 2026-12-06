@@ -52,3 +52,7 @@ def upd(k):
     return []
 FuncAnimation(f, upd, frames=F).save("final/REEL_bestyears.mp4", writer=FFMpegWriter(fps=FPS, bitrate=6000, extra_args=["-pix_fmt", "yuv420p", "-preset", "veryfast"]), dpi=72, savefig_kwargs={"facecolor": BG})
 print("ok", round(A[-1]), round(B[-1]))
+
+import subprocess, os
+subprocess.run(["ffmpeg","-loglevel","error","-y","-i","final/REEL_bestyears.mp4","-f","lavfi","-i","anullsrc=channel_layout=stereo:sample_rate=44100","-c:v","copy","-c:a","aac","-b:a","128k","-shortest","final/_tmp_a.mp4"],check=True)
+os.replace("final/_tmp_a.mp4","final/REEL_bestyears.mp4")  # Instagram expects an AAC audio track; add silence
