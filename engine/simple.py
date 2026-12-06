@@ -5,7 +5,10 @@ import reelkit
 from matplotlib.patches import Ellipse
 from matplotlib.ticker import FuncFormatter
 from duo import km, A_C, B_C
-def make(name, title, sub, foot, src, X, A, B, PUT, names, xlabels, takeaway, seed=1, T=34, t0=2.5, race=9.0):
+import textwrap
+def make(name, title, sub, foot, src, X, A, B, PUT, names, xlabels, takeaway, seed=1, T=34, t0=2.5, race=9.0, put_label="put in", hook_word="PUTS IN"):
+    foot = textwrap.fill(' '.join(foot.split('\n')), 92)
+    PA, PB = PUT if isinstance(PUT, tuple) else (PUT, PUT); PUT = max(PA, PB); same = PA == PB
     na, nb = names
     f, card, BG = setup("navy", "Market History", title, src)
     f.text(0.07, 0.742, sub, fontsize=33, color=INK, va="top")
@@ -27,8 +30,9 @@ def make(name, title, sub, foot, src, X, A, B, PUT, names, xlabels, takeaway, se
     bx.yaxis.set_major_formatter(FuncFormatter(lambda v, _: "$0" if v == 0 else km(v)))
     bars = bx.bar([0, 1], [0, 0], width=0.55, color=[A_C, B_C], zorder=3)
     vt = [bx.text(i, 0, "", ha="center", va="bottom", fontsize=28, fontweight="bold", color=c, zorder=5) for i, c in ((0, A_C), (1, B_C))]
-    pl = bx.axhline(PUT, color=INK, lw=3, ls=(0, (5, 4)), zorder=4); pl.set_visible(False)
-    pt = bx.text(1.62, PUT, "", ha="right", va="center", fontsize=20, fontweight="bold", color=INK, zorder=5, bbox=dict(fc=BG, ec="none", pad=2))
+    pls = [bx.axhline(PUT, color=INK, lw=3, ls=(0, (5, 4)), zorder=4)] if same else [bx.plot([i - .36, i + .36], [v, v], color=INK, lw=3, ls=(0, (5, 4)), zorder=4)[0] for i, v in ((0, PA), (1, PB))]
+    for l_ in pls: l_.set_visible(False)
+    pt = bx.text(1.62, PB, "", ha="right", va="center", fontsize=20, fontweight="bold", color=INK, zorder=5, bbox=dict(fc=BG, ec="none", pad=2))
     tk = f.text(0.07, 0.392, "", fontsize=36, fontweight="bold", color=INK, va="top", linespacing=1.2)
     f.text(0.07, 0.288, foot, fontsize=17, color=MUTED, va="bottom", linespacing=1.3)
     def up(t):
@@ -38,14 +42,14 @@ def make(name, title, sub, foot, src, X, A, B, PUT, names, xlabels, takeaway, se
         for g_, p_, P in ((gA, pA, A), (gB, pB, B)): g_.set_data(X[:n], P[:n]); p_.set_data(X[:n], P[:n])
         zoom.update(max(max(A[:n]), max(B[:n]), 1)); tips.update(X[n - 1], [A[n - 1], B[n - 1]])
         pre = t < t0
-        nA.set_text(km(PUT) if pre else km(A[n - 1])); nB.set_text(km(PUT) if pre else km(B[n - 1]))
-        lA.set_text(na.upper() + (" PUTS IN" if pre else "")); lB.set_text(nb.upper() + (" PUTS IN" if pre else ""))
+        nA.set_text(km(PA) if pre else km(A[n - 1])); nB.set_text(km(PB) if pre else km(B[n - 1]))
+        lA.set_text(na.upper() + (" " + hook_word if pre else "")); lB.set_text(nb.upper() + (" " + hook_word if pre else ""))
         for o in (gA, pA, gB, pB): o.set_visible(not pre)
         if pre: tips.update(X[0], [A[0], B[0]], show=[False, False])
         if bon:
             p_ = ease(min((t - tb) / 1.8, 1))
             for i, v in enumerate((A[-1], B[-1])):
-                bars[i].set_height(v * p_); vt[i].set_position((i, max(v * p_, PUT * p_) + top * .03)); vt[i].set_text(km(v) if p_ > .9 else "")
-            pl.set_visible(p_ > .9); pt.set_text("put in" if p_ > .9 else "")
+                bars[i].set_height(v * p_); yy = v * p_ + top * .03; yy = PUT * p_ + top * .03 if abs(yy - PUT * p_) < top * .07 or (same and v < PUT and PUT - v < top * .07) else yy; vt[i].set_position((i, yy)); vt[i].set_text(km(v) if p_ > .9 else "")
+            [l_.set_visible(p_ > .9) for l_ in pls]; pt.set_text(put_label if p_ > .9 else "")
         tk.set_text(takeaway if t >= tb + 2.5 else "")
     reelkit.save(f, card, BG, up, name, T=T, card_at=999, seed=seed)
