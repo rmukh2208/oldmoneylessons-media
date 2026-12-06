@@ -1,5 +1,6 @@
 """The Mix No. 01: after inflation, bonds fell as far as stocks; the mix fell least."""
 exec(open('research_posts.py').read().split('# ================= LV04')[0])
+from omlib import end_labels
 from mix_research import series, stats
 import v4story as vs
 from v4story import hero
@@ -46,14 +47,14 @@ f"""<div style='position:absolute;left:72px;right:72px;top:420px'>
 <div style='margin-top:60px;font-family:Lora;font-weight:700;font-size:46px;line-height:1.2'>Stocks crashed fast. <span style='color:{BLUE}'>Bonds sank slowly,</span> as inflation ate them.</div><div style='margin-top:18px;font-size:24px;color:{MUTED}'>Within years, stocks fell further; year-end data smooths crashes.</div></div>
 {foot(1105)}<div style='position:absolute;right:72px;top:1190px;font-size:30px;font-weight:800;color:{GOLD}'>Swipe →</div>"""))
 # ---- slide 2: underwater chart
-f = fig(1000, 560); ax = f.add_axes([0.11, 0.09, 0.87, 0.88]); style(ax)
+f = fig(1000, 560); ax = f.add_axes([0.11, 0.09, 0.75, 0.88]); style(ax)
 yrs = list(range(1927, 2026))
 uS, uB = under(vS), under(vB)
 ax.fill_between(yrs, uB, 0, color=BLUE, alpha=.25, lw=0, zorder=2); ax.plot(yrs, uB, color=BLUE, lw=3.5, zorder=3)
 ax.plot(yrs, uS, color=GOLD, lw=3.5, zorder=4)
-ax.set_ylim(-60, 3); ax.set_xlim(1927, 2026); ax.set_yticks([0, -20, -40, -60]); ax.set_yticklabels(["0%", "−20%", "−40%", "−60%"])
+ax.set_ylim(-60, 3); ax.set_xlim(1927, 2025.5); ax.set_yticks([0, -20, -40, -60]); ax.set_yticklabels(["0%", "−20%", "−40%", "−60%"])
 ax.set_xticks([1930, 1950, 1970, 1990, 2010])
-ax.text(1934.5, -50, "Stocks", color=GOLD, fontsize=26, fontweight="bold"); ax.text(1958, -46, "Bonds", color=BLUE, fontsize=26, fontweight="bold")
+end_labels(ax, [("Stocks", GOLD, 2025, uS[-1]), ("Bonds", BLUE, 2025, uB[-1])], x_pad=1.2)
 c = save(f, "MX01c2")
 render("MX01_2", page(MX, "01 · 2/4", f"<span style='color:{BLUE}'>Bonds</span> took <em>{dB[3]-dB[1]} years</em> to get back to their {dB[1]} peak.",
  "How far each was below its own previous high, after inflation.", 0, c, 360, 1000, SRC,
