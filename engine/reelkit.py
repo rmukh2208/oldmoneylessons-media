@@ -19,7 +19,7 @@ def setup(theme, series, title, source):
     f.patches.append(Rectangle((0.03, 0.018), 0.94, 0.964, transform=f.transFigure, fill=False, ec=GOLD, lw=1.2, alpha=.3))
     f.text(0.07, 0.94, series.upper(), fontsize=26, fontweight="bold", color=GOLD)
     f.text(0.07, 0.905, title, fontsize=60, fontweight="bold", color=INK, va="top", linespacing=1.15)
-    f.text(0.07, 0.025, f"Source: {source}. Educational only, not financial advice.", fontsize=19, color=MUTED)
+    f.text(0.07, 0.042, f"Source: {source}", fontsize=19, color=MUTED); f.text(0.07, 0.026, "Educational only, not financial advice.", fontsize=19, color=MUTED)
     card = f.add_axes([0, 0, 1, 1]); card.set_xlim(0, 1); card.set_ylim(0, 1); card.axis("off"); card.set_zorder(10); card.set_visible(False)
     card.add_patch(Rectangle((0, 0), 1, 1, color=BG))
     card.add_patch(Rectangle((0.022, 0.013), 0.956, 0.974, fill=False, ec=GOLD, lw=3, alpha=.6))
