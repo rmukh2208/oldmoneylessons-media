@@ -53,10 +53,10 @@
   "series": "Market History",
   "format": "reel",
   "status": "used",
-  "file": "reels/2026-12-06_STOP01_early_stopper.mp4",
+  "file": "reels/2026-12-06_STOP01_early_stopper_v2.mp4",
   "point": "Sam invests $500/mo 25 to 35 then stops ($60K); Lee 35 to 65 ($180K). Real S&P 1986-2025: $1.00M vs $725K. Early stopper ahead in 37 of 59 40-year windows since 1928 (behind for starts 1928-31, 1953-70).",
   "qc": "numbers recomputed with separate script; caption 'why' sentence was wrong, see error log",
   "needs_caption": false,
-  "scheduled": "published 2026-12-06 3:37pm ET, Buffer 6b15c77c5a62e4e01ae99d18"
+  "scheduled": "v1 published then deleted by owner Dec 6 for re-cut; v2 reposted Dec 6"
  }
 ]

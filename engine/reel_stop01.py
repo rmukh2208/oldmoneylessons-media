@@ -35,6 +35,7 @@ e2 = f.text(0.07, 0.325, "", fontsize=25, fontweight="bold", color=INK, va="top"
 def up(t):
     n = max(2, int(ease(min(t / 8.5, 1)) * len(X)))
     for g, l, p in ((gS, pS, SAM), (gL, pL, LEE)): g.set_data(X[:n], p[:n]); l.set_data(X[:n], p[:n])
+    for g_ in (gL, pL): g_.set_visible(n - 1 >= 10)
     zoom.update(max(max(SAM[:n]), max(LEE[:n]), 1)); tips.update(X[n - 1], [SAM[n - 1], LEE[n - 1]], show=[True, n - 1 >= 10])
     age = X[n - 1]; put_s = C * min(age - 25, 10); put_l = C * max(0, min(age - 35, 30))
     if t < 2.2:
@@ -43,4 +44,4 @@ def up(t):
         nS.set_text(km(SAM[n - 1])); nL.set_text(km(LEE[n - 1]) if LEE[n - 1] > 0 else "$0"); lS.set_text(f"SAM AT {age}"); lL.set_text(f"LEE AT {age}")
     e1.set_text(f"Sam put in a third as much\nand still ended with more." if t >= 9.3 else "")
     e2.set_text(f"Not always: across every 40-year stretch since 1928,\nSam came out ahead in {sam_wins} of {n_win}." if t >= 10.4 else "")
-reelkit.save(f, card, BG, up, "REEL_STOP01", T=16, card_at=14.0, seed=4)
+reelkit.save(f, card, BG, up, "REEL_STOP01", T=24, card_at=999, seed=4)  # owner Dec 6: no brand end card; hold the final chart ~13s
