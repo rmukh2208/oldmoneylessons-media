@@ -10,5 +10,41 @@
   "qc": "numbers computed in code, safe zone checked, frames reviewed Dec 6",
   "needs_caption": true,
   "scheduled": "2026-12-12 10:00 ET, Buffer 6b1478b11835e1e9e9e548b0"
+ },
+ {
+  "id": "FM02",
+  "date_built": "2026-12-06",
+  "series": "Early Retirement (FIRE)",
+  "format": "reel",
+  "status": "used",
+  "file": "reels/2026-12-06_FM02_savings_rate.mp4",
+  "point": "Saving 50% reached 25x spending in 9-23 years (typical 15) vs 31-46 (typical 40) at 10%, start years 1928-1975, real S&P 500.",
+  "qc": "independent recompute, claim audit, frame check; no subagent review (owner asked to publish now)",
+  "needs_caption": false,
+  "scheduled": "published 2026-12-06 3:27pm ET, Buffer 6b15c53553f3e69d92ec6aa9"
+ },
+ {
+  "id": "SL01",
+  "date_built": "2026-12-06",
+  "series": "Market History",
+  "format": "reel",
+  "status": "ready",
+  "file": "reels/2026-12_SL01_start_age.mp4",
+  "point": "$500/mo real in S&P 500 to 65: starting at 25 beat starting at 35 in 59 of 59 40-year windows since 1928; typical $1.28M vs $565K (2025 dollars). 1986-2025 path: $1.73M vs $725K.",
+  "qc": "numbers computed in code, frames reviewed; needs independent review",
+  "needs_caption": true,
+  "scheduled": ""
+ },
+ {
+  "id": "FEE01",
+  "date_built": "2026-12-06",
+  "series": "Asset Allocation",
+  "format": "reel",
+  "status": "ready",
+  "file": "reels/2026-12_FEE01_fees.mp4",
+  "point": "Same $500/mo for 40 years: 1% yearly fee vs 0.05% cost 21-25% of the ending balance in every 40-year window since 1928; 1986-2025: $1.70M vs $1.30M.",
+  "qc": "numbers computed in code, frames reviewed; needs independent review",
+  "needs_caption": true,
+  "scheduled": ""
  }
 ]
