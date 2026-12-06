@@ -104,6 +104,12 @@ Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treas
 ## Research ideas not yet used
 - FIRE 1 (computed by engine/fire_research.py, 100% stocks, real returns, FI = 25x annual spending, income and spending fixed in real terms, no taxes or fees): years to financial independence by savings rate, across the 48 start years 1928-1975: save 10% -> median 40 (31-46); 25% -> 25 (18-34); 50% -> 15 (9-23); 70% -> 8 (6-13). Great story post with two coin characters (one saves 10%, one 50%) and a Reel.
 - FIRE 2: the 4% rule with 60/40, real returns: lasted 30 years in 65 of 69 starts, 40 years in 50 of 59, but 50 years (an early retiree's horizon) in only 37 of 49. 3.5% lasted 50 years in 45 of 49; 3% in 49 of 49. Recompute before use.
+- FIRE backtest grid (engine/fire_research.py grid(): fixed inflation-adjusted withdrawals, annual rebalancing, S&P 500 + 10-yr Treasuries, no fees or taxes). Recompute before use. Headlines it supports:
+  * All-bond retirements fail worst: over 50 years, 4% never lasted (0 of 49 starts); worst-case safe rate 1.4% (1941 start, inflation).
+  * About 75% stocks gave the highest worst-case safe rate at every horizon: 3.8% (30y), 3.6% (40y), 3.4% (50y). 100% stocks was slightly lower in the worst case (1929 start).
+  * The 4% rule is near the worst case, not the typical case: the median 30-year retiree with 60/40 could have spent about 6.5%; the median 50-year retiree about 4.6%.
+  * The worst year to retire with a balanced portfolio was 1966 (inflation in the 1970s), not 1929.
+  Always show the assumptions on the image. Never present a rate as safe for the viewer; it's what history did.
 - 4% rule with 60/40 real returns: failed only for 1965, 1966, 1968, 1969 starts.
 - Bonds beat stocks in 13 of 89 ten-year windows but 1 of 79 twenty-year windows (1929 start).
 - Your start date picks the winner: since 2000 gold 15x vs stocks 7.4x; since 1980 stocks 192x vs gold 8.5x.
