@@ -276,8 +276,10 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 ## Person color coding (owner, Dec 6: "Going forward, color code every sentence about the person so it matches with the chart and legend")
 - QC check: every on-screen sentence about one person is in that person's color (same as their line, bar, medallion and legend). Hooks about one person use their color. Sentences about both, or neither, stay white. Never put two people's sentences in one text block; split them into separate lines.
 
-## Simple 4-beat template (owner, Dec 6: "Something about our charts got overly complicated", trial)
+## Simple 4-beat template: DEFAULT for people comparison Reels (owner picked it Dec 6 over the race version)
 - engine/simple4.py: 1 hook, fully visible; 2 one line per person, in color, with medallion; 3 two bars with big numbers only (no line chart, years or captions); 4 one plain takeaway held about 10s. About 25 to 30s. Caveats go in the caption, not on screen. Takeaways state a lesson, never a directive.
+- Every sentence about a person stays in that person's color (see Person color coding).
+- Accent icons (engine/icons.py, owner Dec 6: "add some bright accent icons"): flat shapes drawn in code, never clip art or emoji. One icon to the right of each person line in that person's color (pick one that shows their rule: record_high, hourglass), a green coin by the put-in line, a bright bulb by the takeaway. Each pops in with its beat. Max 4 icons per Reel.
 
 ## Reels safe zone (added Dec 6, after the first Reel went live)
 - Instagram covers the bottom ~450px (caption, name, "View insights"), the right ~150px (like, comment, share) and the top ~230px of a 1080×1920 Reel.

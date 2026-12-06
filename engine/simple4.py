@@ -5,8 +5,11 @@ from reelkit import *
 import reelkit, os
 from matplotlib.patches import Ellipse
 from duo import km, A_C, B_C
+import icons
+ACC = GREEN  # coin accent
+BULB = "#FFE27A"  # bright bulb accent, lighter than Hank's gold
 def rd(txt): return max(3.5, 0.6 * len(txt.replace("\n", " ").split()))
-def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1):
+def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1, iconA="record_high", iconB="hourglass"):
     f, card, BG = setup("navy", "Market History", "", src)
     ov = f.add_axes([0, 0, 1, 1]); ov.set_xlim(0, 1); ov.set_ylim(0, 1); ov.axis("off"); ov.patch.set_alpha(0); ov.set_zorder(3)
     hk = f.text(0.07, 0.70, hook, fontsize=88, fontweight="bold", color=hook_col, va="top", linespacing=1.12)
@@ -16,13 +19,19 @@ def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeawa
         l = ov.text(cx, cy - 0.0005, letter, ha="center", va="center", fontsize=46, family="Lora", color=c)
         tx = f.text(0.175, cy, txt, fontsize=40, fontweight="bold", color=c, va="center", linespacing=1.15)
         rows.append([e, l, tx])
-    pl_txt = f.text(0.07, 0.625, put_line, fontsize=30, color=INK, va="center")
+    def mk(kind, cx, cy, sz, c):
+        fn = getattr(icons, kind)
+        return fn(f, cx, cy, sz, c) if kind == "record_high" else fn(f, cx, cy, sz, c, BG)
+    icA = mk(iconA, 0.80, 0.775, 0.085, A_C); icB = mk(iconB, 0.80, 0.69, 0.085, B_C)
+    icC = icons.coin(f, 0.10, 0.625, 0.058, ACC, BG)
+    icK = icons.bulb(f, 0.105, 0.338, 0.075, BULB, BG)
+    pl_txt = f.text(0.145, 0.625, put_line, fontsize=30, color=INK, va="center")
     bx = f.add_axes([0.10, 0.40, 0.76, 0.19]); bx.axis("off"); bx.set_xlim(-0.7, 1.7); top = max(vals) * 1.35; bx.set_ylim(0, top)
     bars = bx.bar([0, 1], [0, 0], width=0.62, color=[A_C, B_C])
     vt = [bx.text(i, 0, "", ha="center", va="bottom", fontsize=64, family="Anton", color=c) for i, c in ((0, A_C), (1, B_C))]
     nm = [bx.text(i, -top * 0.04, n, ha="center", va="top", fontsize=32, fontweight="bold", color=c) for i, (n, c) in enumerate(zip(names, (A_C, B_C)))]
     base = bx.axhline(0, color=MUTED, lw=2)
-    tks = [f.text(0.07, 0.355 - k * 0.03, "", fontsize=38, fontweight="bold", color=c, va="top") for k, (_, c) in enumerate(takeaway)]
+    tks = [f.text(0.165, 0.355 - k * 0.03, "", fontsize=38, fontweight="bold", color=c, va="top") for k, (_, c) in enumerate(takeaway)]
     H = rd(hook); TA = H + rd(lineA); TB = TA + rd(lineB); TBAR = TB; TK = TBAR + 4.5; T = TK + max(8.0, rd(" ".join(t for t, _ in takeaway)) + 4)
     os.environ["MUSIC_SWELL"] = str(TBAR)
     print("timeline", dict(hook=H, lineA=TA, lineB=TB, bars=TBAR, takeaway=TK, T=T))
@@ -35,12 +44,13 @@ def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeawa
             p = ease(min((t - TBAR) / 1.6, 1))
             for i, v in enumerate(vals):
                 bars[i].set_height(v * p); vt[i].set_position((i, v * p + top * .03)); vt[i].set_text(km(v * p))
+        icons.pop(icA, H, t); icons.pop(icB, TA, t); icons.pop(icC, TBAR, t); icons.pop(icK, TK, t)
         for k, o in enumerate(tks): o.set_text(takeaway[k][0] if t >= TK else "")
     reelkit.save(f, card, BG, up, name, T=T, card_at=999, seed=seed)
     return T
 if __name__ == "__main__":
     exec(open('ath_data.py').read())
-    make("REEL_S4B_ATH", "Shiller S&P 500 monthly data; FRED 3-month T-bill rate",
+    make("REEL_S4C_ATH", "Shiller S&P 500 monthly data; FRED 3-month T-bill rate",
          "He only\nbought at\nrecord highs.\nHe still won.", A_C,
          "Hank only buys at\nrecord highs.", "Dina waits for\na 20% drop.", ("Hank", "Dina"),
          (OUT['ATH'][0][-1], OUT['Dip20'][0][-1]), "\\$500 a month each for 40 years:",
