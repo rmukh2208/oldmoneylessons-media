@@ -7,7 +7,7 @@ Grow a faceless Instagram page (plus other platforms and a newsletter) that blen
 
 ## Hard rules (never change these)
 - FULLY AUTOMATED POSTING (owner, Dec 6: "after today everything workflow wise goes from research to creation to qc to live fully automated"): research, creation, all 6 QC rounds and scheduling run without asking the owner. A post that passes QC and compliance goes straight into the Buffer queue. A post that fails QC is fixed and rechecked, or shelved; it is never posted. Pace: 2 posts a day, 5+ days queued (Buffer paid plan, no 10-post cap).
-- Still needs the owner's explicit approval: external outreach (collab or brand pitches, DMs, affiliate applications), new accounts, spending money, and lifting the Economic Signals hold.
+- Still needs the owner's explicit approval: external outreach (collab or brand pitches, DMs, affiliate applications), new accounts, spending money. The Economic Signals hold was lifted by the owner on Dec 7: those posts go through normal QC and auto-scheduling.
 - Post only to the Buffer channel named exactly "oldmoneylessons". Never any personal account.
 - Education only. No stock, fund or crypto picks, no buy/sell calls, no forecasts. The owner works in a regulated industry and must stay compliant. Every caption ends with "Educational only, not financial advice."
 - Every number comes from a source retrieved that run or from arithmetic actually run in Python. Never estimated or invented data. Source line on every image. Caveats on the image when a number could mislead.
@@ -103,7 +103,7 @@ FORMAT MIX (owner, Dec 6): Reel-heavy for now, about 2/3 Reels: 5 Reels and 2 ca
 REUSE STRONG PERFORMERS (owner likes this): any post in the top 20% by (saves + shares) per 1,000 reach gets a second life: a carousel becomes a Reel or a Reel becomes a carousel within 2 weeks, and the best ones are reposted with a new hook after 6-8 weeks. Log reuse in the experiment log.
 PER-POST INSIGHTS LOOP: Buffer refreshes Instagram metrics about once a day (they can lag up to ~24h), so every post is reviewed 24-48h after it goes out, by the daily idea lab: reach, plays/views, likes, comments, saves, shares, follows if available. Record each in "Performance by series and time slot" (date, format, series, hook, time, reach, saves, shares, (saves+shares)/1k reach). Use it the same day: lead the next builds with the winning hook styles and series, and flag top performers for reuse. Watch time and skip rate are only in the Instagram app: ask the owner for a screenshot of a Reel's retention graph when a Reel clearly over- or under-performs.
 WEEKLY CATEGORY MIX (updated Dec 6): each week aim for 1 FIRE, 1 Asset Allocation, 1 Population Trends, 1 Interest Rates or News vs. History, and the rest from Market History, True or False, Famous Investors, Money at the Movies, picking whatever performed best lately. Keep about 2/3 Reels (see FORMAT MIX). Reels: one simple story, lines labeled and color-coded, regular scale, no hook card, under about 17 seconds.
-ECONOMIC SIGNALS HOLD: the daily lab saves these with status "hold", never "ready". The weekly growth manager never schedules a hold item. Only the owner can lift the hold, in chat.
+ECONOMIC SIGNALS (hold LIFTED by the owner, Dec 7: "Lift hold"): these now follow the normal flow. Status "ready" once all 6 QC rounds pass, then auto-scheduled like any other post. Still history only: show the full record of hits, misses and false signals, never say what happens next, and keep the caption line "Past signals, not a forecast."
 PEOPLE COMPARISONS (owner, Dec 6: "sprinkle in more fake person to person comparison posts, people like those. But make them very high quality lessons backed by data, but simple to understand"): a core format, 5 to 6 of the ~14 weekly posts (2 a day since Dec 6: one main post plus one comparison or trial Reel; Buffer upgraded, no 10-post cap) (Reels or carousels), spread across the week and never two in a row. Two or three named fictional characters make ONE different choice and real historical data shows the outcome (e.g. FIRE No. 01: Ana retires at 65, Ben at 35). It is a style, not a series: use it inside the normal series (FIRE, Asset Allocation, Market History, Interest Rates).
 Quality bar (all must hold, or the post is rebuilt):
 - A real lesson: the difference between the characters teaches a money decision a reader faces (savings rate, start age, fees, mix, withdrawal rate, timing). No gimmick contrasts.
@@ -157,7 +157,7 @@ Series numbering continues under the new labels. Older notes below may still use
 Gold rule tag with series name and "No. XX". Callout box with gold left border for the one-line lesson. Check every render with the Read tool, also at a third of size, for overlaps and clipped text.
 
 ## Series numbering (last used)
-- Economic Signals: 01 (Dec 6: consumer mood bottomed after every recession since 1978, Reel, queue/daily, ON HOLD)
+- Economic Signals: 01 (Dec 6: consumer mood bottomed after every recession since 1978, Reel, queue/daily, ready since hold lifted Dec 7)
 - Interest Rates: 01 (Dec 9: is 7.21% high?)
 - Asset Allocation: 03 (No. 03 small value vs big growth Reel, queued)
 - The Mix: 02 (No. 01 bonds vs stocks after inflation; No. 02 U.S. vs international; both in queue/the-mix, not yet scheduled)
@@ -305,8 +305,8 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 | Dec 6 | FIRE 01 slide 4 | Missing past-performance line; CTA "before you pick a number" nudged personal use | Independent review |
 
 ## Daily idea lab (owner, Dec 6: "keep pushing and exploring new ideas daily")
-A scheduled task runs every day at 5:53pm ET. It researches one new idea, builds it as a finished draft with all 6 quality-control rounds, and saves it to queue/daily/ (queue.json, status "ready", or "hold" for Economic Signals). It never touches Buffer.
-Rotation: Mon FIRE · Tue News vs. History or Interest Rates · Wed Market History or True or False · Thu Asset Allocation · Fri Famous Investors or Money at the Movies · Sat Population Trends · Sun Economic Signals (research and drafts only until the owner says go; check FRED releases that week for indicators at historical extremes or turning points). Also every day: if a FRED indicator released today hits a record or crosses a historical threshold, add it to the Economic Signals list.
+A scheduled task runs every day at 5:53pm ET. It researches one new idea, builds it as a finished draft with all 6 quality-control rounds, and saves it to queue/daily/ (queue.json, status "ready" once QC passes, "shelved" if it fails). It never touches Buffer.
+Rotation: Mon FIRE · Tue News vs. History or Interest Rates · Wed Market History or True or False · Thu Asset Allocation · Fri Famous Investors or Money at the Movies · Sat Population Trends · Sun Economic Signals (hold lifted Dec 7, normal QC and auto-scheduling; check FRED releases that week for indicators at historical extremes or turning points). Also every day: if a FRED indicator released today hits a record or crosses a historical threshold, add it to the Economic Signals list.
 The weekly growth manager plans each week from the best "ready" items in queue/daily first, marks them used, and keeps the alternating Reel/carousel rhythm.
 
 ## The Mix research queue
@@ -351,11 +351,11 @@ Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with 
 - Data: FRED World Bank series (SPPOP65UPTOZSUSA, SPPOP0014TOZSUSA, SPDYNTFRTINUSA, SPDYNCBRTINUSA, SPDYNLE00INUSA), POPTHM, CIVPART. Census www2 still blocked; retest weekly.
 - No. 01 built: 65+ vs under-15 crossing (2024). queue/population-trends/.
 - Queue: fertility below replacement since 2008; birth rate halved since 1960; life expectancy +9 yrs; generational wealth at same age (needs Census).
-### Economic Signals (theme: graphite, label "Economic Signals") - ON HOLD
+### Economic Signals (theme: graphite, label "Economic Signals"): hold lifted Dec 7
 - Leading indicators at historical extremes or turning points as data releases: yield curve, Sahm rule, claims, permits, sentiment, hours, CFNAI, NFCI, HY spreads, lending standards.
 - Rules: history only. Show the full hit AND miss record. Never say what happens next; no recession, rate or asset calls. Caption line: "Past signals, not a forecast."
-- Do not publish until the owner gives the go-ahead.
-- No. 01 built Dec 6 (HOLD): queue/daily/2026-12-06-es01-sentiment-lows. U. of Michigan sentiment low came 1 to 10 months after the start of all 6 recessions since 1978; 2022 phone-era low had no recession. Caveat: 2024 phone-to-online switch.
+- Owner gave the go-ahead Dec 7: publish through normal QC and auto-scheduling.
+- No. 01 built Dec 6 (ready; hold lifted Dec 7): queue/daily/2026-12-06-es01-sentiment-lows. U. of Michigan sentiment low came 1 to 10 months after the start of all 6 recessions since 1978; 2022 phone-era low had no recession. Caveat: 2024 phone-to-online switch.
 - Signals list (records and thresholds seen in releases):
   * Consumer sentiment (UMCSENT): 44.8 in May 2026 is the lowest since the survey began in 1952; the 5 lowest readings are all 2026 (after the 2024 online switch). Latest on FRED: 48.0 (Oct 2026).
   * Initial jobless claims (ICSA): 181,000 for the week of Nov 28, 2026 (released Dec 3), the lowest since 1969. Idea: claims at 50-year lows vs the record of what came after, scaled per worker (the labor force is far bigger than in 1969).
