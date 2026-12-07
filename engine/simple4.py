@@ -9,7 +9,7 @@ import icons
 ACC = GREEN  # coin accent
 BULB = "#FFE27A"  # bright bulb accent, lighter than Hank's gold
 def rd(txt): return max(3.5, 0.6 * len(txt.replace("\n", " ").split()))
-def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1, iconA="record_high", iconB="hourglass", labels=None):
+def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1, iconA="record_high", iconB="hourglass", labels=None, reveal=False):
     f, card, BG = setup("navy", "Market History", "", src)
     ov = f.add_axes([0, 0, 1, 1]); ov.set_xlim(0, 1); ov.set_ylim(0, 1); ov.axis("off"); ov.patch.set_alpha(0); ov.set_zorder(3)
     hk = f.text(0.07, 0.70, hook, fontsize=88, fontweight="bold", color=hook_col, va="top", linespacing=1.12)
@@ -31,11 +31,16 @@ def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeawa
     nm = [bx.text(i, -top * 0.04, n, ha="center", va="top", fontsize=32, fontweight="bold", color=c) for i, (n, c) in enumerate(zip(names, (A_C, B_C)))]
     base = bx.axhline(0, color=MUTED, lw=2)
     tks = [f.text(0.165, 0.355 - k * 0.03, "", fontsize=38, fontweight="bold", color=c, va="top") for k, (_, c) in enumerate(takeaway)]
-    H = rd(hook); TA = H + rd(lineA); TB = TA + rd(lineB); TBAR = TB; TK = TBAR + 4.5; T = TK + max(8.0, rd(" ".join(t for t, _ in takeaway)) + 4)
+    WD = 0.35; nw = len(hook.split()); H = (nw * WD + rd(hook)) if reveal else rd(hook); TA = H + rd(lineA); TB = TA + rd(lineB); TBAR = TB; TK = TBAR + 4.5; T = TK + max(8.0, rd(" ".join(t for t, _ in takeaway)) + 4)
     os.environ["MUSIC_SWELL"] = str(TBAR)
     print("timeline", dict(hook=H, lineA=TA, lineB=TB, bars=TBAR, takeaway=TK, T=T))
     def up(t):
         hk.set_visible(t < H)
+        if reveal and t < H:
+            k = min(nw, int(t / WD) + 1); out = []; c = 0
+            for line in hook.split("\n"):
+                ws = line.split(); take = ws[:max(0, k - c)]; c += len(ws); out.append(" ".join(take))
+            hk.set_text("\n".join(out))
         for o in rows[0]: o.set_visible(t >= H)
         for o in rows[1]: o.set_visible(t >= TA)
         on = t >= TBAR; pl_txt.set_visible(on); bx.set_visible(on)
