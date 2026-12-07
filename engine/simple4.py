@@ -9,8 +9,9 @@ import icons
 ACC = GREEN  # coin accent
 BULB = "#FFE27A"  # bright bulb accent, lighter than Hank's gold
 def rd(txt): return max(3.5, 0.6 * len(txt.replace("\n", " ").split()))
-def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1, iconA="record_high", iconB="hourglass", labels=None, reveal=False, short=False, payoff_first=False):
-    f, card, BG = setup("navy", "Market History", "", src)
+def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1, iconA="record_high", iconB="hourglass", labels=None, reveal=False, short=False, payoff_first=False, theme="navy", series="Market History", note=None):
+    f, card, BG = setup(theme, series, "", src)
+    if note: f.text(0.07, 0.8365, note, fontsize=16, color=MUTED, va="top", linespacing=1.25)
     ov = f.add_axes([0, 0, 1, 1]); ov.set_xlim(0, 1); ov.set_ylim(0, 1); ov.axis("off"); ov.patch.set_alpha(0); ov.set_zorder(3)
     hk = f.text(0.07, 0.815 if payoff_first else 0.70, hook, fontsize=60 if payoff_first else 88, fontweight="bold", color=hook_col, va="top", linespacing=1.12)
     rows = []

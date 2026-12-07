@@ -165,10 +165,11 @@ Gold rule tag with series name and "No. XX". Callout box with gold left border f
 - Sounds Wrong. It's True.: 05
 - History Rhymes: 02
 - Investor Files: 01
+- Early Retirement (FIRE): 03 (Dec 7 idea lab: Cara 2-year cash cushion vs Nate none, Reel, queue/daily/2026-12-07-fire03-cash-cushion, ready)
 - FIRE, Tested: 02 (Dec 11: No. 01 safe withdrawal rate by retirement age; Dec 6: No. 02 Maya 10% vs Jay 50% Reel, published Dec 6 then DELETED by owner: too obvious; exclude from analytics, never repost)
 
 ## Data on hand
-ENGINE NOTE (Dec 6 daily lab): engine/omlib.py imports build3.py, which imports build.py and build2.py; those two files are NOT in the repo, so omlib (and reelkit, which imports plain_series from it) fails on a fresh clone. Workaround in engine/reel_es01.py: stub omlib before importing reelkit. Fix: commit build.py/build2.py or make the import lazy.
+ENGINE NOTE (Dec 7 idea lab: still true; stubbing build.py/build2.py in /home/claude/v2 with no-op page/render/bag lets omlib import for research and Reels. engine/simple4.py now takes theme=, series= and note= so FIRE and other series can use the 4-beat template. Template-wide: the series label sits ~5px inside the top safe line and 16px notes blur after compression; consider moving the header block down ~20px.) (Dec 6 daily lab): engine/omlib.py imports build3.py, which imports build.py and build2.py; those two files are NOT in the repo, so omlib (and reelkit, which imports plain_series from it) fails on a fresh clone. Workaround in engine/reel_es01.py: stub omlib before importing reelkit. Fix: commit build.py/build2.py or make the import lazy.
 LIVE DATA SOURCES (allowed Dec 6; tested from the workspace):
 - FRED (fred.stlouisfed.org/graph/fredgraph.csv?id=SERIES): works, no key. Rates, mortgage rates (MORTGAGE30US from 1971), CPI, wages, home prices, unemployment.
 - Ken French Data Library (mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/*_CSV.zip): works. U.S. size/value since 1926; international and developed markets since 1990.
@@ -223,6 +224,7 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 6-12 | Dark chart style, single images (Buffett, 50/50 quiz, every year, housing, 1929, asset classes, safe streaks) | pending | |
 | Dec 13 | First carousel (10 best years, 4 slides) | pending | |
 | Dec 6 (daily lab) | First metrics: Buffett Reel reached 109 people with 9.5s average watch of 15s (63%), 1 share; the Newton icon image reached 0. Too few posts to call a winner. Early read: a timely news hook (Buffett's death) plus a Reel got non-follower reach; a static image got none. Keep Reels as the default, keep news-tied hooks. | early | yes |
+| Dec 7 (daily lab) | Metrics for 8 Reels (Dec 6 to 7): reach 58 to 124, saves 0 and shares 0 on every post except Buffett (1 share). Avg watch: 34s comparison Reels 5.7 to 6.9s (17 to 20%), 55s instant-hook Reel 3.0s, 41s word-reveal Reel 6.4s, 13.3s Chase cut 4.0s (30%, only ~6h of data). Best reach: Bonnie bonds vs 1929 (124), a 'safe asset lost' myth. No save/share signal yet, so no new reuse items; keep payoff-first short cuts and 'safe choice backfired' myths, and push a concrete 'Save this' line to test saves. | early | yes |
 | next | First Reel (10 best years animation, reels/2026-12_bestyears.mp4) already sits in Buffer as an undated draft, post id 6b14cad1917a597feb7eb4dc; Buffer accepted the MP4 (Dec 5 test). Give it a date at least a week after the Dec 13 carousel (Dec 20 or later) in a plan the owner approves; don't create a duplicate | pending | |
 
 ## Performance by series and time slot
@@ -230,8 +232,15 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Date | Format | Series | Hook (first caption line) | Time | Reach | Views | Likes | Comments | Saves | Shares | Follows | s+s/1k |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Dec 5 | Single image | Market History | Even the man who explained gravity couldn't escape it. | 4:19pm | 0 | 0 | 1 | 0 | 0 | 0 | 0 | n/a |
-| Dec 6 | Reel | Famous Investors | Warren Buffett, 1930 to 2026. | 7:17am | 109 | 122 | 1 | 0 | 0 | 1 | n/a | 9.2 |
-Not yet measured (Buffer had no metrics at the Dec 6 evening run; posts under ~24h old): Buffett 7:00am copy (6b1478b0, metrics null), FM02 (deleted, excluded), STOP01 v1 and v2, S1 Bea vs Carl, S2 Goldie vs Stan, S3 Bonnie vs Stan, S4 Pat vs Fran. Review them in the Dec 7 run.
+| Dec 6 | Reel | Famous Investors | Warren Buffett, 1930 to 2026. | 7:17am | 110 | 123 | 1 | 0 | 0 | 1 | n/a | 9.1 |
+| Dec 6 | Reel | Market History | Four years in Treasury bills cost Pat $620K. | 4:49pm | 111 | 118 | 1 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 6 | Reel | Market History | Bonnie's "safe" bonds lost as much as the 1929 crash... | 4:43pm | 124 | 132 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 6 | Reel | Market History | Gold beat the S&P 500 2 to 1 since 2000. | 4:37pm | 112 | 118 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 6 | Reel | Market History | The worst market timer in history still ended with almost 4x... (34s) | 4:31pm | 102 | 108 | 1 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 6 | Reel | Market History | The worst investor in history still won. (word reveal, 41s, avg watch 6.4s) | 6:13pm | 70 | 78 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 6 | Reel | Market History | He only bought at record highs. He still won. (instant hook, 55s, avg watch 3.0s) | 6:20pm | 70 | 77 | 1 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 7 | Reel | Market History | He only bought after great years. It cost him $986K. (13.3s, avg watch 4.0s, metrics ~6h old) | 9:04am | 58 | 69 | 0 | 1 | 0 | 0 | n/a | 0.0 |
+Dec 7 idea lab: Buffer still returns no metrics for the posts shared with shareNow and no tags (Buffett 7:00am copy, FM02, STOP01 v1 and v2); every tagged post has metrics. Earlier note: Not yet measured (Buffer had no metrics at the Dec 6 evening run; posts under ~24h old): Buffett 7:00am copy (6b1478b0, metrics null), FM02 (deleted, excluded), STOP01 v1 and v2, S1 Bea vs Carl, S2 Goldie vs Stan, S3 Bonnie vs Stan, S4 Pat vs Fran. Review them in the Dec 7 run.
 
 ## Error log
 | Date | Post | Error | Caught in |
@@ -298,10 +307,14 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 - Coast FI: how much by 30 grows to 25x spending by 65 without another dollar.
 - Sequence risk: same average return, opposite order (1966 vs 1982 retirees).
 - Fees: 1% a year vs 0.05% on the safe rate and on years to independence.
-- Cash buffer: 2 years in T-bills vs none, on the worst start years.
+- DONE No. 03 (Dec 7): cash buffer. 2-year T-bill cushion vs none, 60/40, $1M, $40K real, 40 years: typical left $1.02M vs $1.39M, less in 50 of 59 (never more), ran out 12 vs 9; 1-year 9, 3-year 15. engine/fire03_research.py, build_fire03.py.
+- Next FIRE ideas: flexible spending (cut 10% after a down year); Coast FI; 50-year horizon version of the cushion test (2-year cushion ran out in 21 of 49 vs 12 of 49 with none; recheck before use).
 | Dec 6 | FIRE 01 slide 1 | "Retire 30 years earlier. Spend about 13% less." true only for the worst start year (median gap ~24%) and read as advice; now "cut the worst-case budget only about 13%" | Independent review |
 | Dec 6 | FIRE 01 slides 2, 4 | "Barely moves" / "half a point" true only for the worst case; now say "worst-case" | Independent review |
 | Dec 6 | FIRE 01 slide 3 | Headline said "failed" while chart showed share that lasted; chart flipped to share that ran out | Visual/clarity check |
+| Dec 7 | FIRE 03 research | Cushion sim used max(v - W, 0): once the 60/40 pot hit zero, unfunded spending was dropped while T-bills sat unused, inventing 'lasted longer in 8 of 9'. True result: ran out 12 vs 9. Lesson: in any two-pot sim, pay shortfalls from the other pot and count 'out' when the total can't fund the year | Independent review |
+| Dec 7 | FIRE 03 caption | 'after a year her portfolio fell' (rule is after-inflation loss); 'typical one left Cara and Nate' implied one retirement; '1-year cushion ran out in 9' needed 'same as Nate' | Independent review |
+| Dec 7 | FIRE 03 frame | 'Nate's 9 failures' jargon; Cara line wrapped to 3 lines splitting '3-month T-bills' | Independent review + visual check |
 | Dec 6 | FIRE 01 slide 4 | Missing past-performance line; CTA "before you pick a number" nudged personal use | Independent review |
 
 ## Daily idea lab (owner, Dec 6: "keep pushing and exploring new ideas daily")
