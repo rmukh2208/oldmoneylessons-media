@@ -112,60 +112,60 @@
   "date_built": "2026-12-06",
   "series": "Market History",
   "format": "reel",
-  "status": "ready",
+  "status": "scheduled",
   "file": "reels/2026-12-06_D1_DIP_dana_vs_reg.mp4",
   "point": "Dana buys only after down years vs Reg every year, $500/mo 1986-2025: $1.54M vs $1.73M; never waiting won 59 of 59",
   "qc": "simple.py style; numbers recomputed with separate script; frames reviewed; caption dash/emoji lint",
   "needs_caption": false,
-  "scheduled": "Buffer draft 6b15d81c16ab0e50cab33a23, Approved"
+  "scheduled": "2026-12-07 18:00 ET (short reveal cut), Buffer 6b15d81c16ab0e50cab33a23"
  },
  {
   "id": "D2",
   "date_built": "2026-12-06",
   "series": "Market History",
   "format": "reel",
-  "status": "ready",
+  "status": "scheduled",
   "file": "reels/2026-12-06_D2_RITA_rita_vs_max.mp4",
   "point": "Rita all T-bills vs Max 60/40, retire 1973, $1M, $40K/yr real: Rita out in 2000, Max $223K at 30 yrs; T-bills ran out 54 of 68 starts, 60/40 4",
   "qc": "simple.py style; numbers recomputed with separate script; frames reviewed; caption dash/emoji lint",
   "needs_caption": false,
-  "scheduled": "Buffer draft 6b15d81d16ab0e50cab33a79, Approved"
+  "scheduled": "2026-12-12 18:00 ET, Buffer 6b15d81d16ab0e50cab33a79"
  },
  {
   "id": "D3",
   "date_built": "2026-12-06",
   "series": "Market History",
   "format": "reel",
-  "status": "ready",
+  "status": "scheduled",
   "file": "reels/2026-12-06_D3_GOLD80_goldie80_vs_stan.mp4",
   "point": "Goldie gold 1980 vs Stan S&P: $20K vs $454K real; gold low $2.3K, first back above $10K in 2011",
   "qc": "simple.py style; numbers recomputed with separate script; frames reviewed; caption dash/emoji lint",
   "needs_caption": false,
-  "scheduled": "Buffer draft 6b15d81e16ab0e50cab33ac6, Approved"
+  "scheduled": "2026-12-09 18:00 ET, Buffer 6b15d81e16ab0e50cab33ac6"
  },
  {
   "id": "D4",
   "date_built": "2026-12-06",
   "series": "Market History",
   "format": "reel",
-  "status": "ready",
+  "status": "scheduled",
   "file": "reels/2026-12-06_D4_SAM29_sam_vs_tim.mp4",
   "point": "Sam starts 1929 vs Tim 1932 bottom, $500/mo to 1968: $2.21M vs $1.95M real",
   "qc": "simple.py style; numbers recomputed with separate script; frames reviewed; caption dash/emoji lint",
   "needs_caption": false,
-  "scheduled": "Buffer draft 6b15d81e47f48793952305a7, Approved"
+  "scheduled": "2026-12-10 18:00 ET, Buffer 6b15d81e47f48793952305a7"
  },
  {
   "id": "D5",
   "date_built": "2026-12-06",
   "series": "Market History",
   "format": "reel",
-  "status": "ready",
+  "status": "scheduled",
   "file": "reels/2026-12-06_D5_STAN00_stan_vs_max.mp4",
   "point": "Stan all stocks vs Max 60/40, retire 2000, $1M, $40K/yr: $55K vs $641K after 26 yrs; all stock ran out 5 of 68 starts, 60/40 4",
   "qc": "simple.py style; numbers recomputed with separate script; frames reviewed; caption dash/emoji lint",
   "needs_caption": false,
-  "scheduled": "Buffer draft 6b15d81f5a62e4e01af2b940, Approved"
+  "scheduled": "2026-12-08 18:00 ET, Buffer 6b15d81f5a62e4e01af2b940"
  },
  {
   "id": "IDEA_CHASE",
@@ -199,12 +199,12 @@
    "queue/daily/2026-12-06-es01-sentiment-lows/data/UMCSENT.csv",
    "queue/daily/2026-12-06-es01-sentiment-lows/data/USREC.csv"
   ],
-  "caption": "This year, consumer mood posted the lowest readings since the survey began in 1952. Here is how past lows lined up with recessions.\n\nIn all 6 U.S. recessions since 1978, the University of Michigan sentiment index hit its low 1 to 10 months after the recession had started. In the first month of each recession, it read 66.9 to 89.1, well above where it later bottomed. And the lowest reading before 2024, 50.0 in June 2022, came with no recession at all.\n\nWhat this means for your money: as a timing signal, mood lows came late 6 times and gave one false alarm. On their own, they were a weak timing signal.\n\nOne caveat: the survey moved from phone to online interviews in 2024. Some outside researchers estimate that lowered readings by several points, while Michigan says the differences are minor, so this year's lows aren't a clean comparison with the past.\n\nPast signals, not a forecast.\n\nDid the record low headlines change how you think about your money? \ud83d\udc47\n\n\u231b Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice.\nSources: University of Michigan Surveys of Consumers and NBER recession dates, via FRED.\n\n#consumersentiment #economy #recession #markethistory #personalfinance #moneylessons",
-  "status": "ready",
+  "caption": "This year, consumer mood posted the lowest readings since the survey began in 1952. Here is how past lows lined up with recessions.\n\nIn all 6 U.S. recessions since 1978, the University of Michigan sentiment index hit its low 1 to 10 months after the recession had started. In the first month of each recession, it read 66.9 to 89.1, well above where it later bottomed. And the lowest reading before 2024, 50.0 in June 2022, came with no recession at all.\n\nWhat this means for your money: as a timing signal, mood lows came late 6 times and gave one false alarm. On their own, they were a weak timing signal.\n\nOne caveat: the survey moved from phone to online interviews in 2024. Some outside researchers estimate that lowered readings by several points, while Michigan says the differences are minor, so this year's lows aren't a clean comparison with the past.\n\nPast signals, not a forecast.\n\nDid the record low headlines change how you think about your money? 👇\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice.\nSources: University of Michigan Surveys of Consumers and NBER recession dates, via FRED.\n\n#consumersentiment #economy #recession #markethistory #personalfinance #moneylessons",
+  "status": "scheduled",
   "qc": "6 rounds: independent pandas recompute (window sensitivity tested), claim audit, frame sheet + safe-zone check, clarity, fresh-subagent review (11 findings, 9 fixed), compliance. Audio: engine/music.py calm bed (no drums), swell at the money line; 31s, 0.6s per word timing. Cover frame ~30s (thumbnailOffset ~25000).",
   "needs_caption": false,
-  "scheduled": "",
-  "notes": "ON HOLD (Economic Signals). Never schedule until the owner lifts the hold in chat."
+  "scheduled": "2026-12-14 18:00 ET, Buffer 6b16088e68318216fac3cf7a",
+  "notes": "Hold lifted by owner Dec 7; scheduled by Ops."
  },
  {
   "id": "REUSE_BUFFETT",
@@ -221,23 +221,23 @@
   "date_built": "2026-12-07",
   "series": "Market History",
   "format": "reel",
-  "status": "ready",
+  "status": "scheduled",
   "file": "reels/2026-12-07_RET66_pf.mp4",
   "point": "Ed retires 1966 near a high, ran out 1991; Lou retires 1974 mid crash, $1.25M after 30y (60/40, $1M, $40K real)",
   "qc": "passed: recompute, frames, lint; payoff-first 13.5s",
   "needs_caption": false,
-  "scheduled": ""
+  "scheduled": "2026-12-16 09:00 ET, Buffer 6b16f0d36adf7a9748ca4d2b"
  },
  {
   "id": "PEAK00",
   "date_built": "2026-12-07",
   "series": "Market History",
   "format": "reel",
-  "status": "ready",
+  "status": "scheduled",
   "file": "reels/2026-12-07_PEAK00_pf.mp4",
   "point": "Pete buys S&P 500 Jan 2000 peak $10K -> $38.3K real 2025; Tess T-bills $8.5K (bonds $13.7K)",
   "qc": "passed: recompute, frames, lint; payoff-first 13.5s",
   "needs_caption": false,
-  "scheduled": ""
+  "scheduled": "2026-12-14 09:00 ET, Buffer 6b16f0d45606304cbb0b2c81"
  }
 ]
