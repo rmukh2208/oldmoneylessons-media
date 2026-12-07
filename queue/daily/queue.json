@@ -215,5 +215,29 @@
   "metrics": "reach 109, views 122, likes 1, saves 0, shares 1, avg watch 9.5s of 15s; 9.2 (saves+shares)/1k reach",
   "suggestion": "Turn into a carousel within 2 weeks; the unused carousel version posts/2026-12-06-v4/W1A is the starting point. Note: top 20% is based on only 2 posts with metrics so far.",
   "format": "carousel"
+ },
+ {
+  "id": "RET66",
+  "date_built": "2026-12-07",
+  "series": "Market History",
+  "format": "reel",
+  "status": "ready",
+  "file": "reels/2026-12-07_RET66_pf.mp4",
+  "point": "Ed retires 1966 near a high, ran out 1991; Lou retires 1974 mid crash, $1.25M after 30y (60/40, $1M, $40K real)",
+  "qc": "passed: recompute, frames, lint; payoff-first 13.5s",
+  "needs_caption": false,
+  "scheduled": ""
+ },
+ {
+  "id": "PEAK00",
+  "date_built": "2026-12-07",
+  "series": "Market History",
+  "format": "reel",
+  "status": "ready",
+  "file": "reels/2026-12-07_PEAK00_pf.mp4",
+  "point": "Pete buys S&P 500 Jan 2000 peak $10K -> $38.3K real 2025; Tess T-bills $8.5K (bonds $13.7K)",
+  "qc": "passed: recompute, frames, lint; payoff-first 13.5s",
+  "needs_caption": false,
+  "scheduled": ""
  }
 ]
