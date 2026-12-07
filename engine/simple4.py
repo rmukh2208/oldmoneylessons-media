@@ -9,7 +9,7 @@ import icons
 ACC = GREEN  # coin accent
 BULB = "#FFE27A"  # bright bulb accent, lighter than Hank's gold
 def rd(txt): return max(3.5, 0.6 * len(txt.replace("\n", " ").split()))
-def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1, iconA="record_high", iconB="hourglass", labels=None, reveal=False):
+def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeaway, seed=1, iconA="record_high", iconB="hourglass", labels=None, reveal=False, short=False):
     f, card, BG = setup("navy", "Market History", "", src)
     ov = f.add_axes([0, 0, 1, 1]); ov.set_xlim(0, 1); ov.set_ylim(0, 1); ov.axis("off"); ov.patch.set_alpha(0); ov.set_zorder(3)
     hk = f.text(0.07, 0.70, hook, fontsize=88, fontweight="bold", color=hook_col, va="top", linespacing=1.12)
@@ -32,6 +32,8 @@ def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeawa
     base = bx.axhline(0, color=MUTED, lw=2)
     tks = [f.text(0.165, 0.355 - k * 0.03, "", fontsize=38, fontweight="bold", color=c, va="top") for k, (_, c) in enumerate(takeaway)]
     WD = 0.35; nw = len(hook.split()); H = (nw * WD + rd(hook)) if reveal else rd(hook); TA = H + rd(lineA); TB = TA + rd(lineB); TBAR = TB; TK = TBAR + 4.5; T = TK + max(8.0, rd(" ".join(t for t, _ in takeaway)) + 4)
+    if short:  # ~14s cut (Growth, Dec 7: viewers leave at 6 to 7s): payoff bars by ~6s, lines stay on screen
+        H = (nw * WD + 1.6) if reveal else 2.8; TA = H; TB = H + 0.6; TBAR = TB + 2.2; TK = TBAR + 2.2; T = TK + 5.5
     os.environ["MUSIC_SWELL"] = str(TBAR)
     print("timeline", dict(hook=H, lineA=TA, lineB=TB, bars=TBAR, takeaway=TK, T=T))
     def up(t):
@@ -45,7 +47,7 @@ def make(name, src, hook, hook_col, lineA, lineB, names, vals, put_line, takeawa
         for o in rows[1]: o.set_visible(t >= TA)
         on = t >= TBAR; pl_txt.set_visible(on); bx.set_visible(on)
         if on:
-            p = ease(min((t - TBAR) / 1.6, 1))
+            p = ease(min((t - TBAR) / (1.0 if short else 1.6), 1))
             for i, v in enumerate(vals):
                 bars[i].set_height(v * p); vt[i].set_position((i, v * p + top * .03)); vt[i].set_text(km(v * p) if not labels or p < 1 else labels[i])
         icons.pop(icA, H, t); icons.pop(icB, TA, t); icons.pop(icC, TBAR, t); icons.pop(icK, TK, t)
