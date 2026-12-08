@@ -281,5 +281,52 @@
     "status": "scheduled",
     "buffer_id": "6b187402ed80e8e6a84d91c6",
     "scheduled_for": "2026-12-20T09:00:00-05:00"
+  },
+  {
+    "id": "IR02",
+    "date": "2026-12-08",
+    "date_built": "2026-12-08",
+    "series": "Interest Rates",
+    "series_no": "02",
+    "title": "Stocks beat T-bills in 5 of 6 Fed hiking cycles",
+    "finding": "In 5 of the 6 completed Fed hiking cycles since 1994 (first hike to first cut), CRSP U.S. stocks beat 1-month T-bills; the miss was 1999 to 2001 (+2.6% vs +9.0%). $10K Feb 1994 to Oct 2026 after inflation: $125K staying in stocks vs $42K moving to T-bills during every cycle.",
+    "point": "A first Fed hike was historically a poor signal to sell stocks, though not a free pass (1983 to 1984, 1987, 1999 to 2001).",
+    "format": "reel",
+    "length_s": 16,
+    "style": "15s single-chart (chart15 number_first style), grouped horizontal bars",
+    "file": "queue/daily/2026-12-08-ir02-fed-hike-cycles/IR02_fed_hikes.mp4",
+    "files": [
+      "queue/daily/2026-12-08-ir02-fed-hike-cycles/IR02_fed_hikes.mp4",
+      "queue/daily/2026-12-08-ir02-fed-hike-cycles/caption.txt",
+      "queue/daily/2026-12-08-ir02-fed-hike-cycles/build_ir02.py",
+      "queue/daily/2026-12-08-ir02-fed-hike-cycles/ir02_data.py",
+      "queue/daily/2026-12-08-ir02-fed-hike-cycles/ir02_qc1_recompute.py",
+      "queue/daily/2026-12-08-ir02-fed-hike-cycles/cover_frame.png"
+    ],
+    "raw_urls": [
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-08-ir02-fed-hike-cycles/IR02_fed_hikes.mp4",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-08-ir02-fed-hike-cycles/caption.txt",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-08-ir02-fed-hike-cycles/build_ir02.py",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-08-ir02-fed-hike-cycles/ir02_data.py",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-08-ir02-fed-hike-cycles/ir02_qc1_recompute.py",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-08-ir02-fed-hike-cycles/cover_frame.png"
+    ],
+    "caption": "Rate hikes are bad for stocks, right? Not in 5 of the last 6 completed hiking cycles.\n\nThe Fed started raising rates again in September, its first hike since July 2023. We looked at every completed Fed hiking cycle since 1994, from the first hike to the first cut. U.S. stocks returned more than 1-month Treasury bills in 5 of the 6. The miss was 1999 to 2001: stocks gained about 3% while T-bills earned 9% as the dot-com bubble burst. Before 1994 the Fed didn't announce its rate decisions, and dating its 1980s cycles takes judgment. Using the usual dates, T-bills won in 1983 to 1984 and in 1987 (the crash year), and stocks won in 1988 to 1989. Counting those, stocks won 6 of 9.\n\nWhat this means for your money: $10K in U.S. stocks from the end of January 1994 to October 2026 grew to about $125K after inflation. Moving to T-bills during every hiking cycle (168 of those 393 months) left about $42K. In this record a first hike was a poor signal to sell, but not a free pass: T-bills still won in 1983 to 1984, 1987 and 1999 to 2001.\n\nWhich cycle surprised you most? Save this for the next time rates make headlines.\n\n⌛ Old Money Lessons: market history, one chart a day.\nPast performance doesn't guarantee future results. Educational only, not financial advice.\n\n#interestrates #federalreserve #stockmarket #investing #markethistory #personalfinance\n",
+    "people_comparison": false,
+    "non_obvious": "most viewers expect rate hikes to hurt stocks",
+    "thumbnailOffset_ms": 13000,
+    "news_hook": "Fed decision Dec 9, 2026 (a hike expected after the Sept 2026 hike); caption is written to stay true whatever the Dec 9 outcome",
+    "qc_errors": [
+      "Round 1/2: first cycle definition (first cut after first hike) cut the 1983 cycle to 5 months and chaining by 12-month gaps merged 1983 to 1989; switched to 1994 on (Fed began announcing decisions) with cycle = first hike to first cut after the last hike",
+      "Round 3: context line overlapped the chart top; takeaway nearly touched the brand rule",
+      "Round 5: caption named only 1987 among pre-1994 cycles; T-bills also won 1983 to 1984 under most datings; now lists all three (6 of 9 counting them)",
+      "Round 5: hook 'last 6 hiking cycles' ignored the running Sept 2026 cycle (stocks -1.0% vs +0.4% so far); now 'completed' on image and caption",
+      "Round 5: value labels touched neighboring bars; bars re-spaced, labels 22px",
+      "Round 5: winner-colored year labels unexplained; now neutral",
+      "Round 5: 'from January 1994' now 'from the end of January 1994'"
+    ],
+    "qc": "6 rounds: independent pandas recompute (both month conventions agree: 5 of 6), claim audit, frame sheet + safe-zone check, clarity, fresh subagent review (7 issues, all MUST-FIX fixed), compliance",
+    "notes": "Build needs build.py/build2.py stubs in /home/claude/v2 (see ENGINE NOTE) and steel theme added at runtime. Data snapshot in data/.",
+    "status": "ready"
   }
 ]

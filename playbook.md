@@ -158,7 +158,7 @@ Gold rule tag with series name and "No. XX". Callout box with gold left border f
 
 ## Series numbering (last used)
 - Economic Signals: 01 (Dec 6: consumer mood bottomed after every recession since 1978, Reel, queue/daily, ready since hold lifted Dec 7)
-- Interest Rates: 01 (Dec 9: is 7.21% high?)
+- Interest Rates: 02 (Dec 9: No. 01 is 7.21% high?; Dec 8 idea lab: No. 02 stocks vs T-bills in Fed hiking cycles, Reel, queue/daily/2026-12-08-ir02-fed-hike-cycles, ready)
 - Asset Allocation: 03 (No. 03 small value vs big growth Reel, queued)
 - The Mix: 02 (No. 01 bonds vs stocks after inflation; No. 02 U.S. vs international; both in queue/the-mix, not yet scheduled)
 - The Long View: 07
@@ -181,6 +181,7 @@ LIVE DATA SOURCES (allowed Dec 6; tested from the workspace):
 Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treasuries, real estate, gold (in engine/final.py); CPI 1928-2025 (engine/research.py); Pew home price and under-40 income 1975-2024; Freddie Mac annual mortgage rates 1972-2025 (engine/proto_body.py).
 
 ## Research ideas not yet used
+- Interest Rates follow-ups (Dec 8, data in queue/daily/2026-12-08-ir02-fed-hike-cycles/ir02_data.py): people version (Hal holds stocks vs Cal moves to T-bills at every first hike: $125K vs $42K real, Feb 1994 to Oct 2026); 10-year Treasury at 5%: what bonds bought at 5%+ yields did (history only, careful with forecast framing); stocks after the Fed's first CUT. Data: Ken French monthly via mba.tuck.dartmouth.edu works from the shell (F-F_Research_Data_Factors through Oct 2026).
 - FIRE 1 (computed by engine/fire_research.py, 100% stocks, real returns, FI = 25x annual spending, income and spending fixed in real terms, no taxes or fees): years to financial independence by savings rate, across the 48 start years 1928-1975: save 10% -> median 40 (31-46); 25% -> 25 (18-34); 50% -> 15 (9-23); 70% -> 8 (6-13). Great story post with two coin characters (one saves 10%, one 50%) and a Reel.
 - FIRE 2: the 4% rule with 60/40, real returns: lasted 30 years in 65 of 69 starts, 40 years in 50 of 59, but 50 years (an early retiree's horizon) in only 37 of 49. 3.5% lasted 50 years in 45 of 49; 3% in 49 of 49. Recompute before use.
 - FIRE backtest grid (engine/fire_research.py grid(): fixed inflation-adjusted withdrawals, annual rebalancing, S&P 500 + 10-yr Treasuries, no fees or taxes). Recompute before use. Headlines it supports:
@@ -225,6 +226,7 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 13 | First carousel (10 best years, 4 slides) | pending | |
 | Dec 6 (daily lab) | First metrics: Buffett Reel reached 109 people with 9.5s average watch of 15s (63%), 1 share; the Newton icon image reached 0. Too few posts to call a winner. Early read: a timely news hook (Buffett's death) plus a Reel got non-follower reach; a static image got none. Keep Reels as the default, keep news-tied hooks. | early | yes |
 | Dec 7 (daily lab) | Metrics for 8 Reels (Dec 6 to 7): reach 58 to 124, saves 0 and shares 0 on every post except Buffett (1 share). Avg watch: 34s comparison Reels 5.7 to 6.9s (17 to 20%), 55s instant-hook Reel 3.0s, 41s word-reveal Reel 6.4s, 13.3s Chase cut 4.0s (30%, only ~6h of data). Best reach: Bonnie bonds vs 1929 (124), a 'safe asset lost' myth. No save/share signal yet, so no new reuse items; keep payoff-first short cuts and 'safe choice backfired' myths, and push a concrete 'Save this' line to test saves. | early | yes |
+| Dec 8 (daily lab) | 15s single-chart Reel (every year, Dec 8 9am) got the best watch share yet: 6.91s of 15s (46%) and reach 116 in ~6h, vs 14s people-comparison cuts at 3.85s (29%, Chase) and 5.16s (37%, Dana, reach 58). Saves and shares still 0 on every post but Buffett. Today's build follows it: a 16s single chart with the payoff number on frame 1, tied to the Fed decision week, plus a 'Save this for the next time rates make headlines' line to test saves. | early | yes |
 | next | First Reel (10 best years animation, reels/2026-12_bestyears.mp4) already sits in Buffer as an undated draft, post id 6b14cad1917a597feb7eb4dc; Buffer accepted the MP4 (Dec 5 test). Give it a date at least a week after the Dec 13 carousel (Dec 20 or later) in a plan the owner approves; don't create a duplicate | pending | |
 
 ## Performance by series and time slot
@@ -240,6 +242,9 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 6 | Reel | Market History | The worst investor in history still won. (word reveal, 41s, avg watch 6.4s) | 6:13pm | 70 | 78 | 0 | 0 | 0 | 0 | n/a | 0.0 |
 | Dec 6 | Reel | Market History | He only bought at record highs. He still won. (instant hook, 55s, avg watch 3.0s) | 6:20pm | 70 | 77 | 1 | 0 | 0 | 0 | n/a | 0.0 |
 | Dec 7 | Reel | Market History | He only bought after great years. It cost him $986K. (13.3s, avg watch 4.0s, metrics ~6h old) | 9:04am | 58 | 69 | 0 | 1 | 0 | 0 | n/a | 0.0 |
+| Dec 7 | Reel | Market History | (update Dec 8) Chase cut, 13.3s: reach now 73, views 86, avg watch 3.85s (29%) | 9:04am | 73 | 86 | 0 | 1 | 0 | 0 | n/a | 0.0 |
+| Dec 7 | Reel | Market History | Waiting for the dip cost Dana $183K. (word reveal, 14s, avg watch 5.16s) | 6:04pm | 58 | 66 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 8 | Reel | Market History | Stocks' average year since 1928: about +12%. (15s single chart, avg watch 6.91s = 46%, ~6h of data) | 9:06am | 116 | 139 | 1 | 0 | 0 | 0 | n/a | 0.0 |
 Dec 7 idea lab: Buffer still returns no metrics for the posts shared with shareNow and no tags (Buffett 7:00am copy, FM02, STOP01 v1 and v2); every tagged post has metrics. Earlier note: Not yet measured (Buffer had no metrics at the Dec 6 evening run; posts under ~24h old): Buffett 7:00am copy (6b1478b0, metrics null), FM02 (deleted, excluded), STOP01 v1 and v2, S1 Bea vs Carl, S2 Goldie vs Stan, S3 Bonnie vs Stan, S4 Pat vs Fran. Review them in the Dec 7 run.
 
 ## Error log
@@ -316,6 +321,10 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 | Dec 7 | FIRE 03 caption | 'after a year her portfolio fell' (rule is after-inflation loss); 'typical one left Cara and Nate' implied one retirement; '1-year cushion ran out in 9' needed 'same as Nate' | Independent review |
 | Dec 7 | FIRE 03 frame | 'Nate's 9 failures' jargon; Cara line wrapped to 3 lines splitting '3-month T-bills' | Independent review + visual check |
 | Dec 6 | FIRE 01 slide 4 | Missing past-performance line; CTA "before you pick a number" nudged personal use | Independent review |
+| Dec 8 | IR02 research | Hiking-cycle definition was fragile in the 1980s: 'first cut after the first hike' made a 5-month 1983 cycle, and 12-month-gap chaining merged 1983 to 1989; the right 1983 to 1984 window flips the winner to T-bills. Now 1994 on (Fed began announcing decisions), cycle = first hike to first cut after the last hike, and the caption reports the 1980s cycles | Data recheck + claim audit |
+| Dec 8 | IR02 caption | Named only 1987 among pre-1994 cycles; T-bills also won 1983 to 1984 under most datings. Now lists all three (6 of 9) | Independent review |
+| Dec 8 | IR02 hook and image | 'Last 6 cycles' ignored the cycle running since Sept 2026; now 'completed' | Independent review |
+| Dec 8 | IR02 frame | Context line overlapped chart top; value labels touched the next bar; winner-colored year labels unexplained | Visual check + independent review |
 
 ## Daily idea lab (owner, Dec 6: "keep pushing and exploring new ideas daily")
 A scheduled task runs every day at 5:53pm ET. It researches one new idea, builds it as a finished draft with all 6 quality-control rounds, and saves it to queue/daily/ (queue.json, status "ready" once QC passes, "shelved" if it fails). It never touches Buffer.
@@ -374,6 +383,7 @@ Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with 
   * Initial jobless claims (ICSA): 181,000 for the week of Nov 28, 2026 (released Dec 3), the lowest since 1969. Idea: claims at 50-year lows vs the record of what came after, scaled per worker (the labor force is far bigger than in 1969).
   * Building permits (PERMIT): 1.297M in Oct 2026, down from 1.398M in Sept. Watch for a sustained drop.
   * Yield curve: 10-year minus 3-month (T10Y3M) +0.67 on Dec 4, 2026; positive.
+  * 10-year Treasury (DGS10): back above 5% since Dec 1, 2026 (5.01 on Dec 7); 2026 high 5.31 on Oct 5, the highest since May 2002. Fed target upper bound 4.00% after the Sept 17, 2026 hike (first since July 2023); decision due Dec 9.
 - Next ideas: claims at 1969 lows (above); Sahm rule full record incl. the 2024 false trigger; yield curve inversions and lead times; high-yield spreads (FRED BAMLH0A0HYM2 only covers about 3 years now: need another source for history).
 - Window rule learned on ES01: test every "low/peak came before/after X" claim with several windows (6/0, 12/6, 12/12, 24/12) and both recession conventions (NBER peak month vs FRED USREC first month); report the one used in the footnote.
 
