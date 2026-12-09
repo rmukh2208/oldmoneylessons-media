@@ -356,5 +356,47 @@
   "qc": "passed: recompute, frames, safe zone, lint",
   "needs_caption": false,
   "scheduled": "2026-12-11 09:00 ET (asset on 6b18425ae8daf59844e2fb69)"
+ },
+ {
+  "id": "TF06",
+  "date": "2026-12-09",
+  "series": "True or False",
+  "number": "06",
+  "title": "Left a 60/40 mix alone for 20 years? More money in only 38 of 79 periods",
+  "point": "Never rebalancing a 60/40 (S&P 500 / 10-yr Treasuries, real, 1928 to 2025) ended with more than yearly rebalancing in 38 of 79 20-year periods (56 of 69 at 30y, 53 of 59 at 40y), but had a deeper worst-year loss in its last 10 years in 76 of 79 (69 of 69, 59 of 59); drifted to about 77% stocks in a typical 20 years.",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": 18.5,
+  "files": [
+   "queue/daily/2026-12-09-tf06-rebalance/TF06_rebalance.mp4",
+   "queue/daily/2026-12-09-tf06-rebalance/caption.txt",
+   "queue/daily/2026-12-09-tf06-rebalance/cover_frame.png",
+   "queue/daily/2026-12-09-tf06-rebalance/build_tf06.py",
+   "queue/daily/2026-12-09-tf06-rebalance/tf06_data.py",
+   "queue/daily/2026-12-09-tf06-rebalance/tf06_qc1_recompute.py",
+   "engine/chalk_pairs.py"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-09-tf06-rebalance/TF06_rebalance.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-09-tf06-rebalance/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-09-tf06-rebalance/cover_frame.png",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-09-tf06-rebalance/build_tf06.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-09-tf06-rebalance/tf06_data.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-09-tf06-rebalance/tf06_qc1_recompute.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/engine/chalk_pairs.py"
+  ],
+  "caption": "Left alone for 20 years, a 60/40 mix ended with more money than a yearly rebalanced one in only 38 of 79 periods.\n\nWe ran every rolling 20-, 30- and 40-year stretch since 1928 two ways: one mix of 60% S&P 500 stocks and 40% 10-year Treasuries that was never touched, and one reset to 60/40 at the end of every year. Left alone, the mix drifted to about 77% stocks in a typical 20 years, and its worst single year in the last decade of the stretch was a bigger loss in 76 of 79 periods (by about 2 points in the typical case). Over 30 and 40 years it did end with more most of the time (56 of 69 and 53 of 59), with a bigger loss in its worst late year in every one of those periods (about 4 to 5 points in the typical case).\n\nWhat this means for your money: a mix that is never adjusted slowly turns into a different, riskier mix. Historically the extra risk showed up almost every time, while the extra money was close to a coin flip over 20 years.\n\nSave this for the next time you look at your account.\n\n\u231b Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past performance does not guarantee future results.\nData: Damodaran (NYU Stern) annual returns 1928 to 2025, S&P 500 with dividends and 10-year U.S. Treasury bonds, adjusted for CPI inflation. Rebalanced once a year at year-end; no fees, taxes or new money. Starting at 50/50 or 70/30 gave the same 20-year picture (37 or 38 of 79).\n\n#rebalancing #assetallocation #investing #stockmarket #personalfinance #moneylessons #investinghistory\n",
+  "cover_offset_ms": 18000,
+  "qc_errors_caught": [
+   "'bigger worst year' could read as a bigger gain; now 'deeper worst-year loss' / 'bigger loss'",
+   "No decision beat on screen; bulb line now says the mix became about 77% stocks",
+   "'The extra money usually took 30+ years' implied a fixed wait; now 'Over 30+ years it usually did end with more'",
+   "Risk gap size missing; caption now gives the typical gap (about 2 points at 20y, 4 to 5 at 30 to 40y)",
+   "50/50 and 70/30 note only true at 20 years; now says 'same 20-year picture'",
+   "Caption hook didn't say 'more than what'; now 'than a yearly rebalanced one'",
+   "Subtitle fragment 'vs. resetting'; now 'Never touched vs. reset'",
+   "Layout: legend row 2 crowded the 100% labels; bars scaled down. Header, legend and text first sat outside the Reels safe zone in the chalk.py layout; chalk_pairs.py moves everything inside and checks it"
+  ],
+  "status": "ready"
  }
 ]

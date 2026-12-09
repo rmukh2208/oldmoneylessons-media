@@ -1,0 +1,137 @@
+"""Dark chalkboard stick-figure Reel, paired bars with a fixed mood per series (Dec 9 idea lab).
+Same look as chalk.py (owner style Dec 9), but: every text and bar sits inside the Reels safe zone and is checked
+with reelkit-style bounds on several frames; long text auto-shrinks to fit; each series has its own pose
+("cheer" with sparkles or "sad" under a rain cloud) so a 'good' and a 'bad' measure can sit side by side.
+make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt, ...)
+series: [(values, color, pose)]; groups: [(label_top, label_bottom)]."""
+import os, subprocess, numpy as np, matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Circle, Rectangle, Arc
+from chalk import HAND, HAND2, BG, INK, MUTED, GOOD, BAD, SUN, RAIN, wob
+FPS = 30
+SX0, SX1, SY0, SY1 = 72, 920, 480, 1680   # safe zone in px (bottom-origin): x 0.065-0.86, y 0.245-0.88
+CX = (SX0 + SX1) / 2
+
+def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt,
+         T=16.0, seed=1, vmax=100.0, frames_at=None):
+    fig = plt.figure(figsize=(10.8, 19.2), dpi=100, facecolor=BG)
+    ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 1080); ax.set_ylim(0, 1920); ax.axis("off")
+    R = fig.canvas.get_renderer()
+    allt = []
+    def fit(t, maxw):
+        for _ in range(30):
+            w = t.get_window_extent(R).width
+            if w <= maxw: break
+            t.set_fontsize(t.get_fontsize() * 0.95)
+        return t
+    def txt(x, y, s, size, c=INK, fp=HAND, ha="center", maxw=SX1 - SX0 - 10, z=8, keep=None):
+        t = ax.text(x, y, s, fontproperties=fp, fontsize=size, color=c, ha=ha, va="center", zorder=z)
+        if ha == "left": maxw = min(maxw, SX1 - x - 6)
+        fit(t, maxw); allt.append(t)
+        if keep is not None: keep.append(t)
+        return t
+    def L(x, y, c=INK, lw=5, amp=2.0, z=5, keep=None):
+        a, = ax.plot(*wob(x, y, amp), color=c, lw=lw, solid_capstyle="round", solid_joinstyle="round", zorder=z)
+        if keep is not None: keep.append(a)
+        return a
+    # static header
+    h1 = txt(CX, 1632, head1, 50); h2 = txt(CX, 1562, head2, 50, head2_col)
+    w2 = h2.get_window_extent(R).width / 2; L([CX - w2, CX + w2], [1524, 1520], head2_col, lw=4, amp=1.5)
+    subs = [sub] if isinstance(sub, str) else list(sub)
+    for i, s_ in enumerate(subs): txt(CX, 1476 - 38 * i, s_, 27, MUTED, fp=HAND2)
+    ly = 1476 - 38 * (len(subs) - 1) - 62
+    for k, (nm, c) in enumerate(legend):
+        y = ly - 50 * k
+        ax.add_patch(Rectangle((SX0 + 30, y - 13), 26, 26, color=c, zorder=6)); txt(SX0 + 70, y, nm, 31, c, fp=HAND2, ha="left")
+    BASE = 800; ng = len(groups); ns = len(series); S = 300.0 / vmax
+    L([SX0 + 10, SX1 - 10], [BASE, BASE], MUTED, lw=4, amp=1.2)
+    gw = (SX1 - SX0 - 20) / ng; BW = (gw * 0.66) / ns; fs = 0.75
+    dyn = []
+    def figure(cx, fy, pose, c, s=1.0, bob=0.0):
+        arts = []; fy = fy + bob; hr = 17 * s; hip = fy + 42 * s; neck = hip + 40 * s; hc = neck + hr + 2
+        def l(xs, ys, w=5):
+            a, = ax.plot(*wob(xs, ys, 1.0), color=c, lw=w * s, solid_capstyle="round", zorder=9); arts.append(a)
+        hx = cx + (6 * s if pose == "sad" else 0); hc -= 6 * s if pose == "sad" else 0
+        h = Circle((hx, hc), hr, fill=False, ec=c, lw=5 * s, zorder=9); ax.add_patch(h); arts.append(h)
+        l([cx, cx - 16*s], [hip, fy]); l([cx, cx + 16*s], [hip, fy]); l([cx, hx], [hip, neck]); sh = neck - 6 * s
+        if pose == "cheer":
+            l([cx, cx - 26*s], [sh, sh + 34*s]); l([cx, cx + 26*s], [sh, sh + 34*s]); m = Arc((hx, hc - 3*s), 16*s, 12*s, theta1=200, theta2=340, color=c, lw=3.5, zorder=9)
+        else:
+            l([cx, cx - 14*s], [sh, sh - 30*s]); l([cx, cx + 18*s], [sh, sh - 28*s]); m = Arc((hx, hc - 9*s), 14*s, 10*s, theta1=20, theta2=160, color=c, lw=3.5, zorder=9)
+        ax.add_patch(m); arts.append(m)
+        for ex in (-6, 6):
+            e = Circle((hx + ex*s, hc + 3*s), 2.2*s, color=c, zorder=9); ax.add_patch(e); arts.append(e)
+        return arts, hc + hr
+    def cloud(cx, cy, t, s=1.0):
+        arts = []
+        for dx, dy, r in ((-16, 0, 14), (0, 8, 17), (17, 1, 13)):
+            c = Circle((cx + dx*s, cy + dy*s), r*s, color="#B9C6D6", zorder=9); ax.add_patch(c); arts.append(c)
+        for k, dx in enumerate((-12, 2, 16)):
+            ph = (t * 1.6 + k * 0.33) % 1
+            a, = ax.plot([cx + dx*s, cx + dx*s - 3], [cy - 18*s - ph * 30, cy - 28*s - ph * 30], color=RAIN, lw=3.5, zorder=9); arts.append(a)
+        return arts
+    def sparkle(cx, cy, t, k, s=1.0):
+        arts = []
+        for j, (dx, dy) in enumerate(((-40, -10), (40, 0), (34, -40))):
+            sz = (9 + 4 * np.sin(t * 5 + j + k)) * s; x0, y0 = cx + dx*s, cy + dy*s
+            for ang in (0, np.pi / 2):
+                a, = ax.plot([x0 - sz*np.cos(ang), x0 + sz*np.cos(ang)], [y0 - sz*np.sin(ang), y0 + sz*np.sin(ang)], color=SUN, lw=3.5, zorder=9); arts.append(a)
+        return arts
+    def bulb(cx, cy, s=1.0):
+        arts = [Circle((cx, cy + 8*s), 22*s, color=SUN, zorder=9), Rectangle((cx - 11*s, cy - 26*s), 22*s, 14*s, color="#C9B26A", zorder=9)]
+        for a in arts: ax.add_patch(a)
+        for ang in np.linspace(np.pi*0.15, np.pi*0.85, 5):
+            a, = ax.plot([cx + 30*s*np.cos(ang), cx + 42*s*np.cos(ang)], [cy + 8*s + 30*s*np.sin(ang), cy + 8*s + 42*s*np.sin(ang)], color=SUN, lw=3, zorder=9); arts.append(a)
+        return arts
+    for k, (la, lb) in enumerate(groups):   # static group labels
+        gx = SX0 + 10 + gw * k + gw / 2
+        txt(gx, BASE - 38, la, 32, INK, fp=HAND2, maxw=gw - 10)
+        if lb: txt(gx, BASE - 74, lb, 25, MUTED, fp=HAND2, maxw=gw - 10)
+    T0 = 0.6; STEP = min(1.0, 5.4 / ng); GROW = 0.55; TK1 = T0 + STEP * ng + 0.8; TK2 = TK1 + 1.8
+    def ease(p): p = min(max(p, 0), 1); return 1 - (1 - p) ** 3
+    def draw(t):
+        for a in dyn: a.remove()
+        dyn.clear()
+        for k in range(ng):
+            gx = SX0 + 10 + gw * k + gw / 2; ts = T0 + STEP * k
+            if t < ts: continue
+            p = ease((t - ts) / GROW)
+            for j, (sv, col, pose) in enumerate(series):
+                v = sv[k]; cx = gx + (j - (ns - 1) / 2) * BW * 1.14; h = v * S * p
+                if h > 1:
+                    r = Rectangle((cx - BW / 2, BASE), BW, h, color=col, alpha=0.22, zorder=4); ax.add_patch(r); dyn.append(r)
+                    L([cx - BW/2, cx - BW/2, cx + BW/2, cx + BW/2], [BASE, BASE + h, BASE + h, BASE], col, lw=5, amp=1.6, keep=dyn)
+                    for hy in np.arange(BASE + 16, BASE + h, 26): L([cx - BW/2 + 4, cx + BW/2 - 4], [hy, min(hy + 18, BASE + h - 2)], col, lw=2, amp=0.6, z=4, keep=dyn)
+                if p > 0.95:
+                    good = pose == "cheer"
+                    arts, head = figure(cx, BASE + h, pose, INK, fs, 8 * abs(np.sin((t - ts) * 4.5)) if good else 0)
+                    dyn.extend(arts)
+                    dyn.extend(sparkle(cx, head + 8, t, k, fs) if good else cloud(cx + 30, head + 26, t, fs))
+                    txt(cx, head + (62 if good else 84), vfmt(v), 36, col, maxw=BW * 1.1, keep=dyn)
+        if t >= TK1:
+            dyn.extend(bulb(SX0 + 40, 636, 0.9))
+            for i, (s_, c) in enumerate(bulb_lines): txt(SX0 + 95, 654 - 60 * i, s_, 38, c, ha="left", keep=dyn)
+        if t >= TK2: txt(CX, 522, last_line, 42, INK, keep=dyn)
+    def check(name):
+        fig.canvas.draw(); bad = []
+        for a in ax.texts:
+            if a.get_visible() and a.get_text().strip():
+                bb = a.get_window_extent(R)
+                if bb.x0 < SX0 - 8 or bb.x1 > SX1 + 8 or bb.y0 < SY0 - 10 or bb.y1 > SY1 + 14: bad.append((a.get_text()[:30], [round(v) for v in bb.extents]))
+        if bad: raise SystemExit(f"SAFE-ZONE FAIL {name}: {bad}")
+    for tt in (0.05, TK1 - 0.3, TK2 + 0.2, T - 0.1):
+        draw(tt); check(f"{tt:.1f}s")
+    N = int(T * FPS); silent = out + "_silent.mp4"
+    pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", "1080x1920", "-r", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-preset", "veryfast", silent], stdin=subprocess.PIPE)
+    for i in range(N):
+        draw(i / FPS); fig.canvas.draw(); pr.stdin.write(fig.canvas.buffer_rgba().tobytes())
+    pr.stdin.close(); pr.wait()
+    wav = out + ".wav"; subprocess.run(["python3", os.path.join(os.path.dirname(os.path.abspath(__file__)), "music.py"), str(T), str(seed), wav, str(TK1)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", out + ".mp4"], check=True)
+    os.remove(silent); os.remove(wav)
+    for tt in (frames_at or (0.05, T0 + STEP * 1.2, TK1 - 0.3, T - 0.1)):
+        draw(tt); fig.savefig(f"{out}_{tt:.1f}.png", facecolor=BG, dpi=50)
+    print("timeline", dict(T0=T0, TK1=TK1, TK2=TK2, T=T))
+    return dict(TK1=TK1, TK2=TK2)

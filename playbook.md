@@ -162,7 +162,7 @@ Gold rule tag with series name and "No. XX". Callout box with gold left border f
 - Asset Allocation: 03 (No. 03 small value vs big growth Reel, queued)
 - The Mix: 02 (No. 01 bonds vs stocks after inflation; No. 02 U.S. vs international; both in queue/the-mix, not yet scheduled)
 - The Long View: 07
-- Sounds Wrong. It's True.: 05
+- True or False (was Sounds Wrong. It's True.): 06 (Dec 9 idea lab: No. 06 a 60/40 left alone vs reset every year, chalk stick-figure Reel, queue/daily/2026-12-09-tf06-rebalance, ready)
 - History Rhymes: 02
 - Investor Files: 01
 - Early Retirement (FIRE): 03 (Dec 7 idea lab: Cara 2-year cash cushion vs Nate none, Reel, queue/daily/2026-12-07-fire03-cash-cushion, ready)
@@ -181,6 +181,7 @@ LIVE DATA SOURCES (allowed Dec 6; tested from the workspace):
 Damodaran (NYU Stern) annual returns 1928-2025 for S&P 500, T-bills, 10-yr Treasuries, real estate, gold (in engine/final.py); CPI 1928-2025 (engine/research.py); Pew home price and under-40 income 1975-2024; Freddie Mac annual mortgage rates 1972-2025 (engine/proto_body.py).
 
 ## Research ideas not yet used
+- Rebalancing follow-ups (Dec 9, data in queue/daily/2026-12-09-tf06-rebalance/tf06_data.py): people version (Rae resets her 60/40 yearly, Ned never does; at 30 years Ned ended ahead in 56 of 69 but held a median 86% stocks); retiree version (drift during withdrawals); rebalancing bands vs yearly. Median end-wealth ratio left alone / reset: 0.99 at 20y, 1.07 at 30y, 1.25 at 40y.
 - Interest Rates follow-ups (Dec 8, data in queue/daily/2026-12-08-ir02-fed-hike-cycles/ir02_data.py): people version (Hal holds stocks vs Cal moves to T-bills at every first hike: $125K vs $42K real, Feb 1994 to Oct 2026); 10-year Treasury at 5%: what bonds bought at 5%+ yields did (history only, careful with forecast framing); stocks after the Fed's first CUT. Data: Ken French monthly via mba.tuck.dartmouth.edu works from the shell (F-F_Research_Data_Factors through Oct 2026).
 - FIRE 1 (computed by engine/fire_research.py, 100% stocks, real returns, FI = 25x annual spending, income and spending fixed in real terms, no taxes or fees): years to financial independence by savings rate, across the 48 start years 1928-1975: save 10% -> median 40 (31-46); 25% -> 25 (18-34); 50% -> 15 (9-23); 70% -> 8 (6-13). Great story post with two coin characters (one saves 10%, one 50%) and a Reel.
 - FIRE 2: the 4% rule with 60/40, real returns: lasted 30 years in 65 of 69 starts, 40 years in 50 of 59, but 50 years (an early retiree's horizon) in only 37 of 49. 3.5% lasted 50 years in 45 of 49; 3% in 49 of 49. Recompute before use.
@@ -227,6 +228,7 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 6 (daily lab) | First metrics: Buffett Reel reached 109 people with 9.5s average watch of 15s (63%), 1 share; the Newton icon image reached 0. Too few posts to call a winner. Early read: a timely news hook (Buffett's death) plus a Reel got non-follower reach; a static image got none. Keep Reels as the default, keep news-tied hooks. | early | yes |
 | Dec 7 (daily lab) | Metrics for 8 Reels (Dec 6 to 7): reach 58 to 124, saves 0 and shares 0 on every post except Buffett (1 share). Avg watch: 34s comparison Reels 5.7 to 6.9s (17 to 20%), 55s instant-hook Reel 3.0s, 41s word-reveal Reel 6.4s, 13.3s Chase cut 4.0s (30%, only ~6h of data). Best reach: Bonnie bonds vs 1929 (124), a 'safe asset lost' myth. No save/share signal yet, so no new reuse items; keep payoff-first short cuts and 'safe choice backfired' myths, and push a concrete 'Save this' line to test saves. | early | yes |
 | Dec 8 (daily lab) | 15s single-chart Reel (every year, Dec 8 9am) got the best watch share yet: 6.91s of 15s (46%) and reach 116 in ~6h, vs 14s people-comparison cuts at 3.85s (29%, Chase) and 5.16s (37%, Dana, reach 58). Saves and shares still 0 on every post but Buffett. Today's build follows it: a 16s single chart with the payoff number on frame 1, tied to the Fed decision week, plus a 'Save this for the next time rates make headlines' line to test saves. | early | yes |
+| Dec 9 (daily lab) | Dark chalk stick-figure ERAS Reel: best avg watch since Buffett (8.24s) and reach 113 in ~6h; its light twin got 48 reach and 5.81s; MORT15 (text-heavy rate chart at 9:00am, minutes after the two ERAS posts) got 21 reach and 1.77s. Saves and shares still 0 on every post but Buffett. Three Reels within 11 minutes split the morning; ops should space posts. Today's build uses the chalk style with a 'Save this' line. | early | yes |
 | next | First Reel (10 best years animation, reels/2026-12_bestyears.mp4) already sits in Buffer as an undated draft, post id 6b14cad1917a597feb7eb4dc; Buffer accepted the MP4 (Dec 5 test). Give it a date at least a week after the Dec 13 carousel (Dec 20 or later) in a plan the owner approves; don't create a duplicate | pending | |
 
 ## Performance by series and time slot
@@ -245,6 +247,12 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 7 | Reel | Market History | (update Dec 8) Chase cut, 13.3s: reach now 73, views 86, avg watch 3.85s (29%) | 9:04am | 73 | 86 | 0 | 1 | 0 | 0 | n/a | 0.0 |
 | Dec 7 | Reel | Market History | Waiting for the dip cost Dana $183K. (word reveal, 14s, avg watch 5.16s) | 6:04pm | 58 | 66 | 0 | 0 | 0 | 0 | n/a | 0.0 |
 | Dec 8 | Reel | Market History | Stocks' average year since 1928: about +12%. (15s single chart, avg watch 6.91s = 46%, ~6h of data) | 9:06am | 116 | 139 | 1 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 7 | Reel | Market History | (update Dec 9) Dana, 14s word reveal: reach 65, views 72, avg watch 4.84s | 6:04pm | 65 | 72 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 8 | Reel | Market History | (update Dec 9) Every year, 15s: reach 116, views 139, avg watch 6.81s (45%) | 9:00am | 116 | 139 | 1 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 8 | Reel | Early Retirement (FIRE) | Stan retired in 2000 with $1M, all in stocks. He's down to $55K. (D5, avg watch 7.38s) | 6:00pm | 105 | 137 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 9 | Reel | Market History | Three of the S&P 500's six big eras paid 2.4% a year or less after inflation. (ERAS6 light cartoon, avg watch 5.81s, ~6h) | 8:49am | 48 | 58 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 9 | Reel | Market History | Half of the last 98 years, the S&P 500 barely beat inflation (ERAS dark chalk stick figure, avg watch 8.24s, ~6h) | 8:51am | 113 | 145 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 9 | Reel | Interest Rates | Today's 7.21% mortgage rate is the exact median since 1971... (MORT15, avg watch 1.77s, ~6h) | 9:00am | 21 | 21 | 0 | 0 | 0 | 0 | n/a | 0.0 |
 Dec 7 idea lab: Buffer still returns no metrics for the posts shared with shareNow and no tags (Buffett 7:00am copy, FM02, STOP01 v1 and v2); every tagged post has metrics. Earlier note: Not yet measured (Buffer had no metrics at the Dec 6 evening run; posts under ~24h old): Buffett 7:00am copy (6b1478b0, metrics null), FM02 (deleted, excluded), STOP01 v1 and v2, S1 Bea vs Carl, S2 Goldie vs Stan, S3 Bonnie vs Stan, S4 Pat vs Fran. Review them in the Dec 7 run.
 
 ## Error log
@@ -326,6 +334,10 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 | Dec 8 | IR02 hook and image | 'Last 6 cycles' ignored the cycle running since Sept 2026; now 'completed' | Independent review |
 | Dec 8 | IR02 frame | Context line overlapped chart top; value labels touched the next bar; winner-colored year labels unexplained | Visual check + independent review |
 
+| Dec 9 | TF06 legend and caption | 'bigger worst year' could read as a bigger gain; now 'deeper worst-year loss' | Independent review |
+| Dec 9 | TF06 frame | No decision beat on screen; '...took 30+ years' implied a fixed wait; now drift line plus 'Over 30+ years it usually did end with more' | Independent review |
+| Dec 9 | TF06 caption | Risk claim had no size (typical gap ~2 pts at 20y); 50/50 and 70/30 note true only at 20y; hook didn't say 'more than what' | Independent review + claim audit |
+| Dec 9 | TF06 frame | Legend crowded 100% labels; chalk.py header and legend sat outside the Reels safe zone (headline centered at y 1690 px, x past 929); new engine/chalk_pairs.py keeps all text inside and checks it | Visual check |
 ## Daily idea lab (owner, Dec 6: "keep pushing and exploring new ideas daily")
 A scheduled task runs every day at 5:53pm ET. It researches one new idea, builds it as a finished draft with all 6 quality-control rounds, and saves it to queue/daily/ (queue.json, status "ready" once QC passes, "shelved" if it fails). It never touches Buffer.
 Rotation: Mon FIRE · Tue News vs. History or Interest Rates · Wed Market History or True or False · Thu Asset Allocation · Fri Famous Investors or Money at the Movies · Sat Population Trends · Sun Economic Signals (hold lifted Dec 7, normal QC and auto-scheduling; check FRED releases that week for indicators at historical extremes or turning points). Also every day: if a FRED indicator released today hits a record or crosses a historical threshold, add it to the Economic Signals list.
@@ -414,4 +426,5 @@ Reel: reels/2026-12-09_ERAS_CHALK.mp4 ("Half of the last 98 years, stocks barely
 - Slots alternate so post time doesn't bias the result: over each week, the stick figure takes 9 AM about half the days and 6 PM the other half (target: stick at 9 AM on even dates, 6 PM on odd). Dec 10 and Dec 11 both have the stick figure at 9 AM because the queue was already set; from Dec 12 on, follow the target.
 - Tag every Reel in Buffer "Style: stick figure" or "Style: no stick figure" (plus Test A or B by slot). Analytics scores stick vs non-stick daily.
 - Both styles keep all rules: about 15s, payoff on frame 1, every number computed in code, no AI tells, caveats in the caption, a reason to send at the end of the caption.
+- engine/chalk_pairs.py (Dec 9 idea lab): paired bars with a fixed mood per series (green cheer, red sad), auto-shrinking text, all text inside the Reels safe zone with a built-in check. Use it for any two-measure chalk Reel; chalk.py's own header sits partly outside the safe zone and should be moved down.
 - chalk.py layout: headline payoff fixed on screen, bars grow left to right, winner or good bar gets a cheering figure with sparkles, bad bar a sad figure under a rain cloud, bulb takeaway, one plain last line. All text stays above y 500 px (inside the safe zone) and bars stay left of x 935 px.
