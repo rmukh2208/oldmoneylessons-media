@@ -20,7 +20,7 @@ def wob(x, y, amp=2.5):
     pts.append([[x[-1], y[-1]]]); p = np.vstack(pts)
     p[1:-1] += np.random.default_rng(int(abs(x[0]*7 + y[0]*13)) % 9999).normal(0, amp, p[1:-1].shape)
     return p[:, 0], p[:, 1]
-def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_line, vfmt, good_at=0.0, T=15.0, seed=1, legend=None, scale=None):
+def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_line, vfmt, good_at=0.0, lower_better=False, T=15.0, seed=1, legend=None, scale=None):
     fig = plt.figure(figsize=(10.8, 19.2), dpi=100, facecolor=BG)
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 1080); ax.set_ylim(0, 1920); ax.axis("off"); ax.set_facecolor(BG)
     dyn = []
@@ -88,9 +88,9 @@ def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_lin
             if lb: txt(gx, BASE - 74, lb, 26, MUTED, fp=HAND2)
             ts = T0 + STEP * k
             if t < ts: continue
-            p = ease((t - ts) / GROW); vals = [s_[0][k] for s_ in series]; win = int(np.argmax(vals))
-            for j, (sv, col, _) in enumerate(series):
-                v = sv[k]; cx = gx + (j - (ns - 1) / 2) * BW * 1.12; h = v * S * p
+            p = ease((t - ts) / GROW); vals = [s_[0][k] for s_ in series]; win = int(np.argmin(vals) if lower_better else np.argmax(vals))
+            for j, (sv, col0, _) in enumerate(series):
+                v = sv[k]; col = col0[k] if isinstance(col0, list) else col0; cx = gx + (j - (ns - 1) / 2) * BW * 1.12; h = v * S * p
                 y0, y1 = (BASE, BASE + h) if v >= 0 else (BASE + h, BASE)
                 if abs(h) > 1:
                     r = Rectangle((cx - BW / 2, y0), BW, y1 - y0, color=col, alpha=0.22, zorder=4); ax.add_patch(r); dyn.append(r)
@@ -98,17 +98,18 @@ def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_lin
                     for hy in np.arange(y0 + 16, y1, 26): L([cx - BW/2 + 4, cx + BW/2 - 4], [hy, min(hy + 18, y1 - 2)], col, lw=2, amp=0.6, z=4)
                 if p > 0.95:
                     top = BASE + max(h, 0)
-                    good = (j == win) if ns > 1 else v > good_at
+                    good = (j == win) if ns > 1 else ((v < good_at) if lower_better else (v > good_at))
                     if ns > 1 and not good:
                         txt(cx, top + 34, vfmt(v), 34, col); continue
                     arts, head = figure(cx, top, "cheer" if good else "sad", INK, fs, 10 * fs * abs(np.sin((t - ts) * 4.5)) if good else 0)
                     dyn.extend(arts)
                     dyn.extend(sparkle(cx, head + 10, t, k, fs) if good else cloud(cx + 40 * fs, head + 30, t, fs))
-                    txt(cx, head + (75 if good else 100) * fs, vfmt(v), 44 if ns == 1 else 34, col)
+                    txt(cx, head + (75 if good else 100) * fs, vfmt(v), min(44, gw / 3.2) if ns == 1 else 34, col)
         if t >= TK1:
             dyn.extend(bulb(110, 645))
-            for i, (s_, c) in enumerate(bulb_lines): txt(175, 670 - 65 * i, s_, 42, c, ha="left")
-        if t >= TK2: txt(500, 515, last_line, 46, INK)
+            bs = min(42, 42 * 30 / max(len(b[0]) for b in bulb_lines))
+            for i, (s_, c) in enumerate(bulb_lines): txt(175, 670 - 65 * i, s_, bs, c, ha="left")
+        if t >= TK2: txt(500, 515, last_line, min(46, 46 * 32 / max(len(last_line), 1)), INK)
     N = int(T * FPS); silent = out + "_silent.mp4"
     pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", "1080x1920", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-preset", "medium", silent], stdin=subprocess.PIPE)
     for i in range(N):
