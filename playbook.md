@@ -408,3 +408,10 @@ Reel: reels/2026-12-09_ERAS_CHALK.mp4 ("Half of the last 98 years, stocks barely
 - Keep: safe zone, every number computed in code, one point per Reel, plus the why-it-matters beat.
 - The builder script for this Reel is not in engine/ yet. The run that has it must commit it as engine/chalk.py; until then, rebuild the look from this spec and save the script.
 - Its light-background twin (reels/2026-12-09_ERAS6_cartoon.mp4, sent 8:49am the same day) made the same point; never post two versions of one point.
+
+## DAILY STYLE TEST: 1 stick-figure Reel + 1 non-stick-figure Reel every day (owner, Dec 9: "at least one a day, one non stick figure so we can continue to optimize")
+- Every day from Dec 10: one Reel in the dark chalkboard stick-figure style (engine/chalk.py, generalized from reels/eras-cartoon/eras.py; Kalam + Patrick Hand fonts, fetch them from github.com/google/fonts if missing) and one Reel without stick figures (engine/chart15.py or the payoff-first 4-beat template).
+- Slots alternate so post time doesn't bias the result: stick figure at 9 AM on even dates and 6 PM on odd dates; the other style takes the other slot.
+- Tag every Reel in Buffer "Style: stick figure" or "Style: no stick figure" (plus Test A or B by slot). Analytics scores stick vs non-stick daily.
+- Both styles keep all rules: about 15s, payoff on frame 1, every number computed in code, no AI tells, caveats in the caption, a reason to send at the end of the caption.
+- chalk.py layout: headline payoff fixed on screen, bars grow left to right, winner or good bar gets a cheering figure with sparkles, bad bar a sad figure under a rain cloud, bulb takeaway, one plain last line. All text stays above y 500 px (inside the safe zone) and bars stay left of x 935 px.
