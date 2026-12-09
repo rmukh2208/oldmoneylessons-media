@@ -43,3 +43,28 @@ if "RECOV" in w:
         "That's how long the 1929 crash\ntook to recover, after inflation.", "Years from peak to new high, by crash:",
         [("The scariest crash wasn't", INK), ("the slowest recovery.", GOLD)],
         bar_chart(cats, vals, [BLUE, GOLD, BLUE, BLUE, BLUE], lambda v: f"{v:.0f}y"), mode="number_first", seed=105)
+if "HOLD" in w:
+    ns = [1, 5, 10, 15, 20]; pct = []
+    for n in ns:
+        c = t = 0
+        for s in range(1928, 2026 - n + 1):
+            v = 1.0
+            for y in range(s, s + n): v *= 1 + RS[yi[y]]
+            t += 1; c += v < 1
+        pct.append(100 * c / t)
+    print("HOLD", [round(p, 1) for p in pct], t)
+    chart15.make("REEL_HOLD15", "Damodaran (NYU Stern) S&P 500 returns with dividends; BLS CPI", "0 of 79", GOLD,
+        "20-year stretches since 1928 where\nU.S. stocks lost money after inflation.", "How often stocks lost money,\nby years held:",
+        [("The longer the hold,", INK), ("the rarer the loss.", GOLD)],
+        bar_chart([f"{n}y" for n in ns], pct, [BLUE, BLUE, BLUE, BLUE, GOLD], lambda v: f"{v:.0f}%"), mode="number_first", seed=106)
+if "INFL" in w:
+    ys = [1970, 1980, 1990, 2000, 2010, 2020]; vals = []
+    for s in ys:
+        c = 1.0
+        for y in range(s, 2026): c *= 1 + INF[yi[y]] / 100
+        vals.append(100 / c)
+    print("INFL", [round(v, 1) for v in vals])
+    chart15.make("REEL_INFL15", "BLS CPI via Damodaran (NYU Stern)", f"\\${vals[0]:.2f}", GOLD,
+        "What \\$100 from 1970\nbuys at 2025 prices.", "\\$100 of cash from each year,\nin 2025 dollars:",
+        [("Cash held since 2000", INK), (f"lost {100 - vals[3]:.0f}% of its buying power.", GOLD)],
+        bar_chart([str(y) for y in ys], vals, [GOLD] + [BLUE] * 5, lambda v: f"\\${v:.0f}"), mode="number_first", seed=107)
