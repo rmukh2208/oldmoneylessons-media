@@ -396,3 +396,15 @@ Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with 
 - Backup: Cash Reel (reels/2026-12-week1d_G_cash.mp4), bumped from Sat Dec 12 by Population Trends No. 01; reuse in a later week.
 - Dec 6 fix: the Dec 6 weekly run drafted Population Trends No. 01 again for Dec 16 (Buffer draft 6b15a2c8b623788d98c51a3e), but it is already scheduled for Dec 12. That draft is marked DUPLICATE. Fill the Dec 16 slot with Population Trends No. 02 (fertility below replacement since 2008, with a why-it-matters beat). Before drafting, always check Buffer for posts already scheduled with the same asset URL.
 - Dec 6 fix: Asset Allocation No. 03 draft (Dec 20) caption now has its "What it means for your money" line.
+
+## WINNING REEL STYLE: dark chalkboard cartoon (owner, Dec 9: best skip rate yet)
+Reel: reels/2026-12-09_ERAS_CHALK.mp4 ("Half of the last 98 years, stocks barely beat inflation", sent Dec 9 8:54am). Make this the default look for Reels until something beats it on skip rate.
+- Background: flat dark navy (about #0E1828), no gradient, no frame.
+- Hand-drawn feel: handwritten font (Caveat-style) for headline, numbers and takeaway; wobbly sketchy bar outlines with hatch fill; slightly wavy baseline.
+- Color does the explaining: bright green (#5FE08A-ish) = good, coral red (#FF6B5E-ish) = bad, yellow for sparkles and the lightbulb. Headline's key phrase in red with a hand-drawn underline.
+- Stick figures on each bar: happy with arms up and yellow sparkles on green bars, sad under a rain cloud on red bars. They carry the emotion so the text can stay short.
+- Big value label above each bar in its color; period labels below in muted gray.
+- Ending: lightbulb icon + the "all together" number in green, then one short plain line ("Nobody got to pick their era.").
+- Keep: safe zone, every number computed in code, one point per Reel, plus the why-it-matters beat.
+- The builder script for this Reel is not in engine/ yet. The run that has it must commit it as engine/chalk.py; until then, rebuild the look from this spec and save the script.
+- Its light-background twin (reels/2026-12-09_ERAS6_cartoon.mp4, sent 8:49am the same day) made the same point; never post two versions of one point.
