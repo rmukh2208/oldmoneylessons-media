@@ -397,6 +397,8 @@
    "Subtitle fragment 'vs. resetting'; now 'Never touched vs. reset'",
    "Layout: legend row 2 crowded the 100% labels; bars scaled down. Header, legend and text first sat outside the Reels safe zone in the chalk.py layout; chalk_pairs.py moves everything inside and checks it"
   ],
-  "status": "ready"
+  "status": "scheduled",
+  "buffer_id": "6b1ae5f2d837fce5e6906770",
+  "scheduled_for": "2026-12-12T09:00:00-05:00"
  }
 ]
