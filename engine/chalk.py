@@ -2,7 +2,7 @@
 make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_line, vfmt, ...)
 groups: [(label_top, label_bottom)]; series: [(values, color, name)] one or two per group.
 Winner in each group gets a cheering figure with sparkles; for single series, value>good_at cheers, else sad under a cloud.
-Frame 1: headline payoff always on screen. 15s. Music bed from music.py muxed in."""
+Frame 1: headline payoff always on screen and the first bar already growing (t0<0, Dec 10 default: chart moving on frame 1). 15s. Music bed from music.py muxed in."""
 import sys, os, subprocess, numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -20,14 +20,14 @@ def wob(x, y, amp=2.5):
     pts.append([[x[-1], y[-1]]]); p = np.vstack(pts)
     p[1:-1] += np.random.default_rng(int(abs(x[0]*7 + y[0]*13)) % 9999).normal(0, amp, p[1:-1].shape)
     return p[:, 0], p[:, 1]
-def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_line, vfmt, good_at=0.0, lower_better=False, T=15.0, seed=1, legend=None, scale=None):
+def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_line, vfmt, good_at=0.0, lower_better=False, T=15.0, seed=1, legend=None, scale=None, t0=-0.15):
     fig = plt.figure(figsize=(10.8, 19.2), dpi=100, facecolor=BG)
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 1080); ax.set_ylim(0, 1920); ax.axis("off"); ax.set_facecolor(BG)
     dyn = []
     def L(x, y, c=INK, lw=5, amp=2.0, z=5):
         a, = ax.plot(*wob(x, y, amp), color=c, lw=lw, solid_capstyle="round", solid_joinstyle="round", zorder=z); dyn.append(a); return a
     def txt(x, y, s, size, c=INK, fp=HAND, ha="center", va="center", z=8):
-        t = ax.text(x, y, s, fontproperties=fp, fontsize=size, color=c, ha=ha, va=va, zorder=z); dyn.append(t); return t
+        t = ax.text(x, y, s.replace('$', r'\$'), fontproperties=fp, fontsize=size, color=c, ha=ha, va=va, zorder=z); dyn.append(t); return t
     hs = min(54, 54 * 27 / max(len(head1), len(head2), 1))
     txt(540, 1690, head1, hs, INK); txt(540, 1600, head2, hs, head2_col)
     w2 = len(head2) * 13 * hs / 54; L([540 - w2, 540 + w2], [1555, 1551], head2_col, lw=4, amp=1.5)
@@ -76,7 +76,7 @@ def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_lin
         for ang in np.linspace(np.pi*0.15, np.pi*0.85, 5):
             a, = ax.plot([cx + 30*s*np.cos(ang), cx + 42*s*np.cos(ang)], [cy + 8*s + 30*s*np.sin(ang), cy + 8*s + 42*s*np.sin(ang)], color=SUN, lw=3, zorder=9); arts.append(a)
         return arts
-    T0 = 0.5; STEP = min(0.85, 5.6 / ng); GROW = 0.5; TK1 = T0 + STEP * ng + 0.7; TK2 = TK1 + 1.6
+    T0 = t0; STEP = min(0.85, 5.6 / ng); GROW = 0.5; TK1 = T0 + STEP * ng + 0.7; TK2 = TK1 + 1.6
     fs = 1.0 if ns == 1 else 0.75
     def ease(p): p = min(max(p, 0), 1); return 1 - (1 - p) ** 3
     def draw(t):
