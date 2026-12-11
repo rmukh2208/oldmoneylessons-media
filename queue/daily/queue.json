@@ -400,5 +400,49 @@
   "status": "scheduled",
   "buffer_id": "6b1ae5f2d837fce5e6906770",
   "scheduled_for": "2026-12-12T09:00:00-05:00"
+ },
+ {
+  "id": "FI02",
+  "date": "2026-12-11",
+  "series": "Famous Investors",
+  "number": "02",
+  "title": "Over 30 years, Buffett's 90% stocks plan ran out of money less often than a 60/40",
+  "point": "Buffett's 2013-letter instruction (90% S&P 500 index fund, 10% short-term government bonds; 3-month T-bills used) vs 60% S&P 500 / 40% 10-yr Treasuries, real, $1M, fixed real spending, 30-year retirements starting 1928 to 1996: ran out 3 vs 4 of 69 at 4%, 8 vs 11 at 4.5%, 14 vs 19 at 5%; worst year -34% (1937) vs -24% (1974); over 20 to 26 years the 60/40 ran out as often or less.",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": 16.0,
+  "people_comparison": false,
+  "files": [
+   "queue/daily/2026-12-11-fi02-buffett-90-10/FI02_buffett_90_10.mp4",
+   "queue/daily/2026-12-11-fi02-buffett-90-10/caption.txt",
+   "queue/daily/2026-12-11-fi02-buffett-90-10/cover_frame.png",
+   "queue/daily/2026-12-11-fi02-buffett-90-10/build_fi02.py",
+   "queue/daily/2026-12-11-fi02-buffett-90-10/fi02_data.py",
+   "queue/daily/2026-12-11-fi02-buffett-90-10/make_caption.py",
+   "queue/daily/2026-12-11-fi02-buffett-90-10/fi02_qc1_recompute.py",
+   "engine/chalk_pairs.py"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-11-fi02-buffett-90-10/FI02_buffett_90_10.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-11-fi02-buffett-90-10/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-11-fi02-buffett-90-10/cover_frame.png",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-11-fi02-buffett-90-10/build_fi02.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-11-fi02-buffett-90-10/fi02_data.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-11-fi02-buffett-90-10/make_caption.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-11-fi02-buffett-90-10/fi02_qc1_recompute.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/engine/chalk_pairs.py"
+  ],
+  "caption": "Over 30 years, Buffett's 90% stocks plan for his wife ran out of money less often than a 60/40.\n\nIn his 2013 letter, Warren Buffett said money left in trust for his wife should go 90% into a very low-cost S&P 500 index fund and 10% into short-term government bonds. We ran $1M through every 30-year retirement starting 1928 to 1996, spending 4% of the start each year, raised with inflation. His mix ran out in 3 of 69; a mix of 60% S&P 500 and 40% 10-year Treasuries ran out in 4 (8 vs 11 spending 4.5%, 14 vs 19 spending 5%).\n\nWhat it means for your money: over long retirements, 90% stocks didn't mean more run-outs than the 60/40, but the ride was rougher, and over shorter stretches the 60/40 held up as well or better. Buffett's mix lost 34% after inflation in its worst year (1937) vs 24% for the 60/40 (1974), and lost more than 20% in 7 years vs 3.\n\nCould you hold 90% stocks through a 34% drop? \ud83d\udc47\n\n\u231b Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past returns don't guarantee future results.\nNotes: 3-month T-bills stand in for the short-term government bonds. Horizon matters: from 28 to 40 years, Buffett's mix never ran out more often than the 60/40 at these spending levels; from 20 to 26 years, the 60/40 ran out as often or less (over 20 years spending 5%, the 60/40 ran out 5 times vs 8, of 79). Not every start agreed: spending 4%, a 1929 retiree ran out on Buffett's mix but not on the 60/40 (at 4.5%, 1930 too). Typical money left after 30 years: about $3.2M vs $1.4M after inflation (Buffett's mix ahead in 62 of 69).\nSources: Berkshire Hathaway 2013 shareholder letter; Damodaran (NYU Stern) S&P 500, 3-month T-bill and 10-year Treasury returns; BLS CPI. Annual data 1928 to 2025, rebalanced yearly, spending taken at the start of each year, no taxes or fees.\n\n#WarrenBuffett #retirement #assetallocation #4percentrule #investing #personalfinance #moneylessons",
+  "thumbnail_offset_ms": 12000,
+  "qc_errors_caught": [
+   "Caption 'more stocks didn't mean more run-outs' was false in general (100% stocks ran out 5 times at 4%); scoped to 90/10 vs 60/40 over long retirements (independent review)",
+   "Headline depended on the 30-year horizon without saying so; over 20 to 26 years the 60/40 ran out as often or less. Headline now 'Over 30 years', horizon note on screen and in caption (independent review)",
+   "1929 exception note incomplete: at 4.5% 1930 also failed only on Buffett's mix (independent review)",
+   "Send line replaced the chart definition on the final freeze frame and was in Buffett's gold; now replaces only the second subtitle line, in white (independent review, two passes)",
+   "Medians $3.19M vs $1.38M overstated precision; now about $3.2M vs $1.4M (independent review)",
+   "'of 69' sub-label touched the 'year' descender; bulb lines rendered at different sizes; 'after inflation' read as 60/40-only (visual check + independent review)",
+   "Headline line 2 named the 60/40 in Buffett's gold; now white (color-key check)"
+  ],
+  "status": "ready"
  }
 ]

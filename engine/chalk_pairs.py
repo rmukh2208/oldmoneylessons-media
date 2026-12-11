@@ -2,7 +2,8 @@
 Same look as chalk.py (owner style Dec 9), but: every text and bar sits inside the Reels safe zone and is checked
 with reelkit-style bounds on several frames; long text auto-shrinks to fit; each series has its own pose
 ("cheer" with sparkles or "sad" under a rain cloud) so a 'good' and a 'bad' measure can sit side by side.
-make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt, ...)
+make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt, ..., t0=0.6, send=None)
+t0 < 0 starts the first bars growing on frame 1; send replaces the last subtitle line for the last 2.4s (Dec 11 idea lab).
 series: [(values, color, pose)]; groups: [(label_top, label_bottom)]."""
 import os, subprocess, numpy as np, matplotlib
 matplotlib.use("Agg")
@@ -14,7 +15,7 @@ SX0, SX1, SY0, SY1 = 72, 920, 480, 1680   # safe zone in px (bottom-origin): x 0
 CX = (SX0 + SX1) / 2
 
 def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt,
-         T=16.0, seed=1, vmax=100.0, frames_at=None):
+         T=16.0, seed=1, vmax=100.0, frames_at=None, t0=0.6, send=None, head1_col=None, send_col=None):
     fig = plt.figure(figsize=(10.8, 19.2), dpi=100, facecolor=BG)
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 1080); ax.set_ylim(0, 1920); ax.axis("off")
     R = fig.canvas.get_renderer()
@@ -36,10 +37,12 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
         if keep is not None: keep.append(a)
         return a
     # static header
-    h1 = txt(CX, 1632, head1, 50); h2 = txt(CX, 1562, head2, 50, head2_col)
+    h1 = txt(CX, 1632, head1, 50, head1_col or INK); h2 = txt(CX, 1562, head2, 50, head2_col)
     w2 = h2.get_window_extent(R).width / 2; L([CX - w2, CX + w2], [1524, 1520], head2_col, lw=4, amp=1.5)
     subs = [sub] if isinstance(sub, str) else list(sub)
-    for i, s_ in enumerate(subs): txt(CX, 1476 - 38 * i, s_, 27, MUTED, fp=HAND2)
+    subt = [txt(CX, 1476 - 38 * i, s_, 27, MUTED, fp=HAND2) for i, s_ in enumerate(subs)]
+    sendt = txt(CX, 1476 - 38 * (len(subs) - 1), send, 28, send_col or INK, fp=HAND2) if send else None   # replaces only the last subtitle line, so the chart keeps its definition
+    if sendt: sendt.set_visible(False)
     ly = 1476 - 38 * (len(subs) - 1) - 62
     for k, (nm, c) in enumerate(legend):
         y = ly - 50 * k
@@ -88,7 +91,7 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
         gx = SX0 + 10 + gw * k + gw / 2
         txt(gx, BASE - 38, la, 32, INK, fp=HAND2, maxw=gw - 10)
         if lb: txt(gx, BASE - 74, lb, 25, MUTED, fp=HAND2, maxw=gw - 10)
-    T0 = 0.6; STEP = min(1.0, 5.4 / ng); GROW = 0.55; TK1 = T0 + STEP * ng + 0.8; TK2 = TK1 + 1.8
+    T0 = t0; STEP = min(1.0, 5.4 / ng); GROW = 0.55; TK1 = T0 + STEP * ng + 0.8; TK2 = TK1 + 1.8
     def ease(p): p = min(max(p, 0), 1); return 1 - (1 - p) ** 3
     def draw(t):
         for a in dyn: a.remove()
@@ -111,8 +114,14 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
                     txt(cx, head + (62 if good else 84), vfmt(v), 36, col, maxw=BW * 1.1, keep=dyn)
         if t >= TK1:
             dyn.extend(bulb(SX0 + 40, 636, 0.9))
-            for i, (s_, c) in enumerate(bulb_lines): txt(SX0 + 95, 654 - 60 * i, s_, 38, c, ha="left", keep=dyn)
+            bt = [txt(SX0 + 95, 654 - 60 * i, s_, 38, c, ha="left", keep=dyn) for i, (s_, c) in enumerate(bulb_lines)]
+            m = min(b.get_fontsize() for b in bt)
+            for b in bt: b.set_fontsize(m)   # same size on every bulb line
         if t >= TK2: txt(CX, 522, last_line, 42, INK, keep=dyn)
+        if sendt:
+            on = t >= T - 2.4
+            sendt.set_visible(on)
+            subt[-1].set_visible(not on)
     def check(name):
         fig.canvas.draw(); bad = []
         for a in ax.texts:
