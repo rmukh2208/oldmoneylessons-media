@@ -39,7 +39,7 @@ def bar_chart(cats, vals, cols, vfmt, ylim=None):
                 h = v * p; bars[i].set_height(h); vt[i].set_position((i, h + top * 0.02)); vt[i].set_text(vfmt(v) if p >= 1 else "")
         return upd
     return draw
-def make(name, src, big, big_col, hook, context, takeaway, chart, mode="number_first", seed=1, T=15.0, big_size=120):
+def make(name, src, big, big_col, hook, context, takeaway, chart, mode="number_first", seed=1, T=15.0, big_size=120, send=None):
     f, card, BG = setup("navy", "Market History", "", src)
     bt = f.text(0.07, 0.83, big, fontsize=big_size, family="Anton", color=big_col, va="top")
     hk = f.text(0.07, 0.715, hook, fontsize=40, fontweight="bold", color=INK, va="top", linespacing=1.15)
@@ -52,6 +52,6 @@ def make(name, src, big, big_col, hook, context, takeaway, chart, mode="number_f
         bt.set_visible(t >= TN); hk.set_visible(t >= TN)
         p = 1.0 if mode == "number_first" else min(t / 3.0, 1.0)
         upd_chart(p)
-        cx.set_text(_reveal(context, t, TC))
+        cx.set_text(send if (send and t >= T - 2.2) else _reveal(context, t, TC)); cx.set_color(GOLD if (send and t >= T - 2.2) else MUTED); cx.set_fontweight("bold" if (send and t >= T - 2.2) else "normal")
         for k, o in enumerate(tks): o.set_text(takeaway[k][0] if t >= TK else "")
     reelkit.save(f, card, BG, up, name, T=T, card_at=999, seed=seed)

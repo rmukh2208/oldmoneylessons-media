@@ -20,7 +20,7 @@ def wob(x, y, amp=2.5):
     pts.append([[x[-1], y[-1]]]); p = np.vstack(pts)
     p[1:-1] += np.random.default_rng(int(abs(x[0]*7 + y[0]*13)) % 9999).normal(0, amp, p[1:-1].shape)
     return p[:, 0], p[:, 1]
-def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_line, vfmt, good_at=0.0, lower_better=False, T=15.0, seed=1, legend=None, scale=None, t0=-0.15):
+def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_line, vfmt, good_at=0.0, lower_better=False, T=15.0, seed=1, legend=None, scale=None, t0=-0.15, send=None):
     fig = plt.figure(figsize=(10.8, 19.2), dpi=100, facecolor=BG)
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 1080); ax.set_ylim(0, 1920); ax.axis("off"); ax.set_facecolor(BG)
     dyn = []
@@ -31,13 +31,15 @@ def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_lin
     hs = min(54, 54 * 27 / max(len(head1), len(head2), 1))
     txt(540, 1690, head1, hs, INK); txt(540, 1600, head2, hs, head2_col)
     w2 = len(head2) * 13 * hs / 54; L([540 - w2, 540 + w2], [1555, 1551], head2_col, lw=4, amp=1.5)
-    txt(540, 1505, sub, 26, MUTED, fp=HAND2)
+    subt = txt(540, 1505, sub, 26, MUTED, fp=HAND2)
+    sendt = ax.text(540, 1505, (send or '').replace('$', r'\$'), fontproperties=HAND, fontsize=min(36, 36 * 40 / max(len(send or 'x'), 1)), color=SUN, ha='center', va='center', zorder=8, visible=False)
     if legend:
         for k, (nm, c) in enumerate(legend):
             xx = 250 + k * 340; r = Rectangle((xx - 70, 1440), 26, 26, color=c, zorder=6); ax.add_patch(r); txt(xx - 34, 1453, nm, 30, c, fp=HAND2, ha="left")
     dyn.clear()
-    BASE = 830; ng = len(groups); ns = len(series)
+    ng = len(groups); ns = len(series)
     allv = [v for vals, _, _ in series for v in vals]; S = scale or 380.0 / max(abs(v) for v in allv)
+    DEPTH = -min(0.0, min(allv)) * S; BASE = 830 + DEPTH; LAB = BASE - DEPTH  # negative bars hang below BASE; group labels sit under the deepest bar
     L([60, 935], [BASE, BASE], MUTED, lw=4, amp=1.2); dyn.clear()
     gw = 870 / ng; BW = (gw * 0.62) / ns
     def figure(cx, fy, pose, c, s=1.0, bob=0.0):
@@ -84,8 +86,8 @@ def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_lin
         dyn.clear()
         for k, (la, lb) in enumerate(groups):
             gx = 60 + gw * k + gw / 2
-            txt(gx, BASE - 40, la, 30, MUTED, fp=HAND2)
-            if lb: txt(gx, BASE - 74, lb, 26, MUTED, fp=HAND2)
+            txt(gx, LAB - 40, la, 30, MUTED, fp=HAND2)
+            if lb: txt(gx, LAB - 74, lb, 26, MUTED, fp=HAND2)
             ts = T0 + STEP * k
             if t < ts: continue
             p = ease((t - ts) / GROW); vals = [s_[0][k] for s_ in series]; win = int(np.argmin(vals) if lower_better else np.argmax(vals))
@@ -100,15 +102,16 @@ def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_lin
                     top = BASE + max(h, 0)
                     good = (j == win) if ns > 1 else ((v < good_at) if lower_better else (v > good_at))
                     if ns > 1 and not good:
-                        txt(cx, top + 34, vfmt(v), 34, col); continue
+                        txt(cx, top + 34, vfmt(v), min(34, gw / 2.6), col); continue
                     arts, head = figure(cx, top, "cheer" if good else "sad", INK, fs, 10 * fs * abs(np.sin((t - ts) * 4.5)) if good else 0)
                     dyn.extend(arts)
                     dyn.extend(sparkle(cx, head + 10, t, k, fs) if good else cloud(cx + 40 * fs, head + 30, t, fs))
-                    txt(cx, head + (75 if good else 100) * fs, vfmt(v), min(44, gw / 3.2) if ns == 1 else 34, col)
+                    txt(cx, head + (75 if good else 100) * fs, vfmt(v), min(44, gw / (3.2 if ng < 8 else 4.3)) if ns == 1 else min(34, gw / 2.6), col)
         if t >= TK1:
             dyn.extend(bulb(110, 645))
             bs = min(42, 42 * 30 / max(len(b[0]) for b in bulb_lines))
             for i, (s_, c) in enumerate(bulb_lines): txt(175, 670 - 65 * i, s_, bs, c, ha="left")
+        if send: subt.set_visible(t < T - 2.2); sendt.set_visible(t >= T - 2.2)
         if t >= TK2: txt(500, 515, last_line, min(46, 46 * 32 / max(len(last_line), 1)), INK)
     N = int(T * FPS); silent = out + "_silent.mp4"
     pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", "1080x1920", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-preset", "medium", silent], stdin=subprocess.PIPE)
