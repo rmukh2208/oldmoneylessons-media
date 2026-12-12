@@ -3,7 +3,7 @@ Same look as chalk.py (owner style Dec 9), but: every text and bar sits inside t
 with reelkit-style bounds on several frames; long text auto-shrinks to fit; each series has its own pose
 ("cheer" with sparkles or "sad" under a rain cloud) so a 'good' and a 'bad' measure can sit side by side.
 make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt, ..., t0=0.6, send=None)
-t0 < 0 starts the first bars growing on frame 1; send replaces the last subtitle line for the last 2.4s (Dec 11 idea lab).
+last_col colors the last line (Dec 12). t0 < 0 starts the first bars growing on frame 1; send replaces the last subtitle line for the last 2.4s (Dec 11 idea lab).
 series: [(values, color, pose)]; groups: [(label_top, label_bottom)]."""
 import os, subprocess, numpy as np, matplotlib
 matplotlib.use("Agg")
@@ -15,7 +15,7 @@ SX0, SX1, SY0, SY1 = 72, 920, 480, 1680   # safe zone in px (bottom-origin): x 0
 CX = (SX0 + SX1) / 2
 
 def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt,
-         T=16.0, seed=1, vmax=100.0, frames_at=None, t0=0.6, send=None, head1_col=None, send_col=None):
+         T=16.0, seed=1, vmax=100.0, frames_at=None, t0=0.6, send=None, head1_col=None, send_col=None, last_col=None):
     fig = plt.figure(figsize=(10.8, 19.2), dpi=100, facecolor=BG)
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 1080); ax.set_ylim(0, 1920); ax.axis("off")
     R = fig.canvas.get_renderer()
@@ -117,7 +117,7 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
             bt = [txt(SX0 + 95, 654 - 60 * i, s_, 38, c, ha="left", keep=dyn) for i, (s_, c) in enumerate(bulb_lines)]
             m = min(b.get_fontsize() for b in bt)
             for b in bt: b.set_fontsize(m)   # same size on every bulb line
-        if t >= TK2: txt(CX, 522, last_line, 42, INK, keep=dyn)
+        if t >= TK2: txt(CX, 522, last_line, 42, last_col or INK, keep=dyn)
         if sendt:
             on = t >= T - 2.4
             sendt.set_visible(on)

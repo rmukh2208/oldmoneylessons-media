@@ -157,6 +157,7 @@ Series numbering continues under the new labels. Older notes below may still use
 Gold rule tag with series name and "No. XX". Callout box with gold left border for the one-line lesson. Check every render with the Read tool, also at a third of size, for overlaps and clipped text.
 
 ## Series numbering (last used)
+- Population Trends: 02 (Dec 12 idea lab: No. 02 about 1 in 4 men who reach 65 live to 90 vs life expectancy at birth 76, chalk stick-figure Reel, queue/daily/2026-12-12-pt02-live-to-90, ready; No. 01 65+ vs under-15 scheduled Dec 16)
 - Economic Signals: 01 (Dec 6: consumer mood bottomed after every recession since 1978, Reel, queue/daily, ready since hold lifted Dec 7)
 - Interest Rates: 02 (Dec 9: No. 01 is 7.21% high?; Dec 8 idea lab: No. 02 stocks vs T-bills in Fed hiking cycles, Reel, queue/daily/2026-12-08-ir02-fed-hike-cycles, ready)
 - Asset Allocation: 03 (No. 03 small value vs big growth Reel, queued)
@@ -231,6 +232,7 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 8 (daily lab) | 15s single-chart Reel (every year, Dec 8 9am) got the best watch share yet: 6.91s of 15s (46%) and reach 116 in ~6h, vs 14s people-comparison cuts at 3.85s (29%, Chase) and 5.16s (37%, Dana, reach 58). Saves and shares still 0 on every post but Buffett. Today's build follows it: a 16s single chart with the payoff number on frame 1, tied to the Fed decision week, plus a 'Save this for the next time rates make headlines' line to test saves. | early | yes |
 | Dec 9 (daily lab) | Dark chalk stick-figure ERAS Reel: best avg watch since Buffett (8.24s) and reach 113 in ~6h; its light twin got 48 reach and 5.81s; MORT15 (text-heavy rate chart at 9:00am, minutes after the two ERAS posts) got 21 reach and 1.77s. Saves and shares still 0 on every post but Buffett. Three Reels within 11 minutes split the morning; ops should space posts. Today's build uses the chalk style with a 'Save this' line. | early | yes |
 | Dec 11 (daily lab) | Reach is stuck at about 105 to 115 on every Reel since Dec 8 (except MORT15, 45), and saves and shares are still 0 on everything but the Buffett Reel (9.1 per 1k, still the only top-20% post; reuse item already queued). Stick vs no-stick so far: Dec 10 stick 6.62s avg watch vs no-stick 5.99s; Dec 11 stick 6.75s; Dec 9 no-stick T-bills 6.37s. Stick figure leads slightly on watch time, not on reach. Best watch times are a famous name (Buffett 9.6s) and the ERAS chalk (8.2s), so today's Friday build pairs both: a Buffett chalk stick-figure Reel. | early | yes |
+| Dec 12 (daily lab) | Stick figure now ahead on avg watch in every pairing: TF06 7.65s (Dec 12 9am, best non-Buffett since ERAS), SWR 6.91s, INTL 6.62s vs no-stick Sam vs Tim 5.95s, T-bills 6.37s and the prices-vs-pay bar race 3.83s (Dec 11 6pm, the owner's favorite format, worst watch this week). Reach is still flat at 105 to 113 and saves/shares are still 0 everywhere except Buffett, so no new reuse items. Today's build keeps the chalk stick-figure style, payoff in the headline, and tests a non-market topic (life expectancy) with a direct retirement-money question in the caption. | early | yes |
 | next | First Reel (10 best years animation, reels/2026-12_bestyears.mp4) already sits in Buffer as an undated draft, post id 6b14cad1917a597feb7eb4dc; Buffer accepted the MP4 (Dec 5 test). Give it a date at least a week after the Dec 13 carousel (Dec 20 or later) in a plan the owner approves; don't create a duplicate | pending | |
 
 ## Performance by series and time slot
@@ -261,6 +263,10 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 10 | Reel | Market History | International stocks beat the U.S. in 3 of the last 6 decades. (stick figure, avg watch 6.62s) | 9:08am | 106 | 127 | 0 | 0 | 0 | 0 | n/a | 0.0 |
 | Dec 10 | Reel | Market History | Sam started investing right before the 1929 crash. He still beat the guy who waited... (no stick, avg watch 5.99s) | 6:06pm | 111 | 136 | 0 | 0 | 0 | 0 | n/a | 0.0 |
 | Dec 11 | Reel | Early Retirement (FIRE) | Retire before 50 and the 4% rule ran out of money about 1 in 5 times. (stick figure, avg watch 6.75s, ~8h of data) | 9:07am | 109 | 129 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 11 | Reel | Early Retirement (FIRE) | (update Dec 12) SWR stick: reach 109, views 129, avg watch 6.91s | 9:07am | 109 | 129 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 11 | Reel | Market History | Since 2000, pay rose 139%. Hospital services rose 314%. TVs fell 98%. (prices vs pay bar race, no stick, avg watch 3.83s) | 6:06pm | 105 | 114 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 12 | Reel | True or False | Leave a 60/40 mix alone for 20 years and it beat yearly rebalancing in only 38 of 79 periods. (TF06 stick, avg watch 7.65s, ~6h) | 9:06am | 113 | 132 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 10 | Reel | Market History | (update Dec 12) Sam vs Tim 1929, no stick: reach 111, views 136, avg watch 5.95s | 6:06pm | 111 | 136 | 0 | 0 | 0 | 0 | n/a | 0.0 |
 Dec 7 idea lab: Buffer still returns no metrics for the posts shared with shareNow and no tags (Buffett 7:00am copy, FM02, STOP01 v1 and v2); every tagged post has metrics. Earlier note: Not yet measured (Buffer had no metrics at the Dec 6 evening run; posts under ~24h old): Buffett 7:00am copy (6b1478b0, metrics null), FM02 (deleted, excluded), STOP01 v1 and v2, S1 Bea vs Carl, S2 Goldie vs Stan, S3 Bonnie vs Stan, S4 Pat vs Fran. Review them in the Dec 7 run.
 
 ## Error log
@@ -351,6 +357,12 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 | Dec 11 | FI02 caption | 1929 exception note missed 1930 at 4.5%; medians shown to the cent ($3.19M) now "about $3.2M" | Independent review |
 | Dec 11 | FI02 frame | Send line replaced the chart definition on the final freeze frame and wore Buffett's gold; now replaces only the second subtitle line, in white (chalk_pairs send=) | Independent review (2 passes) |
 | Dec 11 | FI02 frame | 'of 69' label touched 'year' descender; bulb lines at two sizes (chalk_pairs now sets them equal); 60/40 named in gold in the headline | Visual check + color-key check |
+| Dec 12 | PT02 frame + caption | 'Out of 100 people aged 65' read as one mixed group; data is per 100 men and per 100 women | Independent review |
+| Dec 12 | PT02 headline + caption | '1 in 4' for 24.1% now 'about 1 in 4' | Independent review |
+| Dec 12 | PT02 takeaways | 'Men: 1 in 4 reach 90' dropped the 'already 65' condition (from birth it's 19%) | Independent review |
+| Dec 12 | PT02 frame | Money line compared 90 with the at-birth average (11 years); now 'A 65-year-old man averages 18 more years, not 11' | Independent review |
+| Dec 12 | PT02 frame + caption | Send line vague and too wide; caption hook didn't say 2023 death rates | Independent review |
+| Dec 12 | PT02 frame | Send line hid the source line; Women legend crowded the 74 label; men's last line in white (chalk_pairs now has last_col) | Visual check + color-key check |
 ## Daily idea lab (owner, Dec 6: "keep pushing and exploring new ideas daily")
 A scheduled task runs every day at 5:53pm ET. It researches one new idea, builds it as a finished draft with all 6 quality-control rounds, and saves it to queue/daily/ (queue.json, status "ready" once QC passes, "shelved" if it fails). It never touches Buffer.
 Rotation: Mon FIRE · Tue News vs. History or Interest Rates · Wed Market History or True or False · Thu Asset Allocation · Fri Famous Investors or Money at the Movies · Sat Population Trends · Sun Economic Signals (hold lifted Dec 7, normal QC and auto-scheduling; check FRED releases that week for indicators at historical extremes or turning points). Also every day: if a FRED indicator released today hits a record or crosses a historical threshold, add it to the Economic Signals list.
@@ -398,6 +410,8 @@ Data notes: FRED MEHOINUSA672N is REAL income; use MEHOINUSA646N (nominal) with 
 - Data: FRED World Bank series (SPPOP65UPTOZSUSA, SPPOP0014TOZSUSA, SPDYNTFRTINUSA, SPDYNCBRTINUSA, SPDYNLE00INUSA), POPTHM, CIVPART. Census www2 still blocked; retest weekly.
 - No. 01 built: 65+ vs under-15 crossing (2024). queue/population-trends/.
 - Queue: fertility below replacement since 2008; birth rate halved since 1960; life expectancy +9 yrs; generational wealth at same age (needs Census).
+- DONE No. 02 (Dec 12): life expectancy at birth vs at 65 (SSA 2023 period life table, queue/daily/2026-12-12-pt02-live-to-90/pt02_data.py). SSA works through WebFetch only (ssa.gov is blocked from the shell); cross-check the life table against Trustees Report Table V.A4.
+- Follow-ups from No. 02: gains 1960 to 2023 at birth (+9.1 men, +7.9 women) vs at 65 (+5.2, +4.8) from V.A4 (recheck; 1960 row 66.7/73.2 and 12.9/15.9, 2023 row 75.8/81.1 and 18.1/20.7); couple version (at least one of a 65-year-old man and woman reaches 90: about 51% if independent) as a people comparison; tie to the FIRE backtests (how often 4% lasted 25 years, i.e. to 90, from 65).
 ### Economic Signals (theme: graphite, label "Economic Signals"): hold lifted Dec 7
 - Leading indicators at historical extremes or turning points as data releases: yield curve, Sahm rule, claims, permits, sentiment, hours, CFNAI, NFCI, HY spreads, lending standards.
 - Rules: history only. Show the full hit AND miss record. Never say what happens next; no recession, rate or asset calls. Caption line: "Past signals, not a forecast."
