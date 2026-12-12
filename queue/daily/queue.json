@@ -443,6 +443,8 @@
    "'of 69' sub-label touched the 'year' descender; bulb lines rendered at different sizes; 'after inflation' read as 60/40-only (visual check + independent review)",
    "Headline line 2 named the 60/40 in Buffett's gold; now white (color-key check)"
   ],
-  "status": "ready"
+  "status": "scheduled",
+  "buffer_id": "6b1db9a86424bceeb23bcc33",
+  "scheduled_for": "2026-12-19T18:00:00-05:00"
  }
 ]
