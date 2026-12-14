@@ -1,0 +1,16 @@
+Vera and Hugo both earned 5.6% a year over 30 years of retirement. Vera ran out of money. Hugo ended with $2.1M.
+
+Both retired with $1M in 60% S&P 500 stocks and 40% 10-year Treasuries, reset to that mix every year, and spent $40K a year, raised with inflation. Vera retired in 1969, Hugo in 1996. Over their 30 years, both mixes returned 5.6% a year after inflation (compounded). On a simple average, Vera's returns were even a bit higher: 6.4% vs 6.1%.
+
+The difference was the order. In Vera's first 10 years, stocks and bonds both lost ground to inflation, and her mix returned -2.3% a year while she kept withdrawing. She was down to $435K by year 10, and her money ran out in year 28. Hugo's first 10 years returned +5.7% a year, dot-com crash included, and he had $1.26M at year 10.
+
+What this means for your money: we ran the same plan for every 30-year retirement starting from 1928 to 1996 (69 start years). 4 ran out of money, and all 4 began with a losing first decade after inflation. None of the 59 that started with a positive decade ran out, though 6 of the 10 with a losing decade still lasted. Meanwhile 36 retirements had a lower 30-year return than Vera's and never ran out. For running out of money, the first 10 years of withdrawals told more than the 30-year average, so a plan built on an average return can miss that risk. Spending was the lever that helped most here: at $35K a year instead of $40K, Vera's money lasted all 30 years.
+
+Save this for the next time someone quotes you an average return.
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past returns don't guarantee future results.
+Notes: losing decade = negative 10-year return after inflation. Real (after-inflation) annual returns, $40K taken at the start of each year, rebalanced yearly, no fees or taxes. Taking each year's spending at the end of the year instead, Vera finishes year 30 with about $44K instead of running out. At $35K a year, she ends with $537K vs Hugo's $2.52M. With 50%, 70% or 100% stocks, Vera still ran out and Hugo didn't. Vera and Hugo are illustrations; the returns are real. The counts above are for this exact plan: with other stock shares or withdrawal timing, a few retirements with a positive first decade also ran out.
+Source: Damodaran (NYU Stern) annual returns 1928 to 2025, S&P 500 with dividends and 10-year Treasuries, adjusted with CPI.
+
+#retirement #sequenceofreturns #fire #retirementplanning #4percentrule #investing #moneylessons

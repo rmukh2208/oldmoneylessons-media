@@ -554,5 +554,51 @@
   "buffer_id": "6b205cbd8e94aac05a3c96d7",
   "scheduled_for": "2026-12-23T09:00:00-05:00",
   "caption_note": "Buffer caption drops the NBER-peak/above-0.50 sensitivity sentence to fit Instagram 2,200-char limit"
+ },
+ {
+  "id": "FIRE04",
+  "date": "2026-12-14",
+  "series": "Early Retirement (FIRE)",
+  "number": "04",
+  "title": "Vera and Hugo both earned 5.6% a year over 30 years of retirement. Only Vera ran out of money.",
+  "point": "Same plan ($1M, 60% S&P 500 / 40% 10-year Treasuries, $40K real at the start of each year, Damodaran 1928-2025 real): 1969 retiree and 1996 retiree both compounded 5.6% real over 30 years; 1969 ran out in year 28 ($435K at year 10), 1996 ended with $2.14M ($1.26M at year 10). First decades -2.3% vs +5.7% a year. Of 69 thirty-year retirements, the 4 that ran out all began with a losing decade; 0 of 59 with a positive decade ran out; 36 with a lower 30-year return than Vera's never ran out.",
+  "finding": "Sequence of returns: the same 30-year average gave opposite outcomes; for running out, the first decade told more than the average.",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": 16.0,
+  "people_comparison": true,
+  "files": [
+   "queue/daily/2026-12-14-fire04-same-return/FIRE04_same_return.mp4",
+   "queue/daily/2026-12-14-fire04-same-return/caption.txt",
+   "queue/daily/2026-12-14-fire04-same-return/cover_frame.png",
+   "queue/daily/2026-12-14-fire04-same-return/build_fire04.py",
+   "queue/daily/2026-12-14-fire04-same-return/fire04_data.py",
+   "queue/daily/2026-12-14-fire04-same-return/make_caption.py",
+   "queue/daily/2026-12-14-fire04-same-return/fire04_qc1_recompute.py",
+   "engine/chalk_signal.py"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-14-fire04-same-return/FIRE04_same_return.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-14-fire04-same-return/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-14-fire04-same-return/cover_frame.png",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-14-fire04-same-return/build_fire04.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-14-fire04-same-return/fire04_data.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-14-fire04-same-return/make_caption.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-14-fire04-same-return/fire04_qc1_recompute.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/engine/chalk_signal.py"
+  ],
+  "caption": "Vera and Hugo both earned 5.6% a year over 30 years of retirement. Vera ran out of money. Hugo ended with $2.1M.\n\nBoth retired with $1M in 60% S&P 500 stocks and 40% 10-year Treasuries, reset to that mix every year, and spent $40K a year, raised with inflation. Vera retired in 1969, Hugo in 1996. Over their 30 years, both mixes returned 5.6% a year after inflation (compounded). On a simple average, Vera's returns were even a bit higher: 6.4% vs 6.1%.\n\nThe difference was the order. In Vera's first 10 years, stocks and bonds both lost ground to inflation, and her mix returned -2.3% a year while she kept withdrawing. She was down to $435K by year 10, and her money ran out in year 28. Hugo's first 10 years returned +5.7% a year, dot-com crash included, and he had $1.26M at year 10.\n\nWhat this means for your money: we ran the same plan for every 30-year retirement starting from 1928 to 1996 (69 start years). 4 ran out of money, and all 4 began with a losing first decade after inflation. None of the 59 that started with a positive decade ran out, though 6 of the 10 with a losing decade still lasted. Meanwhile 36 retirements had a lower 30-year return than Vera's and never ran out. For running out of money, the first 10 years of withdrawals told more than the 30-year average, so a plan built on an average return can miss that risk. Spending was the lever that helped most here: at $35K a year instead of $40K, Vera's money lasted all 30 years.\n\nSave this for the next time someone quotes you an average return.\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past returns don't guarantee future results.\nNotes: losing decade = negative 10-year return after inflation. Real (after-inflation) annual returns, $40K taken at the start of each year, rebalanced yearly, no fees or taxes. Taking each year's spending at the end of the year instead, Vera finishes year 30 with about $44K instead of running out. At $35K a year, she ends with $537K vs Hugo's $2.52M. With 50%, 70% or 100% stocks, Vera still ran out and Hugo didn't. Vera and Hugo are illustrations; the returns are real. The counts above are for this exact plan: with other stock shares or withdrawal timing, a few retirements with a positive first decade also ran out.\nSource: Damodaran (NYU Stern) annual returns 1928 to 2025, S&P 500 with dividends and 10-year Treasuries, adjusted with CPI.\n\n#retirement #sequenceofreturns #fire #retirementplanning #4percentrule #investing #moneylessons\n",
+  "qc_errors_caught": [
+   "Claim audit: 'first 10 years mattered more than the 30-year average' overclaimed (30-year return correlates slightly more with end wealth overall); rescoped to running out, with the 36 lower-return retirements that lasted",
+   "Visual check: send line replaced the bar definition on the final frame; added a blank subtitle slot",
+   "Visual check: legend crowded the $1.26M label; bars shortened and subtitle gap tightened",
+   "Independent review: 'averaged 5.6%' reads as a simple average (6.4% vs 6.1%); now 'earned'",
+   "Independent review: 'run-outs' awkward and 'losing decade' undefined; last line reworded, definition in caption notes",
+   "Independent review: base-rate counts only hold for this exact plan (end-of-year timing or other mixes change them); scope note added to caption",
+   "Independent review: no usable lever in the takeaway; added the $35K line (Vera's money lasted 30 years)",
+   "Claim audit: 'none with a positive decade ran out' needed the other side; added '6 of the 10 with a losing decade still lasted'"
+  ],
+  "status": "ready",
+  "cover_thumbnail_offset_ms": 15000
  }
 ]

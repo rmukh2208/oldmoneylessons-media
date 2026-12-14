@@ -166,7 +166,7 @@ Gold rule tag with series name and "No. XX". Callout box with gold left border f
 - True or False (was Sounds Wrong. It's True.): 06 (Dec 9 idea lab: No. 06 a 60/40 left alone vs reset every year, chalk stick-figure Reel, queue/daily/2026-12-09-tf06-rebalance, ready)
 - History Rhymes: 02
 - Investor Files / Famous Investors: 02 (Dec 11 idea lab: No. 02 Buffett 90/10 vs 60/40 in 30-year retirements, chalk stick-figure Reel, queue/daily/2026-12-11-fi02-buffett-90-10, ready)
-- Early Retirement (FIRE): 03 (Dec 7 idea lab: Cara 2-year cash cushion vs Nate none, Reel, queue/daily/2026-12-07-fire03-cash-cushion, ready)
+- Early Retirement (FIRE): 04 (Dec 14 idea lab: No. 04 Vera 1969 vs Hugo 1996, same 5.6% real 30-year return, Vera ran out in year 28, Hugo ended $2.14M; chalk stick-figure Reel, queue/daily/2026-12-14-fire04-same-return, ready. Dec 7 idea lab: Cara 2-year cash cushion vs Nate none, Reel, queue/daily/2026-12-07-fire03-cash-cushion, ready)
 - FIRE, Tested: 02 (Dec 11: No. 01 safe withdrawal rate by retirement age; Dec 6: No. 02 Maya 10% vs Jay 50% Reel, published Dec 6 then DELETED by owner: too obvious; exclude from analytics, never repost)
 
 ## Data on hand
@@ -234,6 +234,7 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 11 (daily lab) | Reach is stuck at about 105 to 115 on every Reel since Dec 8 (except MORT15, 45), and saves and shares are still 0 on everything but the Buffett Reel (9.1 per 1k, still the only top-20% post; reuse item already queued). Stick vs no-stick so far: Dec 10 stick 6.62s avg watch vs no-stick 5.99s; Dec 11 stick 6.75s; Dec 9 no-stick T-bills 6.37s. Stick figure leads slightly on watch time, not on reach. Best watch times are a famous name (Buffett 9.6s) and the ERAS chalk (8.2s), so today's Friday build pairs both: a Buffett chalk stick-figure Reel. | early | yes |
 | Dec 12 (daily lab) | Stick figure now ahead on avg watch in every pairing: TF06 7.65s (Dec 12 9am, best non-Buffett since ERAS), SWR 6.91s, INTL 6.62s vs no-stick Sam vs Tim 5.95s, T-bills 6.37s and the prices-vs-pay bar race 3.83s (Dec 11 6pm, the owner's favorite format, worst watch this week). Reach is still flat at 105 to 113 and saves/shares are still 0 everywhere except Buffett, so no new reuse items. Today's build keeps the chalk stick-figure style, payoff in the headline, and tests a non-market topic (life expectancy) with a direct retirement-money question in the caption. | early | yes |
 | Dec 13 (daily lab) | Best no-stick Reel yet: the 1929 vs 1973 vs 2000 crash-recovery myth (7.32s avg watch, reach 106), a "the famous crash wasn't the worst" myth-bust in the hook. Worst: IR02 Fed hiking cycles (4.46s, reach 103 in ~6h): a question hook plus a dense single chart. Stick figure still leads on avg watch (TF06 7.75s). Saves and shares still 0 on every post but Buffett, so no new reuse items. Today's build: myth-bust hook (a famous recession alarm was late) in the chalk stick-figure style. | early | yes |
+| Dec 14 (daily lab) | Best avg watch of the week outside Buffett: PEAK00 "bought at the 2000 top still beat safe" stick Reel, 7.92s (reach 76 after ~6h, views 142, 1 like). Worst: IR02 Fed hiking cycles, 4.42s (question hook, dense chart). Best-years stick re-run: 6.62s, reach 115. Saves and shares still 0 on every post except Buffett (9.1/1k), so no new reuse items. "Even the worst case beat the safe choice" myth hooks keep winning on watch time; today's build uses a same-number, opposite-outcome hook (FIRE04) with a "Save this" line to keep testing saves. | early | yes |
 | next | First Reel (10 best years animation, reels/2026-12_bestyears.mp4) already sits in Buffer as an undated draft, post id 6b14cad1917a597feb7eb4dc; Buffer accepted the MP4 (Dec 5 test). Give it a date at least a week after the Dec 13 carousel (Dec 20 or later) in a plan the owner approves; don't create a duplicate | pending | |
 
 ## Performance by series and time slot
@@ -271,6 +272,9 @@ Reels went out Dec 6, 8, 10, 12 (Buffett, every year, 1929, cash vs inflation); 
 | Dec 12 | Reel | Market History | The 1929 crash recovered faster than the crashes of 1973 and 2000. (no stick, avg watch 7.32s, ~19h) | 6:04pm | 106 | 138 | 0 | 0 | 0 | 0 | n/a | 0.0 |
 | Dec 12 | Reel | True or False | (update Dec 13) TF06 stick: reach 113, views 132, avg watch 7.75s | 9:06am | 113 | 132 | 0 | 0 | 0 | 0 | n/a | 0.0 |
 | Dec 13 | Reel | Interest Rates | Rate hikes are bad for stocks, right? Not in 5 of the last 6 completed hiking cycles. (IR02 no stick, avg watch 4.46s, ~6h) | 9:07am | 103 | 112 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 13 | Reel | Interest Rates | (update Dec 14) IR02 no stick: reach 104, views 113, avg watch 4.42s | 9:07am | 104 | 113 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 13 | Reel | Market History | $1 in stocks in 1928 grew to $11,576. Miss just the 10 best years out of 98, and it's $370. (best years, stick, avg watch 6.62s) | 7:05pm | 115 | 135 | 0 | 0 | 0 | 0 | n/a | 0.0 |
+| Dec 14 | Reel | Market History | Buying stocks at the very top in 2000 still beat playing it safe by 4.5x. (stick, avg watch 7.92s, ~6h of data) | 9:09am | 76 | 142 | 1 | 0 | 0 | 0 | n/a | 0.0 |
 Dec 7 idea lab: Buffer still returns no metrics for the posts shared with shareNow and no tags (Buffett 7:00am copy, FM02, STOP01 v1 and v2); every tagged post has metrics. Earlier note: Not yet measured (Buffer had no metrics at the Dec 6 evening run; posts under ~24h old): Buffett 7:00am copy (6b1478b0, metrics null), FM02 (deleted, excluded), STOP01 v1 and v2, S1 Bea vs Carl, S2 Goldie vs Stan, S3 Bonnie vs Stan, S4 Pat vs Fran. Review them in the Dec 7 run.
 
 ## Error log
@@ -336,7 +340,7 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 - Stock/bond mix vs worst-case rate: 100% stocks had a LOWER worst case than 75/25 (1929 start).
 - Flexible spending: cut 10% after a down year; how much higher could the starting rate be?
 - Coast FI: how much by 30 grows to 25x spending by 65 without another dollar.
-- Sequence risk: same average return, opposite order (1966 vs 1982 retirees).
+- DONE No. 04 (Dec 14): sequence risk with two real retirees, same 30-year return (1969 vs 1996), queue/daily/2026-12-14-fire04-same-return/fire04_data.py. Follow-ups: flexible spending as the fix for a bad first decade (how much a 10% cut after a losing year changes 1965 to 1973 starts); a 40 and 50 year version (early retirees); 'what the first 10 years told you' carousel with all 69 starts. Caution from review: 'no positive-decade start ran out' holds only for 60/40 with start-of-year withdrawals (100% stocks: 1929, 1930 ran out; end-of-year timing: only 2 of 69 ran out).
 - Fees: 1% a year vs 0.05% on the safe rate and on years to independence.
 - DONE No. 03 (Dec 7): cash buffer. 2-year T-bill cushion vs none, 60/40, $1M, $40K real, 40 years: typical left $1.02M vs $1.39M, less in 50 of 59 (never more), ran out 12 vs 9; 1-year 9, 3-year 15. engine/fire03_research.py, build_fire03.py.
 - Next FIRE ideas: flexible spending (cut 10% after a down year); Coast FI; 50-year horizon version of the cushion test (2-year cushion ran out in 21 of 49 vs 12 of 49 with none; recheck before use).
@@ -375,6 +379,11 @@ Lessons: never type a number into a label or caption; compute it. Compare like w
 | Dec 13 | ES02 frame | Subtitle descenders overlapped the next line; chalk_signal sub_gap= added | Independent review |
 | Dec 13 | ES02 caption | "Late for the economy but early for jobs" unqualified (false for 1980, 2020); 1976 "so far"; jobless-rise definition incomplete | Independent review (recheck) |
 | Dec 13 | ES02 frame | No source line on the image; chalk_signal source= added | Compliance check |
+| Dec 14 | FIRE04 caption | "First 10 years mattered more than the 30-year average" overclaimed: overall the 30-year return correlates slightly more with end wealth (0.78 vs 0.73 rank corr.); rescoped to running out (36 lower-return retirements lasted) | Claim audit |
+| Dec 14 | FIRE04 caption | Base rate one-sided; added "6 of the 10 with a losing decade still lasted" | Claim audit |
+| Dec 14 | FIRE04 frame | Send line would replace the bar definition on the final frame; legend crowded the $1.26M label | Visual check |
+| Dec 14 | FIRE04 headline | "averaged 5.6%" reads as a simple average (6.4% vs 6.1%); now "earned" with the compounded definition on screen | Independent review |
+| Dec 14 | FIRE04 frame + caption | "run-outs" awkward, "losing decade" undefined, counts valid only for this exact plan, no usable lever; reworded, defined, scoped, $35K line added | Independent review |
 ## Daily idea lab (owner, Dec 6: "keep pushing and exploring new ideas daily")
 A scheduled task runs every day at 5:53pm ET. It researches one new idea, builds it as a finished draft with all 6 quality-control rounds, and saves it to queue/daily/ (queue.json, status "ready" once QC passes, "shelved" if it fails). It never touches Buffer.
 Rotation: Mon FIRE · Tue News vs. History or Interest Rates · Wed Market History or True or False · Thu Asset Allocation · Fri Famous Investors or Money at the Movies · Sat Population Trends · Sun Economic Signals (hold lifted Dec 7, normal QC and auto-scheduling; check FRED releases that week for indicators at historical extremes or turning points). Also every day: if a FRED indicator released today hits a record or crosses a historical threshold, add it to the Economic Signals list.
