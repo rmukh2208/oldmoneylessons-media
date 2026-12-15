@@ -1,0 +1,16 @@
+The S&P 500 fell 11.6% this fall. In U.S. stock market history, a drop of 10% or more showed up in more years than not.
+
+We checked every year from 1927 to 2025 (99 years) using all U.S. stocks with dividends reinvested. In 57 of them, stocks fell 10% or more from a high at some point during the year. 35 of those 57 years still finished higher than they started. Bigger drops more often ended in a down year: of the 29 years with a fall of 20% or more, 19 ended down, and of the 11 with 30% or more, 9 did. Even the 75 years that ended up had a typical (median) drop of 9.8% along the way.
+
+What this means for your money: in this record, holding stocks meant sitting through a fall of 10% or more in most years (57 of 99), and most of those years still ended up. Falls of 20% or more were rarer and more often ended in a down year (19 of 29). Those are the base rates to weigh when judging how big a drop a portfolio's stock share could bring in a single year.
+
+Where 2026 stands: as of Dec 14 the S&P 500 was up 2.0% for the year (price only) and 10.7% below its Oct 6 high. History can't say how this year ends.
+
+Save this for reference.
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past returns don't guarantee future results.
+Notes: drop = the biggest fall from a high to a later low within each calendar year, using daily index levels; the prior year's last close counts as the first high. Ended up or down = the full calendar-year total return; ended up includes nearly flat years such as 2015 (+0.2%). History uses the CRSP value-weighted index of all U.S. stocks (Ken French Data Library), not the S&P 500; the 2026 figures are the S&P 500 price index from FRED. They are different measures.
+Sources: Ken French Data Library (CRSP U.S. market, daily, July 1926 to Oct 2026); FRED (S&P Dow Jones Indices) S&P 500.
+
+#stockmarket #investing #marketcorrection #stockmarkethistory #personalfinance #longterminvesting #moneylessons
