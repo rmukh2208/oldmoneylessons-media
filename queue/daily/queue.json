@@ -536,7 +536,7 @@
   ],
   "caption": "The Sahm rule flagged all 9 U.S. recessions since 1960. In 8 of them, the recession had already begun.\n\nThe rule, named for economist Claudia Sahm, rings when the 3-month average unemployment rate rises 0.5 points or more above its low of the past 12 months. Using the real-time numbers people saw back then, the alarm came a median of 3 months after a recession began. Add about a month more, because each month's unemployment rate is published early the following month. It came early once, in October 1969, 3 months before the 1970 recession. It also rang twice with no recession: in 1976 and, so far, in 2024. Latest reading (November 2026): minus 0.03, well under the 0.50 alarm line, with unemployment at 4.0%.\n\nWhy it matters for your money: in 7 of the 9 recessions, most of the rise in unemployment came after the alarm, and the jobless rate kept climbing for another 9 to 24 months. In this record, the Sahm rule described a downturn already under way, while most of the rise in unemployment was still to come. That later stretch is the one an emergency fund exists to cover.\n\nHad you heard of the Sahm rule before this? 👇\n\nPast signals, not a forecast.\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice.\nNotes: real-time Sahm rule, first reading at or above 0.50 after at least 6 months below it. Recession start = first month of each NBER recession. Counting from the NBER peak month instead adds a month to every gap; counting only readings above 0.50 puts all 9 alarms after the start, stretches the 1973 gap to 7 months and drops the 1976 false alarm (that reading was exactly 0.50). The October 1969 reading touched 0.50, dipped, then crossed again in February 1970. No recession has been dated since 2020. Jobless rise: from the lowest monthly rate in the 12 months before each recession to the highest within 48 months, stopping before the next recession (revised BLS data). Most = under half of that rise had happened by the alarm month.\nSources: FRED (Federal Reserve Bank of St. Louis): real-time Sahm rule indicator, NBER-based recession dates, BLS unemployment rate.\n\n#recession #economy #unemployment #emergencyfund #sahmrule #economichistory #moneylessons\n",
   "qc_rounds_passed": 6,
-  "status": "scheduled",
+  "status": "shelved",
   "qc_errors": [
    "Round 3: value labels crowded the legend; layout moved down",
    "Round 3: Kalam 1 read as a slash; values switched to Patrick Hand",
@@ -553,7 +553,8 @@
   "thumbnail_offset_ms": 15000,
   "buffer_id": "6b205cbd8e94aac05a3c96d7",
   "scheduled_for": "2026-12-23T09:00:00-05:00",
-  "caption_note": "Buffer caption drops the NBER-peak/above-0.50 sensitivity sentence to fit Instagram 2,200-char limit"
+  "caption_note": "Buffer caption drops the NBER-peak/above-0.50 sensitivity sentence to fit Instagram 2,200-char limit",
+  "shelved_reason": "Dec 15 Analytics: economy-signal topics dropped; Buffer post back to draft"
  },
  {
   "id": "FIRE04",
@@ -598,7 +599,9 @@
    "Independent review: no usable lever in the takeaway; added the $35K line (Vera's money lasted 30 years)",
    "Claim audit: 'none with a positive decade ran out' needed the other side; added '6 of the 10 with a losing decade still lasted'"
   ],
-  "status": "ready",
-  "cover_thumbnail_offset_ms": 15000
+  "status": "scheduled",
+  "cover_thumbnail_offset_ms": 15000,
+  "buffer_id": "6b217c71949e5d0d25b62aa3",
+  "scheduled_for": "2026-12-23T09:00:00-05:00"
  }
 ]
