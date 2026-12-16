@@ -653,8 +653,11 @@
    "Round 5 independent review: send line had no gap above the legend; legend moved down",
    "Round 5 independent review: 'daily closes' for return-built index; added note that 'ended up' includes near-flat years (computed)"
   ],
-  "status": "ready",
+  "status": "scheduled",
   "cover_thumbnail_offset_ms": 15500,
-  "notes": "Timely: S&P figures as of Dec 14, 2026; post before year-end or refresh the 'Where 2026 stands' line. Economy-signal topics were dropped Dec 15; this is a market-history topic, not an economic indicator."
+  "notes": "Timely: S&P figures as of Dec 14, 2026; post before year-end or refresh the 'Where 2026 stands' line. Economy-signal topics were dropped Dec 15; this is a market-history topic, not an economic indicator.",
+  "buffer_id": "6b22ffd995c98ae7d49e656d",
+  "scheduled_for": "2026-12-25T09:00:00-05:00",
+  "caption_note": "Buffer caption: send line replaces \"Save this for reference.\"; 3 niche hashtags (Dec 16 default)"
  }
 ]
