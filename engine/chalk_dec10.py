@@ -46,4 +46,5 @@ elif which == "RET":
         [("Lou", "retired 1974"), ("Ed", "retired 1966")],
         [([o2[-1], 0.0], [G, B], "After 30 years")],
         [("Ed hit 16 years of high inflation", B), ("and flat stocks. Broke by 1991.", B)],
-        "Starting low beat starting high.", lambda x: f"${x/1e6:.2f}M" if x > 0 else "$0", good_at=1, seed=216)
+        "Starting low beat starting high.", lambda x: f"${x/1e6:.2f}M" if x > 0 else "$0", good_at=1, seed=216,
+        send=(sys.argv[2] if len(sys.argv) > 2 else None))
