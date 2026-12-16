@@ -1,0 +1,17 @@
+Since 1926, tobacco stocks kept pace with tech hardware stocks.
+
+$1 in U.S. tobacco stocks in July 1926 grew to about $8,907 after inflation by October 2026, with dividends reinvested. $1 in tech hardware (computers, chips, telecom gear and instruments) grew to about $8,844. Both work out to 9.5% a year. Meanwhile tobacco's slice of the U.S. stock market shrank from 3.6% to 0.5%, and tech hardware's grew from 1.5% to 26.8%.
+
+Dividends closed the gap. On price alone, $1 in tobacco became $56 after inflation, and $1 in tech hardware became $886.
+
+Why it matters: a growing slice of the market was not a reliable guide to what an industry's investors earned. The whole U.S. market returned 7.1% a year after inflation. Of the 30 industries, 12 grew their slice (one, recreation, by a hair): 7 beat the market and 5 trailed it. Of the 18 whose slice shrank, 6 still beat it. And a price chart leaves dividends out. In a taxable account, the dividend-heavy side would have kept less of its edge.
+
+Tobacco and tech hardware were the top two of all 30 industries in this data, and the near-tie depends on the end date: one month earlier, tech hardware was about 21% ahead, and in 2016 tobacco was more than 4 times ahead. Measured at year-ends, the lead changed hands 9 times: tech hardware was ahead at 63 of 100, tobacco at 37. Today the tobacco group is just 5 companies. Software sits in a broad services group in this data (with advertising, staffing and more), which returned 8.0% a year after inflation.
+
+Which industry did you think would win?
+
+⌛ Old Money Lessons: market history, one chart a day.
+Data: Ken French Data Library, value-weighted 30 industry portfolios (CRSP), industries as defined there; CPI from FRED. No taxes or fees.
+Educational only, not financial advice. Past performance does not guarantee future results.
+
+#markethistory #investing #dividends #stockmarket #personalfinance #longterminvesting
