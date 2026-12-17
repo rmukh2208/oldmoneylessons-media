@@ -725,5 +725,60 @@
   "status": "ready",
   "cover_thumbnail_offset_ms": 12000,
   "notes": "Accepted review nits not changed: whole headline lines colored (line 2 blue includes 'kept pace with'); slices and returns share one % axis (labels separate them); source line ~12px under group labels. Mechanism (dividends) overlaps the DIVS Reel (Dec 14, S&P price vs dividends); the point here differs (industry growth vs returns), but space it at least a week from DIVS. Data ends Oct 2026; the near-tie is end-date sensitive and disclosed in the caption. Video carries the send prompt arm; caption ends on a question."
+ },
+ {
+  "id": "AA04",
+  "date": "2026-12-17",
+  "series": "Asset Allocation",
+  "number": "04",
+  "title": "Ivy: 100% stocks. Owen: 60% stocks, 40% bonds. Held 15 to 40 years, Ivy's worst was better.",
+  "point": "Damodaran histretSP 1928 to 2025, calendar-year holds, after inflation, 60/40 = S&P 500 + 10-year Treasuries rebalanced yearly, no fees/taxes, lump sum untouched. Worst real result by hold: 1y -38% (1931) vs -24% (1974); 5y -42% vs -24%; 10y -32% (1999) vs -24% (1972); 14y -21% vs -23% (near tie); 15y -8% vs -15%; 20y +13% (1929) vs -2% (1962). 60/40 worst milder for every hold 1 to 13 years; all-stock worst better for every hold 14 to 40. Deepest year-end real drop 55% (1928 to 1931) vs 35% (1972 to 1974). Stocks ahead in 70 of 79 20-year windows.",
+  "finding": "Which mix had the milder worst case flipped with hold length: the 60/40 for anything up to 13 years, 100% stocks from 15 to 40 years, at the cost of a much deeper fall along the way.",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": 16.0,
+  "people_comparison": true,
+  "non_obvious_test": "Most viewers expect the 60/40 to have the better worst case at every horizon; over 15+ years it did not.",
+  "files": [
+   "queue/daily/2026-12-17-aa04-worst-case-by-hold/AA04_worst_case_by_hold.mp4",
+   "queue/daily/2026-12-17-aa04-worst-case-by-hold/caption.txt",
+   "queue/daily/2026-12-17-aa04-worst-case-by-hold/cover_frame.png",
+   "queue/daily/2026-12-17-aa04-worst-case-by-hold/build_aa04.py",
+   "queue/daily/2026-12-17-aa04-worst-case-by-hold/aa04_data.py",
+   "queue/daily/2026-12-17-aa04-worst-case-by-hold/make_caption.py",
+   "queue/daily/2026-12-17-aa04-worst-case-by-hold/aa04_qc1_recompute.py",
+   "queue/daily/2026-12-17-aa04-worst-case-by-hold/data/histretSP.xls"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-17-aa04-worst-case-by-hold/AA04_worst_case_by_hold.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-17-aa04-worst-case-by-hold/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-17-aa04-worst-case-by-hold/cover_frame.png",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-17-aa04-worst-case-by-hold/build_aa04.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-17-aa04-worst-case-by-hold/aa04_data.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-17-aa04-worst-case-by-hold/make_caption.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-17-aa04-worst-case-by-hold/aa04_qc1_recompute.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-17-aa04-worst-case-by-hold/data/histretSP.xls"
+  ],
+  "caption": "Over every hold of 15 to 40 years since 1928, the worst all-stock stretch still beat the worst 60/40 stretch.\n\nIvy holds 100% stocks (S&P 500 with dividends). Owen holds 60% stocks and 40% 10-year Treasuries, rebalanced every year. We checked every hold of 1 to 40 calendar years, 1928 to 2025, after inflation. Up to 13 years, Owen's worst case was milder: his worst year lost 24% (1974) vs Ivy's 38% (1931), and his worst 5 years lost 24% vs her 42%. At 14 years it was close to a tie (Ivy's worst lost 21%, Owen's 23%). From 15 years on, Ivy's worst was better. Her worst 20 years (1929 to 1948) still ended up 13%. Owen's worst 20 years (1962 to 1981) ended down 2%, while the bonds alone lost 37% after inflation over those years.\n\nWhy it matters: how risky a mix is depends on how long the money stays put. The all-stock worst case only came out ahead for someone who sat through the deeper falls on the way: Ivy's deepest year-end drop was 55% after inflation (end of 1928 to end of 1931), Owen's 35% (end of 1972 to end of 1974).\n\nNotes: U.S. only, one record of 98 years; other countries' stock markets had worse stretches. Long holds overlap, so the 20 to 40 year results rest on a few episodes (1929 to 1932, the 1970s inflation). The worst stretches are different years for each: in Ivy's worst 20 years, Owen made 41%. Over 20 years, Ivy ended ahead of Owen in 70 of 79 start years. Money left untouched, no deposits or withdrawals, no fees or taxes; monthly data or a different bond index would shift the crossover.\n\nSave this: which mix had the milder worst case depended on how long the money stayed invested.\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past performance does not guarantee future results.\n\n#assetallocation #investing #stockmarket #bonds #personalfinance #retirementplanning #markethistory",
+  "qc_rounds_passed": 6,
+  "qc_errors": [
+   "Round 3 visual: 5 bar pairs too narrow, value labels touched ('-38%-24%') and -2% hit a sparkle; cut to 1/10/15/20-year pairs (5-year in caption), added chalk_signal bw_frac/pair_sep/lab_w/vsize for wider pairs and one label size",
+   "Round 3 visual: value labels at different sizes (-8% larger than others); fixed size vsize=31",
+   "Round 2 claim audit: 'sat through losses of up to 42%' understated; 42% was the worst 5-year window, deepest year-end drop was 55% (1928 to 1931)",
+   "Round 2 claim audit: 'because the bonds lost 37%' causal; now 'while the bonds alone lost 37%'",
+   "Round 2 claim audit: '14 years or more' untested beyond 40; now '14 to 40' / '15 to 40'",
+   "Round 5 independent review: caption hook read as an instruction ('Hold for 14 years or more')",
+   "Round 5 independent review: 14-year crossover was a near tie (-21% vs -23%); headline and bulb now say 15 to 40 years, 14 disclosed as close to a tie",
+   "Round 5 independent review: 'Save this for the next time someone calls 60/40 the safe choice' argued a side the data only half supports; now a neutral base-rate line",
+   "Round 5 independent review: 'worst case' could read as a floor; image now says 'worst U.S. result', caption notes U.S.-only and overlapping windows",
+   "Round 5 independent review: worst windows differ by mix (Owen made 41% in Ivy's worst 20 years); added to caption",
+   "Round 5 independent review: deepest drop needs 'year-end' (monthly 1929 to 1932 was deeper)",
+   "Round 5 independent review: closing line 'How long the money sat decided which mix was riskier' overclaimed; now 'Which mix looked safer depended on the hold length.'",
+   "Round 5 independent review: lump sum untouched assumption missing; added to notes",
+   "Round 5 independent review: '60/40' jargon in headline; now '60% stocks, 40% bonds'; repeated sentence cut; 'reset' vs 'rebalanced' unified; send line softened"
+  ],
+  "status": "ready",
+  "cover_thumbnail_offset_ms": 10000,
+  "notes": "Related to FI02 (90/10 vs 60/40 withdrawals) and HOLD (stock holds by length); different point (lump-sum worst case by hold, crossover), but space it at least 3 days from both. Accepted nits not changed: head1 names in white (single-color line; legend and subhead keyed); hashtags after the disclaimer per house caption format; value labels sit above the zero line per chalk template."
  }
 ]

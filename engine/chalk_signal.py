@@ -6,6 +6,7 @@ with reelkit-style bounds on several frames; long text auto-shrinks to fit; each
 ("cheer" with sparkles or "sad" under a rain cloud) so a 'good' and a 'bad' measure can sit side by side.
 make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt, ..., t0=0.6, send=None)
 last_col colors the last line (Dec 12). t0 < 0 starts the first bars growing on frame 1; send replaces the last subtitle line for the last 2.4s (Dec 11 idea lab).
+bw_frac, pair_sep, lab_w (Dec 17): bar width share, gap between paired bars, value-label width (x bar width); vsize= one fixed value-label size for every bar.
 series: [(values, color, pose)]; groups: [(label_top, label_bottom)]."""
 import os, subprocess, numpy as np, matplotlib
 matplotlib.use("Agg")
@@ -18,7 +19,7 @@ CX = (SX0 + SX1) / 2
 
 def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt,
          T=16.0, seed=1, vmax=100.0, frames_at=None, t0=0.6, send=None, head1_col=None, send_col=None, last_col=None,
-         base=800, S=None, legend_y=None, bulb_y=636, last_y=522, vfp=None, sub_gap=38, source=None):
+         base=800, S=None, legend_y=None, bulb_y=636, last_y=522, vfp=None, sub_gap=38, source=None, bw_frac=0.66, pair_sep=1.14, lab_w=1.1, vsize=None):
     fig = plt.figure(figsize=(10.8, 19.2), dpi=100, facecolor=BG)
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 1080); ax.set_ylim(0, 1920); ax.axis("off")
     R = fig.canvas.get_renderer()
@@ -53,7 +54,7 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
     BASE = base; ng = len(groups); ns = len(series); S = S or 300.0 / vmax
     DEPTH = max(0.0, -min(v for sv, _, _ in series for v in sv)) * S
     L([SX0 + 10, SX1 - 10], [BASE, BASE], MUTED, lw=4, amp=1.2)
-    gw = (SX1 - SX0 - 20) / ng; BW = (gw * 0.66) / ns; fs = 0.75
+    gw = (SX1 - SX0 - 20) / ng; BW = (gw * bw_frac) / ns; fs = 0.75
     dyn = []
     def figure(cx, fy, pose, c, s=1.0, bob=0.0):
         arts = []; fy = fy + bob; hr = 17 * s; hip = fy + 42 * s; neck = hip + 40 * s; hc = neck + hr + 2
@@ -106,7 +107,7 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
             if t < ts: continue
             p = ease((t - ts) / GROW)
             for j, (sv, col, pose) in enumerate(series):
-                v = sv[k]; col_ = col[k] if isinstance(col, (list, tuple)) else col; pose_ = pose[k] if isinstance(pose, (list, tuple)) else pose; cx = gx + (j - (ns - 1) / 2) * BW * 1.14; h = v * S * p
+                v = sv[k]; col_ = col[k] if isinstance(col, (list, tuple)) else col; pose_ = pose[k] if isinstance(pose, (list, tuple)) else pose; cx = gx + (j - (ns - 1) / 2) * BW * pair_sep; h = v * S * p
                 if abs(h) > 1:
                     r = Rectangle((cx - BW / 2, BASE), BW, h, color=col_, alpha=0.22, zorder=4); ax.add_patch(r); dyn.append(r)
                     L([cx - BW/2, cx - BW/2, cx + BW/2, cx + BW/2], [BASE, BASE + h, BASE + h, BASE], col_, lw=5, amp=1.6, keep=dyn)
@@ -117,7 +118,7 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
                     arts, head = figure(cx, BASE + max(h, 0), pose_, INK, fs, 8 * abs(np.sin((t - ts) * 4.5)) if good else 0)
                     dyn.extend(arts)
                     dyn.extend(sparkle(cx, head + 8, t, k, fs) if good else cloud(cx + 30, head + 26, t, fs))
-                    txt(cx, head + (62 if good else 84), vfmt(v), 40 if vfp else 36, col_, fp=vfp or HAND, maxw=BW * 1.1, keep=dyn)
+                    txt(cx, head + (62 if good else 84), vfmt(v), vsize or (40 if vfp else 36), col_, fp=vfp or HAND, maxw=(BW * pair_sep * 0.98) if vsize else BW * lab_w, keep=dyn)
         if t >= TK1:
             dyn.extend(bulb(SX0 + 40, bulb_y, 0.9))
             bt = [txt(SX0 + 95, bulb_y + 18 - 60 * i, s_, 38, c, ha="left", keep=dyn) for i, (s_, c) in enumerate(bulb_lines)]
