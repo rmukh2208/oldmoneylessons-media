@@ -118,7 +118,7 @@ def make(out, head1, head2, head2_col, sub, groups, series, bulb_lines, last_lin
     for i in range(N):
         draw(i / FPS); fig.canvas.draw(); pr.stdin.write(fig.canvas.buffer_rgba().tobytes())
     pr.stdin.close(); pr.wait()
-    wav = out + ".wav"; subprocess.run(["python3", os.path.join(os.path.dirname(os.path.abspath(__file__)), "music.py"), str(T), str(seed), wav, str(TK1)], check=True)
+    wav = out + ".wav"; subprocess.run(["python3", os.path.join(os.path.dirname(os.path.abspath(__file__)), os.environ.get("MUSIC_SCRIPT", "music.py")), str(T), str(seed), wav, str(TK1)], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", out + ".mp4"], check=True)
     for tt in (0.05, TK1 - 0.3, T - 0.1):
         draw(tt); fig.savefig(f"{out}_{tt:.1f}.png", facecolor=BG, dpi=50)
