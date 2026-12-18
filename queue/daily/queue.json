@@ -722,9 +722,10 @@
    "Round 5 independent review: passive 'The gap was filled by dividends', off-topic #truefalse hashtag; fixed",
    "Round 3 recheck: new 3-line bulb block overlapped the source line; layout moved and safe-zone check rerun"
   ],
-  "status": "ready",
+  "status": "shelved",
   "cover_thumbnail_offset_ms": 12000,
-  "notes": "Accepted review nits not changed: whole headline lines colored (line 2 blue includes 'kept pace with'); slices and returns share one % axis (labels separate them); source line ~12px under group labels. Mechanism (dividends) overlaps the DIVS Reel (Dec 14, S&P price vs dividends); the point here differs (industry growth vs returns), but space it at least a week from DIVS. Data ends Oct 2026; the near-tie is end-date sensitive and disclosed in the caption. Video carries the send prompt arm; caption ends on a question."
+  "notes": "Accepted review nits not changed: whole headline lines colored (line 2 blue includes 'kept pace with'); slices and returns share one % axis (labels separate them); source line ~12px under group labels. Mechanism (dividends) overlaps the DIVS Reel (Dec 14, S&P price vs dividends); the point here differs (industry growth vs returns), but space it at least a week from DIVS. Data ends Oct 2026; the near-tie is end-date sensitive and disclosed in the caption. Video carries the send prompt arm; caption ends on a question.",
+  "shelved_reason": "Content Dec 18: tobacco/tech near-tie flips with end date; too fragile for a named head-to-head"
  },
  {
   "id": "AA04",
@@ -777,8 +778,9 @@
    "Round 5 independent review: lump sum untouched assumption missing; added to notes",
    "Round 5 independent review: '60/40' jargon in headline; now '60% stocks, 40% bonds'; repeated sentence cut; 'reset' vs 'rebalanced' unified; send line softened"
   ],
-  "status": "ready",
+  "status": "used",
   "cover_thumbnail_offset_ms": 10000,
-  "notes": "Related to FI02 (90/10 vs 60/40 withdrawals) and HOLD (stock holds by length); different point (lump-sum worst case by hold, crossover), but space it at least 3 days from both. Accepted nits not changed: head1 names in white (single-color line; legend and subhead keyed); hashtags after the disclaimer per house caption format; value labels sit above the zero line per chalk template."
+  "notes": "Related to FI02 (90/10 vs 60/40 withdrawals) and HOLD (stock holds by length); different point (lump-sum worst case by hold, crossover), but space it at least 3 days from both. Accepted nits not changed: head1 names in white (single-color line; legend and subhead keyed); hashtags after the disclaimer per house caption format; value labels sit above the zero line per chalk template.",
+  "used_as": "IVY20 (Content re-cut with names), Buffer 6b2570bb6fd6c774bcbc0a8c, Dec 27 9 AM ET"
  }
 ]
