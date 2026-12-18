@@ -782,5 +782,44 @@
   "cover_thumbnail_offset_ms": 10000,
   "notes": "Related to FI02 (90/10 vs 60/40 withdrawals) and HOLD (stock holds by length); different point (lump-sum worst case by hold, crossover), but space it at least 3 days from both. Accepted nits not changed: head1 names in white (single-color line; legend and subhead keyed); hashtags after the disclaimer per house caption format; value labels sit above the zero line per chalk template.",
   "used_as": "IVY20 (Content re-cut with names), Buffer 6b2570bb6fd6c774bcbc0a8c, Dec 27 9 AM ET"
+ },
+ {
+  "id": "MM01",
+  "date": "2026-12-18",
+  "series": "Money at the Movies",
+  "number": "01",
+  "title": "Two Back to the Future trips, 30 years each. A fixed pension lost over half on both.",
+  "point": "CPI-U (CPIAUCNS, ALFRED vintage 2026-12-11) yearly averages 1913 to 2025. Fixed $1,000 a month, buying power in start-year prices: Mae 1955 start $850 / $498 / $249 after 10/20/30 years; Gus 1985 start $706 / $551 / $454. Prices 4.0x 1955 to 1985, 2.2x 1985 to 2015. All 83 thirty-year stretches (starts 1913 to 1995): lost half or more in 62; every start 1932 to 1989 lost half; range $207 (1965) to $833 (1920), median $391.",
+  "finding": "A pension that never rises with prices lost more than half its buying power over 30 years in 62 of 83 stretches since 1913 (every start from 1932 to 1989); the film's 1955 to 1985 jump left $249 of every $1,000, the 1985 to 2015 jump $454.",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": 16.0,
+  "people_comparison": true,
+  "non_obvious_test": "Few viewers know that the same 30-year span cut a fixed income to a quarter in one era and to under half in the 'mild' era, or that Gus lost more in his first 10 years than Mae.",
+  "files": [
+   "queue/daily/2026-12-18-mm01-back-to-the-future/MM01_back_to_the_future.mp4",
+   "queue/daily/2026-12-18-mm01-back-to-the-future/caption.txt",
+   "queue/daily/2026-12-18-mm01-back-to-the-future/cover_frame.png",
+   "queue/daily/2026-12-18-mm01-back-to-the-future/build_mm01.py",
+   "queue/daily/2026-12-18-mm01-back-to-the-future/mm01_data.py",
+   "queue/daily/2026-12-18-mm01-back-to-the-future/make_caption.py",
+   "queue/daily/2026-12-18-mm01-back-to-the-future/mm01_qc1_recompute.py",
+   "queue/daily/2026-12-18-mm01-back-to-the-future/data/CPIAUCNS_alfred_20261211.csv"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-18-mm01-back-to-the-future/MM01_back_to_the_future.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-18-mm01-back-to-the-future/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-18-mm01-back-to-the-future/cover_frame.png",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-18-mm01-back-to-the-future/build_mm01.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-18-mm01-back-to-the-future/mm01_data.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-18-mm01-back-to-the-future/make_caption.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-18-mm01-back-to-the-future/mm01_qc1_recompute.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-18-mm01-back-to-the-future/data/CPIAUCNS_alfred_20261211.csv"
+  ],
+  "caption": "The first two Back to the Future films each jumped 30 years: back to 1955, then ahead to 2015. Prices quadrupled across the first jump and more than doubled across the second.\n\nMae and Gus each get a pension of $1,000 a month that never rises with prices. Mae's starts in 1955, Gus's in 1985. After 30 years, Mae's $1,000 bought what $249 bought in 1955. Gus's bought what $454 bought in 1985. Gus actually lost more in his first 10 years ($706 left vs Mae's $850), but over the next 20 years Mae's fell from $850 to $249.\n\nWhat this means for your money: in the median 30-year stretch, a fixed $1,000 kept the buying power of $391. Since 1913, a fixed income lost half or more of its buying power in 62 of 83 stretches of 30 years. Every stretch that began from 1932 to 1989 lost at least half; 1990 and 1991 starts kept just over half ($505 and $503). The full range was $207 (1965 start) to $833 (1920 start: it began at a price peak, and prices fell in many years of the 1920s and 1930s). Social Security benefits get a yearly cost-of-living adjustment (automatic since 1975). A pension or annuity without a cost-of-living adjustment works like Mae's and Gus's, so that adjustment is the thing to look for.\n\nNotes: U.S. consumer price index (CPI-U), yearly averages, 1913 to 2025 (2025 averages 11 months; October 2025 was never published). Buying power is in the prices of the year each pension started. The 83 stretches overlap, so they are not 83 separate tests. No taxes. The films supply the years only. Past inflation does not predict future inflation.\n\nSave this: after 30 years, a fixed $1,000 a month bought what $207 to $833 bought when it started.\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice.\n\n#inflation #retirement #pension #personalfinance #moneyatthemovies #backtothefuture #markethistory",
+  "qc_errors_caught": 15,
+  "qc_notes": "Visual 4 ($ parsed as math text, bars hit legend, year sub-labels hit source line, last line too small; then headline/bulb auto-shrink after rewording), claim audit 3 (unsupported 'mattered as much as' line, Social Security COLA can be zero, deflation years), independent review 8 (headline 'jumped 30 years twice' not literal, 'ended up buying $207' save line, dangling 'one', disclaimer placement, 1946 start looked picked (true run 1932 to 1989), 4x ambiguity, weak money beat, overlap and 11-month 2025 notes).",
+  "spacing": "Space 3+ days from the Dec 17 bonds-after-inflation Reel (inflation theme, different point).",
+  "status": "ready"
  }
 ]
