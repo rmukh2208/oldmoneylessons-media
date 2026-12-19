@@ -820,6 +820,7 @@
   "qc_errors_caught": 15,
   "qc_notes": "Visual 4 ($ parsed as math text, bars hit legend, year sub-labels hit source line, last line too small; then headline/bulb auto-shrink after rewording), claim audit 3 (unsupported 'mattered as much as' line, Social Security COLA can be zero, deflation years), independent review 8 (headline 'jumped 30 years twice' not literal, 'ended up buying $207' save line, dangling 'one', disclaimer placement, 1946 start looked picked (true run 1932 to 1989), 4x ambiguity, weak money beat, overlap and 11-month 2025 notes).",
   "spacing": "Space 3+ days from the Dec 17 bonds-after-inflation Reel (inflation theme, different point).",
-  "status": "ready"
+  "status": "used",
+  "used_as": "MAE55 (Content re-cut), Buffer 6b26c232cdca2b4c2a2a8f25, Dec 28 9 AM ET"
  }
 ]
