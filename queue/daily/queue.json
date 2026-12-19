@@ -822,5 +822,44 @@
   "spacing": "Space 3+ days from the Dec 17 bonds-after-inflation Reel (inflation theme, different point).",
   "status": "used",
   "used_as": "MAE55 (Content re-cut), Buffer 6b26c232cdca2b4c2a2a8f25, Dec 28 9 AM ET"
+ },
+ {
+  "id": "PT03",
+  "date": "2026-12-19",
+  "series": "Population Trends",
+  "number": "03",
+  "title": "Dee took Social Security at 62. Vic waited until 70. Vic's total pulled ahead just after age 80.",
+  "point": "SSA 2023 period life table (table4c6, 2026 Trustees Report) + SSA rules for people born 1960+ (FRA 67, 70% at 62, 8%/yr credits, 124% at 70). $2,000 full benefit: Dee $1,400, Vic $2,480 a month, today's dollars. Totals if both die at 75/80/85/90: $218K/$302K/$386K/$470K vs $149K/$298K/$446K/$595K. Break-even 80.37 (no return). Of people alive at 62, past the break-even: men 60%, women 71% (past 80: 61.5%, 72%). Survival-weighted, no return: waiting paid 11% more (men), 18% (women). With early checks earning 2% real: break-even about 83 (52% men, 63% women); 3%: about 84 (46%, 57 to 58%).",
+  "finding": "Waiting from 62 to 70 for Social Security broke even in total checks at about age 80, and about 6 in 10 men and 7 in 10 women who reach 62 live past 80 (2023 death rates); invested early checks push the break-even to about 83 or 84.",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": 16.0,
+  "people_comparison": true,
+  "non_obvious_test": "Most viewers see Dee's 8-year head start ($134K by 70) and guess early claiming collects more, or assume few live long enough for waiting to pay; in fact most 62-year-olds live past the break-even.",
+  "files": [
+   "queue/daily/2026-12-19-pt03-claim-62-vs-70/PT03_claim_62_vs_70.mp4",
+   "queue/daily/2026-12-19-pt03-claim-62-vs-70/caption.txt",
+   "queue/daily/2026-12-19-pt03-claim-62-vs-70/cover_frame.png",
+   "queue/daily/2026-12-19-pt03-claim-62-vs-70/build_pt03.py",
+   "queue/daily/2026-12-19-pt03-claim-62-vs-70/pt03_data.py",
+   "queue/daily/2026-12-19-pt03-claim-62-vs-70/make_caption.py",
+   "queue/daily/2026-12-19-pt03-claim-62-vs-70/pt03_qc1_recompute.py"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-19-pt03-claim-62-vs-70/PT03_claim_62_vs_70.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-19-pt03-claim-62-vs-70/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-19-pt03-claim-62-vs-70/cover_frame.png",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-19-pt03-claim-62-vs-70/build_pt03.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-19-pt03-claim-62-vs-70/pt03_data.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-19-pt03-claim-62-vs-70/make_caption.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-19-pt03-claim-62-vs-70/pt03_qc1_recompute.py"
+  ],
+  "caption": "Dee took Social Security at 62. Vic waited until 70, so he got no checks for 8 years. His total still pulled ahead just after age 80, and most people who reach 62 live past 80.\n\nBoth have the same full benefit of $2,000 a month at 67, in today's dollars. Claiming at 62 pays 70% of it for life: $1,400. Waiting past 67 adds 8% a year, so at 70 it's $2,480. By 70, Dee has collected $134K and Vic nothing. Vic's bigger checks close that gap at about 80 years and 4 months. If both die at 75, Dee is ahead $218K to $149K. If both live to 90, Vic is ahead $595K to $470K.\n\nWhy it matters: at 2023 death rates, about 6 in 10 men and 7 in 10 women who reach 62 live past that age. The average 62-year-old man lives to about 82, the average woman to about 85. Weighted by the odds of living to each age, and with no investment return, waiting to 70 would have paid about 11% more in total for a man and 18% more for a woman. The trade-off shifts if the early checks are invested: at a 2% yearly return after inflation, the break-even moves to about 83 (reached by about half of men and 6 in 10 women who reach 62); at 3%, about 84 (fewer than half of men and under 6 in 10 women).\n\nAt what age did your parents or grandparents claim? 👇\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice.\n\nNotes: rules for people born in 1960 or later (full retirement age 67). Period life table built from one year's death rates (2023); if older-age death rates keep falling, real lifespans come out longer. Totals leave out taxes, the earnings limit for people who claim early and keep working, and spousal and survivor benefits (when the higher earner waits, a surviving spouse's check is bigger too). Assumes benefits are paid as scheduled; an across-the-board cut would shrink both totals. Waiting also works like insurance: it buys a bigger inflation-adjusted check for whoever lives longest, and the years before 70 have to be paid for some other way. These are national averages; health and family history move any one person's odds a lot.\nSources: Social Security Administration: 2023 period life table (Office of the Chief Actuary, 2026 Trustees Report), Benefits Planner (born 1960 or later), and early or late retirement credits.\n\n#socialsecurity #retirement #retirementplanning #lifeexpectancy #personalfinance #demographics",
+  "qc_errors_caught": 14,
+  "qc_notes": "Visual (4): closer breached the bottom safe line; tall value labels crowded the legend; bulb lines crowded the source line; recheck: subtitle line 2 auto-shrank smaller than line 1. Data recheck (1): yearly survival weighting overstated the gain (12%/19%, monthly 11%/18%). Independent review (9): women's 2% share 64% was method-dependent (63%) and break-evens falsely precise, now whole years and robust shares; 'What this means for your money' and 'Send this to someone deciding when to claim' read as personal advice; value labels touched ($386K$446K); subtitle 'by the age each one dies' read as different ages; headline 'about 80' vs the 80 bars still showing Dee ahead, now 'just after'; closer and weighted claim lacked the no-investment-return assumption; longevity-insurance and funding-the-gap caveat missing; 'waited to'/'got nothing' wording.",
+  "spacing": "Checked at 0.1s, 2.5s, 5.5s, 12s and 15.5s: labels separated, every line inside the Reels safe zone (built-in check), subtitle lines equal size.",
+  "status": "ready",
+  "used_as": null,
+  "scheduling_note": "Space 3+ days from other retirement-longevity posts (PT02 live to 90 went Dec 12). Pairs well with any Social Security or retirement-income news."
  }
 ]
