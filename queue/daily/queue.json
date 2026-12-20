@@ -858,8 +858,8 @@
   "qc_errors_caught": 14,
   "qc_notes": "Visual (4): closer breached the bottom safe line; tall value labels crowded the legend; bulb lines crowded the source line; recheck: subtitle line 2 auto-shrank smaller than line 1. Data recheck (1): yearly survival weighting overstated the gain (12%/19%, monthly 11%/18%). Independent review (9): women's 2% share 64% was method-dependent (63%) and break-evens falsely precise, now whole years and robust shares; 'What this means for your money' and 'Send this to someone deciding when to claim' read as personal advice; value labels touched ($386K$446K); subtitle 'by the age each one dies' read as different ages; headline 'about 80' vs the 80 bars still showing Dee ahead, now 'just after'; closer and weighted claim lacked the no-investment-return assumption; longevity-insurance and funding-the-gap caveat missing; 'waited to'/'got nothing' wording.",
   "spacing": "Checked at 0.1s, 2.5s, 5.5s, 12s and 15.5s: labels separated, every line inside the Reels safe zone (built-in check), subtitle lines equal size.",
-  "status": "ready",
-  "used_as": null,
+  "status": "used",
+  "used_as": "PT03 Dee vs Vic (Content re-cut), Buffer 6b2813d078d95f3ab205213e, Dec 29 9 AM ET",
   "scheduling_note": "Space 3+ days from other retirement-longevity posts (PT02 live to 90 went Dec 12). Pairs well with any Social Security or retirement-income news."
  }
 ]
