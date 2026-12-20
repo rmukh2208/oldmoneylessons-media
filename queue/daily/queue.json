@@ -861,5 +861,45 @@
   "status": "used",
   "used_as": "PT03 Dee vs Vic (Content re-cut), Buffer 6b2813d078d95f3ab205213e, Dec 29 9 AM ET",
   "scheduling_note": "Space 3+ days from other retirement-longevity posts (PT02 live to 90 went Dec 12). Pairs well with any Social Security or retirement-income news."
+ },
+ {
+  "id": "ES03",
+  "date": "2026-12-20",
+  "series": "Economic Signals",
+  "number": "03",
+  "title": "Ivy and Jo sold stocks at 8 yield curve inversions. Ivy bought back 7 months sooner: 2.7x as much money.",
+  "point": "Yield curve = GS10 minus TB3MS (monthly averages, FRED via ALFRED Dec 20). New inversion = negative month after 12+ months with none: 1966, 1969, 1973, 1978, 2000, 2006, 2019, 2022. $10K in CRSP all U.S. stocks (Ken French, through Oct 2026) from Jan 1966, after CPI-U. Ivy: T-bills 17 months after each new inversion, Jo: 24 months, Hal holds. Real: Ivy $759K, Hal $442K, Jo $278K (Ivy/Jo 2.73x, Ivy +72% vs Hal, Jo -37%). Every wait 1 to 36 months: 21 beat holding (7 by under 4%), 15 trailed; 17 best, 24 worst. Gap rule sensitivity: 9 signals (6-month gap) Ivy +131%, Jo -32%; 7 signals (24-month gap) beat count drops to 10. Signal record: 6 of 8 within 2 years before a recession (6 to 17 months), 1966 40 months, 2022 none NBER-dated so far; 1990 recession had no monthly inversion.",
+  "finding": "Selling at every new yield curve inversion since 1966 beat holding or lost badly depending only on how long you waited: back after 17 months ended 72% ahead of holding, after 24 months 37% behind; of 36 waits, 21 beat holding (7 barely) and 15 trailed.",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": 16.0,
+  "people_comparison": true,
+  "non_obvious_test": "Viewers expect a famous recession signal to either work or not; the surprise is that two people using the same 8 signals got opposite results from a 7-month difference in one setting.",
+  "files": [
+   "queue/daily/2026-12-20-es03-yield-curve-wait/ES03_yield_curve_wait.mp4",
+   "queue/daily/2026-12-20-es03-yield-curve-wait/caption.txt",
+   "queue/daily/2026-12-20-es03-yield-curve-wait/cover_frame.png",
+   "queue/daily/2026-12-20-es03-yield-curve-wait/build_es03.py",
+   "queue/daily/2026-12-20-es03-yield-curve-wait/es03_data.py",
+   "queue/daily/2026-12-20-es03-yield-curve-wait/make_caption.py",
+   "queue/daily/2026-12-20-es03-yield-curve-wait/es03_qc1_recompute.py",
+   "queue/daily/2026-12-20-es03-yield-curve-wait/data/"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-20-es03-yield-curve-wait/ES03_yield_curve_wait.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-20-es03-yield-curve-wait/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-20-es03-yield-curve-wait/cover_frame.png",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-20-es03-yield-curve-wait/build_es03.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-20-es03-yield-curve-wait/es03_data.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-20-es03-yield-curve-wait/make_caption.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-20-es03-yield-curve-wait/es03_qc1_recompute.py"
+  ],
+  "caption": "Ivy and Jo sold their stocks each of the 8 times the yield curve newly inverted since 1966, the famous recession alarm. Ivy bought back after 17 months, Jo after 24. Ivy ended with 2.7x as much as Jo.\n\nOn one common measure, the curve inverts when the 10-year Treasury rate drops below the 3-month rate. In monthly averages, a new inversion (the first in a year or more) started in 1966, 1969, 1973, 1978, 2000, 2006, 2019 and 2022. All three start with $10,000 in U.S. stocks in January 1966. Ivy and Jo move to Treasury bills at each new inversion; Hal never sells. After inflation, Ivy has $759K, Jo $278K and Hal $442K. Jo's extra 7 months out mostly landed on rising markets: stocks beat T-bills in 6 of those 8 stretches, including the 1975 rebound. Ivy's lead came mostly from sitting out 1969 to 1970, 1973 to 1974 and 2000 to 2001.\n\nWhy it matters: a timing rule built on a handful of signals can look brilliant or costly depending on one setting. Of every wait from 1 to 36 months, 21 ended ahead of just holding (7 by under 4%, before taxes and costs) and 15 behind. Ivy's was the best, Jo's the worst. As an alarm, 6 of the 8 inversions came within 2 years before a recession (the 2020 one set off by the pandemic), the 1966 one 40 months before, and the 2022 one has no NBER-dated recession so far.\n\nWhich market alarm do you hear about most? 👇\n\nPast signals, not a forecast.\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past performance does not guarantee future results.\n\nNotes: monthly data, Jan 1966 to Oct 2026. Counting the late-1980 re-inversion too (9 signals), Ivy ends 131% ahead of Hal, Jo 32% behind. No inversion in monthly averages before the 1990 recession. No taxes or trading costs.\nSources: FRED (GS10, TB3MS, CPI-U, NBER recessions); Ken French Data Library (CRSP, T-bills).\n\n#yieldcurve #recession #investing #stockmarket #economichistory #personalfinance #economics",
+  "qc_errors_caught": 19,
+  "qc_notes": "Round 3 visual: last line crossed safe zone; source line hit bulb line; $759K label crowded legend; send line replaced the bar definition; Kalam '1' (new bulb_fp=); headline auto-shrank. Round 5 independent review (2 passes): caption 2,497 chars over IG 2,200 limit; 'inverted in 1966...' not literal (new inversions only); frames could read as endorsing timing (added 'no taxes or fees' and '7 by under 4%'); 'landed on rebounds' (2 of 8 were declines); 2020 recession pandemic note; NBER-dated wording; '2.7x more' ambiguous; send line crammed; source line tight; CTA implied 'foolproof'; #markettiming. Known limit: names in bulb lines stay white (chalk_signal draws one color per line).",
+  "spacing": "checked frames 0.1s, 2.5s, 7s, 15.9s at full size",
+  "status": "ready",
+  "used_as": null,
+  "scheduling_note": "Economic Signals; Dec 15 Analytics dropped pure economy-signal topics, so this one is built as a two-person market-timing story with dollar payoffs. Space 3+ days from the Dec 18 Sam vs Cal (stay vs cash) Reel."
  }
 ]
