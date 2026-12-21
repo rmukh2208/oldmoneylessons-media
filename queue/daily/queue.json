@@ -901,5 +901,70 @@
   "status": "ready",
   "used_as": null,
   "scheduling_note": "Economic Signals; Dec 15 Analytics dropped pure economy-signal topics, so this one is built as a two-person market-timing story with dollar payoffs. Space 3+ days from the Dec 18 Sam vs Cal (stay vs cash) Reel."
+ },
+ {
+  "id": "FIRE05",
+  "date": "2026-12-21",
+  "series": "Early Retirement (FIRE)",
+  "number": "05",
+  "title": "Flo started at $50K a year, Wes at $40K. In all 59 start years, Flo spent less in total.",
+  "point": "Damodaran histretSP (retrieved Dec 21), 1928 to 2025, real returns, $1M 60/40 (S&P 500 + 10-year Treasuries) rebalanced yearly, start-of-year spending, 40-year retirements starting 1928 to 1986 (59), no fees/taxes. Wes: fixed $40K real, ran out 9 of 59. Flo: $50K, cut 10% after every year the mix lost money after inflation, never raised back: ran out 0, spent less in total in 59 of 59 (median $1.19M vs $1.60M), typical spending $50K/$36K/$16K at years 1/10/40 (low $11K), below $40K by year 10, left median $2.02M vs $1.40M. 8 to 14 losing years per 40 (median 12). Robustness: one-year 10% cut from $50K ran out 24 vs 27 no cuts; 5% permanent cuts ran out 8 and beat Wes in 12; 30 years Flo spent more in only 2 of 69; 40/80/100% stocks Flo less in 58+ of 59.",
+  "finding": "A cut-only flexible spending rule (start 5%, cut 10% after each losing year, never raise) never ran out over 40 years but spent less in total than a fixed 4% in all 59 historical starts, because about 12 cuts compounded; a one-year cut barely protected at all.",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": 16.0,
+  "people_comparison": true,
+  "non_obvious_test": "Most viewers would guess the retiree who starts 25% higher and never runs out also spends more; she spent less in every start year.",
+  "files": [
+   "queue/daily/2026-12-21-fire05-flex/FIRE05_flex_spending.mp4",
+   "queue/daily/2026-12-21-fire05-flex/caption.txt",
+   "queue/daily/2026-12-21-fire05-flex/cover_frame.png",
+   "queue/daily/2026-12-21-fire05-flex/build_fire05.py",
+   "queue/daily/2026-12-21-fire05-flex/fire05_data.py",
+   "queue/daily/2026-12-21-fire05-flex/make_caption.py",
+   "queue/daily/2026-12-21-fire05-flex/fire05_qc1_recompute.py",
+   "queue/daily/2026-12-21-fire05-flex/explore.py",
+   "queue/daily/2026-12-21-fire05-flex/data/"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-21-fire05-flex/FIRE05_flex_spending.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-21-fire05-flex/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-21-fire05-flex/cover_frame.png"
+  ],
+  "caption": "Flo started at $50K a year and never ran out of money. Wes's $40K ran out in 9 of 59 start years. Flo still spent less in total in all 59.\n\nBoth retire with $1M in 60% S&P 500 and 40% 10-year Treasuries. Wes takes $40K a year, raised with inflation. Flo starts at $50K, cuts 10% after every year her mix lost money after inflation, and never raises it back. We ran both through all 59 forty-year retirements starting 1928 to 1986.\n\nA 40-year retirement had 8 to 14 losing years (typically 12), and each cut that followed stuck. Flo's typical spending fell below Wes's $40K by year 10 and was $16K by year 40 (as low as $11K). Over 40 years she spent a typical $1.19M vs $1.60M for Wes, and less than Wes even in the 9 where he ran out. She left a typical $2.02M unspent, vs $1.40M for Wes.\n\nWhy it matters: in these tests, how a cut worked mattered more than whether there was one. Flo's cuts only went down, so her budget kept shrinking. Many published guardrail rules also raise spending after good years; hers never did. A one-year 10% cut that came back the next year barely helped: starting at $50K it ran out in 24 of 59, vs 27 with no cuts. A 5% version of her rule, also from $50K, ran out in 8 of 59 and spent more than Wes in 12.\n\nWhich matters more to you: never running out, or a budget that holds steady?\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past returns don't guarantee future results.\nNotes: real (after-inflation) annual returns, spending taken at the start of each year, rebalanced yearly, no fees or taxes. Losing year = the 60/40 mix's return after inflation was below zero. Typical = median of the 59 start years. Wes's totals include his last partial year. Over 30 years instead of 40, Flo's total beat Wes's in only 2 of 69. With 40%, 80% or 100% stocks, Flo spent less in at least 58 of 59. Flo and Wes are illustrations; the returns are real.\nSource: Damodaran (NYU Stern) annual returns 1928 to 2025, S&P 500 with dividends and 10-year Treasuries, adjusted with CPI.\n\n#retirement #fire #earlyretirement #4percentrule #retirementplanning #investing #moneylessons",
+  "qc_errors_caught": [
+   "Visual: legend collided with value labels (bars shrunk, legend moved)",
+   "Visual: $36K/$40K value labels touched (4 groups cut to 3, wider pair gap)",
+   "Visual: send line crammed above the legend",
+   "Visual: subtitle descenders crowded the next line",
+   "Visual: closer crossed the bottom safe line (check_safe stop)",
+   "Visual: source line crowded the bulb line",
+   "Claim audit: 'losing year' undefined on screen; added definition line",
+   "Claim audit: 'cuts gave full protection' scoped to these tests",
+   "Independent review: cut-only rule vs guardrail rules not disclosed (strawman); caption line added, send line reworded",
+   "Independent review: Wes's leftover $1.40M missing",
+   "Independent review: Flo's worst year-40 spending ($11K) hidden",
+   "Independent review: 'Wes ran out 9 times' read as one person; now 'in 9 of 59 start years'",
+   "Independent review: '59 retirements' unexplained; headline 'start years' plus a 1928 to 1986 line",
+   "Independent review: Wes's year-40 bar hid the 9 at $0; note added under Year 40",
+   "Independent review: 'each cut stuck' vs 11 typical cuts; now 'each cut that followed stuck'",
+   "Independent review: 5% sentence lacked the start amount, then read as Flo running out (contradiction)",
+   "Independent review: stock construction 'the details decide what it costs'",
+   "Independent review: partial-year counting undisclosed (1966 gap $25K vs $2K)",
+   "Independent review: '$1.60M' missing 'for Wes'; tense switch 'never does'",
+   "Independent review: Wes $0 note sat too close to the source line"
+  ],
+  "status": "ready",
+  "notes": "Space 3+ days from FIRE03 (cash cushion) and SAFE (20/80) Reels. Silent original bed from chalk_signal; a trending sound could help."
+ },
+ {
+  "id": "REUSE_PT02",
+  "date": "2026-12-21",
+  "series": "Population Trends",
+  "status": "reuse-candidate",
+  "post": "Buffer 6b1f0b185f81751efe2e5f55, PT02 'Ray, 65, planned his money to last to 76. About 1 in 4 men his age live to 90.' stick Reel (sent Dec 21 9:12am ET)",
+  "metrics": "reach 119, views 146, saves 1, shares 0, avg watch 5.63s (~8h of data); 8.4 (saves+shares)/1k reach, the first save on any post",
+  "suggestion": "Turn into a carousel within 2 weeks (slide 1 hook: 76 at birth vs 1 in 4 to 90; slide 2 survival to 80/85/90/95 for 65-year-old men and women; slide 3 what it means for how long money must last, with the FIRE 4% run-out base rates by horizon). Top 20% is based on only 2 posts with any saves or shares.",
+  "format": "carousel"
  }
 ]
