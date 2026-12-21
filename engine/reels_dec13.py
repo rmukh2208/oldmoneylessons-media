@@ -12,7 +12,7 @@ if w == "WD5":
         [([f4, f5], [chalk.GOOD, chalk.BAD], "Ran out of money")],
         [(f"Out of {n} retirements, one extra", chalk.SUN), (f"percent took failures from {f4} to {f5}.", chalk.SUN)],
         "The last 1% did most of the damage.", lambda v: f"{v:.0f} of {n}", good_at=10, lower_better=True, seed=511,
-        send="Tag the friend planning to spend 5% a year.")
+        send="Send this to someone planning to spend 5% a year.")
 if w == "START20":
     r = []
     for s in range(1928, 2025 - 20 + 2):
