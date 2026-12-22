@@ -1,0 +1,16 @@
+Ned and Lou both bought 10-year Treasuries paying 5.28%. Only Lou beat inflation.
+
+The 10-year yield is back near 5% (5.02% on Dec 21). Ned bought in August 1967. Prices rose 6.2% a year over the next 10 years, so his yield trailed inflation by about 0.9 points a year. With the interest reinvested, his $10,000 ended up buying what $9,157 did in 1967. Lou bought in March 2002 at the same 5.28%. Inflation ran 2.5% a year, and his $10,000 grew to $13,039 in 2002 dollars.
+
+Since April 1953, the 10-year yield averaged 4.5% to 5.5% in 88 months. In 63 of them, the yield beat the next 10 years of inflation, by up to 3.5 points a year. All 25 that lost were bought 1965 to 1968 as inflation climbed, trailing by up to 1.5. The months cluster in about five stretches of history, so it's a few decades of evidence, not 88 separate tests.
+
+5% wasn't special: across every month at any yield, 76% beat the inflation that followed, about the same as this group's 72%. A 5.02% bond beats inflation only if prices rise less than about that a year for 10 years. TIPS (inflation-protected Treasuries) adjust their principal with CPI, but their fixed rate is usually lower, so in a low-inflation decade like Lou's a regular Treasury can come out ahead.
+
+Which would you rather lock in: a fixed rate, or a smaller rate plus inflation?
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past returns don't guarantee future results.
+Notes: yield = monthly average 10-year constant-maturity yield (approximates a bond bought that month); inflation = CPI-U, not seasonally adjusted, per year over 10 years; points = yield minus inflation; purchases April 1953 to November 2016. Dollars assume interest reinvested at the purchase yield, before taxes. Other ranges: at 4.75% to 5.25%, 27 of 41 months beat inflation; at 4% to 6%, 148 of 213 (losers bought 1964 to 1968 and 1971 to 1972). Of all same-yield pairs, Ned and Lou sit closest to their group's median. Illustrations; real data.
+Source: FRED (St. Louis Fed) GS10 and DGS10, BLS CPI-U via FRED.
+
+#interestrates #bonds #treasury #inflation #investing #personalfinance #moneylessons

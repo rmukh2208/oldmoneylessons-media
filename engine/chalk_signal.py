@@ -7,7 +7,7 @@ with reelkit-style bounds on several frames; long text auto-shrinks to fit; each
 make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt, ..., t0=0.6, send=None)
 last_col colors the last line (Dec 12). t0 < 0 starts the first bars growing on frame 1; send replaces the last subtitle line for the last 2.4s (Dec 11 idea lab).
 bw_frac, pair_sep, lab_w (Dec 17): bar width share, gap between paired bars, value-label width (x bar width); vsize= one fixed value-label size for every bar. bulb_fp= font for bulb lines (Dec 20: Patrick Hand so '1' doesn't read as a slash).
-series: [(values, color, pose)]; groups: [(label_top, label_bottom)]."""
+series: [(values, color, pose)]; groups: [(label_top, label_bottom)]. group_cols= (Dec 22) colors each top group label (person colors)."""
 import os, subprocess, numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -19,7 +19,7 @@ CX = (SX0 + SX1) / 2
 
 def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, last_line, vfmt,
          T=16.0, seed=1, vmax=100.0, frames_at=None, t0=0.6, send=None, head1_col=None, send_col=None, last_col=None,
-         base=800, S=None, legend_y=None, bulb_y=636, last_y=522, vfp=None, sub_gap=38, source=None, bw_frac=0.66, pair_sep=1.14, lab_w=1.1, vsize=None, bulb_fp=None, source_dy=80):
+         base=800, S=None, legend_y=None, bulb_y=636, last_y=522, vfp=None, sub_gap=38, source=None, bw_frac=0.66, pair_sep=1.14, lab_w=1.1, vsize=None, bulb_fp=None, source_dy=80, group_cols=None):
     fig = plt.figure(figsize=(10.8, 19.2), dpi=100, facecolor=BG)
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 1080); ax.set_ylim(0, 1920); ax.axis("off")
     R = fig.canvas.get_renderer()
@@ -94,7 +94,7 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
         return arts
     for k, (la, lb) in enumerate(groups):   # static group labels
         gx = SX0 + 10 + gw * k + gw / 2
-        txt(gx, BASE - DEPTH - 38, la, 32, INK, fp=HAND2, maxw=gw - 10)
+        txt(gx, BASE - DEPTH - 38, la, 32, (group_cols[k] if group_cols else INK), fp=HAND2, maxw=gw - 10)
         if lb: txt(gx, BASE - DEPTH - 74, lb, 25, MUTED, fp=HAND2, maxw=gw - 10)
     if source: txt(CX, BASE - DEPTH - source_dy, source, 23, MUTED, fp=HAND2)
     T0 = t0; STEP = min(1.0, 5.4 / ng); GROW = 0.55; TK1 = T0 + STEP * ng + 0.8; TK2 = TK1 + 1.8
