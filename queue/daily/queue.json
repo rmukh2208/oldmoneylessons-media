@@ -954,8 +954,9 @@
    "Independent review: '$1.60M' missing 'for Wes'; tense switch 'never does'",
    "Independent review: Wes $0 note sat too close to the source line"
   ],
-  "status": "ready",
-  "notes": "Space 3+ days from FIRE03 (cash cushion) and SAFE (20/80) Reels. Silent original bed from chalk_signal; a trending sound could help."
+  "status": "used",
+  "notes": "Space 3+ days from FIRE03 (cash cushion) and SAFE (20/80) Reels. Silent original bed from chalk_signal; a trending sound could help.",
+  "used_as": "FIRE05 Buffer 6b2ab6f6c97acf3c10c4c54a, Dec 31 9 AM"
  },
  {
   "id": "REUSE_PT02",
