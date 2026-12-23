@@ -1,0 +1,18 @@
+In years U.S. prices rose 5% or more, stocks lost to inflation 12 times out of 19. Held 15 years from those same starts, they beat it 17 out of 17.
+
+Prices rose 3.7% in the 12 months to November, below the 5% line used here. Since 1927, U.S. prices (CPI) rose 5% or more in 19 calendar years, clustered in 1941 to 1951, 1969 to 1981, 1990 and 2021 to 2022. In those years, U.S. stocks with dividends reinvested lost to inflation 12 times. Across all 19, the typical year ended about 5% behind inflation; 1974 was 36% behind. In the other 80 years, stocks beat inflation 59 times.
+
+Held longer from the start of those same years: 14 of 18 beat inflation over 5 years, 14 of 17 over 10 (the 3 that didn't began 1969, 1970 and 1973) and 17 of 17 over 15, typically 9.6% a year after inflation. The closest call, January 1969, beat it by just 0.5% a year. From any start year 1927 to 2011, 82 of 85 15-year holds beat inflation (typically 7.7% a year).
+
+One catch: nobody knows on January 1 that a 5%+ year is coming. Buying the January after a 5%+ year instead beat inflation 12 of 19 times over 1 year and 17 of 17 over 15.
+
+Why it matters: money in stocks during a spike year trailed inflation 12 times in 19; money left 15 years never trailed from these starts (at a 4% cutoff, 1 of 23 did: 1968, by a hair). The starts overlap in a few stretches, so it's a handful of episodes, and it's U.S. data only; other countries may differ.
+
+Before this, would you have called stocks an inflation hedge?
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past returns don't guarantee future results.
+Notes: stocks = all U.S. stocks (CRSP value-weighted, via Ken French), dividends reinvested, no taxes or fees. Inflation = CPI-U, not seasonally adjusted, December to December. "Typical" = median. 2021 and 2022 starts are too recent for longer holds. At a 6% cutoff: 6 of 17 years beat inflation, 15 of 15 over 15 years. The S&P 500 (Damodaran) gives the same counts except 13 of 18 at 5 years.
+Source: Ken French Data Library (CRSP), BLS CPI-U via FRED.
+
+#inflation #stockmarket #investing #personalfinance #markethistory #longterminvesting

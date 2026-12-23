@@ -1014,5 +1014,45 @@
   ],
   "status": "ready",
   "spacing_note": "Space 3+ days from MM01 (fixed pension vs inflation, Dec 18) and IR02; timely while the 10-year sits near 5%."
+ },
+ {
+  "id": "TF08",
+  "date": "2026-12-23",
+  "series": "True or False",
+  "number": "08",
+  "title": "Years prices rose 5%+: stocks lost to inflation 12 of 19. Held 15 years: beat inflation 17 of 17.",
+  "point": "Ken French F-F factors (CRSP 202610, Mkt-RF + RF) and CPI-U NSA (ALFRED vintage Dec 11), calendar years 1927 to 2025. 19 years with Dec-to-Dec CPI >= 5%. Holds start Jan 1 of those years: beat inflation 7 of 19 (1 yr), 14 of 18 (5), 14 of 17 (10; losers 1969, 1970, 1973), 17 of 17 (15; closest 1969 +0.5%/yr). Median spike year -5.2% real; 1974 -35.7%. Other 80 years beat 59. Hindsight-free (buy the January after): 12 of 19 at 1 yr, 17 of 17 at 15. All 15-year starts 82 of 85 (median 7.7%). Cutoffs: 4% 12/25 and 22/23 (1968 -0.03%/yr); 6% 6/17 and 15/15. Damodaran S&P 500 same except 13/18 at 5 yrs. Nov 2026 CPI yoy 3.7%.",
+  "finding": "In the 19 U.S. years since 1927 when prices rose 5% or more, stocks lost to inflation in 12; held 15 years from the start of those same years, they beat inflation all 17 times (typically 9.6% a year after inflation).",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": 16.0,
+  "people_comparison": false,
+  "non_obvious_test": "Most viewers assume stocks either do or don't hedge inflation; the answer flips with the hold length (7 of 19 in the spike year vs 17 of 17 over 15 years).",
+  "files": [
+   "queue/daily/2026-12-23-tf08-stocks-inflation/TF08_stocks_vs_inflation.mp4",
+   "queue/daily/2026-12-23-tf08-stocks-inflation/caption.txt",
+   "queue/daily/2026-12-23-tf08-stocks-inflation/cover_frame.png",
+   "queue/daily/2026-12-23-tf08-stocks-inflation/build_tf08.py",
+   "queue/daily/2026-12-23-tf08-stocks-inflation/tf08_data.py",
+   "queue/daily/2026-12-23-tf08-stocks-inflation/make_caption.py",
+   "queue/daily/2026-12-23-tf08-stocks-inflation/tf08_qc1_recompute.py",
+   "queue/daily/2026-12-23-tf08-stocks-inflation/explore_biggest_industry.py",
+   "queue/daily/2026-12-23-tf08-stocks-inflation/explore_biggest_industry_rolling.py",
+   "queue/daily/2026-12-23-tf08-stocks-inflation/data/"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-23-tf08-stocks-inflation/TF08_stocks_vs_inflation.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-23-tf08-stocks-inflation/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-23-tf08-stocks-inflation/cover_frame.png"
+  ],
+  "caption": "In years U.S. prices rose 5% or more, stocks lost to inflation 12 times out of 19. Held 15 years from those same starts, they beat it 17 out of 17.\n\nPrices rose 3.7% in the 12 months to November, below the 5% line used here. Since 1927, U.S. prices (CPI) rose 5% or more in 19 calendar years, clustered in 1941 to 1951, 1969 to 1981, 1990 and 2021 to 2022. In those years, U.S. stocks with dividends reinvested lost to inflation 12 times. Across all 19, the typical year ended about 5% behind inflation; 1974 was 36% behind. In the other 80 years, stocks beat inflation 59 times.\n\nHeld longer from the start of those same years: 14 of 18 beat inflation over 5 years, 14 of 17 over 10 (the 3 that didn't began 1969, 1970 and 1973) and 17 of 17 over 15, typically 9.6% a year after inflation. The closest call, January 1969, beat it by just 0.5% a year. From any start year 1927 to 2011, 82 of 85 15-year holds beat inflation (typically 7.7% a year).\n\nOne catch: nobody knows on January 1 that a 5%+ year is coming. Buying the January after a 5%+ year instead beat inflation 12 of 19 times over 1 year and 17 of 17 over 15.\n\nWhy it matters: money in stocks during a spike year trailed inflation 12 times in 19; money left 15 years never trailed from these starts (at a 4% cutoff, 1 of 23 did: 1968, by a hair). The starts overlap in a few stretches, so it's a handful of episodes, and it's U.S. data only; other countries may differ.\n\nBefore this, would you have called stocks an inflation hedge?\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past returns don't guarantee future results.\nNotes: stocks = all U.S. stocks (CRSP value-weighted, via Ken French), dividends reinvested, no taxes or fees. Inflation = CPI-U, not seasonally adjusted, December to December. \"Typical\" = median. 2021 and 2022 starts are too recent for longer holds. At a 6% cutoff: 6 of 17 years beat inflation, 15 of 15 over 15 years. The S&P 500 (Damodaran) gives the same counts except 13 of 18 at 5 years.\nSource: Ken French Data Library (CRSP), BLS CPI-U via FRED.\n\n#inflation #stockmarket #investing #personalfinance #markethistory #longterminvesting",
+  "qc_errors_caught": [
+   "Visual: legend overlapped the 14 of 18 label; closer crossed the bottom safe line (check_safe stop); send line replaced the bar definition; value labels shrank then touched after adding 'beat'",
+   "Claim audit: '1940s' cluster included 1950 and 1951; 'money needed within a year of a spike' muddled the hold timing",
+   "Independent review: 1-year result uses hindsight (added buy-the-January-after version 12 of 19); no all-starts base rate (82 of 85); 17 of 17 depends on the 5% cutoff (1968 near-miss at 4% now in body); 'typical one lost 5%' read as the typical loser (-13.8%); red bar '7 of 19' vs headline '12 of 19' (labels now say 'beat'); send line edged toward advice; U.S.-only caveat; closer overclaimed",
+   "Independent review recheck: 'any 15-year start did about as well' not literal; 'money needed within a year' contradicted the hindsight paragraph; lost note on shrinking totals"
+  ],
+  "status": "ready",
+  "ops_note": "Space at least 3 days from HOLD-style horizon posts and the INFL/Gus cash Reel; tie-in works best near a CPI release day."
  }
 ]
