@@ -1055,5 +1055,61 @@
   "status": "used",
   "ops_note": "Space at least 3 days from HOLD-style horizon posts and the INFL/Gus cash Reel; tie-in works best near a CPI release day.",
   "used_as": "TF08 Tess Buffer 6b2d59bb780f48bf2a737867, Jan 2 9 AM"
+ },
+ {
+  "id": "AA05",
+  "date": "2026-12-24",
+  "series": "Asset Allocation",
+  "number": "05",
+  "title": "Nora cut stocks from 80% to 20% as she saved. Theo did the reverse. He ended ahead in 38 of 59.",
+  "point": "Damodaran histretSP (retrieved Dec 24), $10K a year after inflation for 40 years, start-of-year deposits, S&P 500 with dividends + 10-year Treasuries rebalanced yearly to each year's mix (Nora 80% to 20% in equal steps, Theo 20% to 80%), all 59 overlapping 40-year stretches starting 1928 to 1986, no fees or taxes.",
+  "finding": "Both averaged 50% stocks year by year, but weighted by balance Nora held 37% stocks and Theo 64%; Theo ended ahead in 38 of 59 (median $1.38M vs $1.07M), yet a steady 64% mix beat Theo's path 53 of 59, so the money in stocks, not the order, drove it. Trade-off: Theo had a 20%+ loss year in his last 5 years in 14 of 59 (1974, 2008, 2022) vs Nora 4 (2022 only) and a lower worst ending ($557K vs $592K).",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": "16.0",
+  "people_comparison": true,
+  "non_obvious_test": "Most viewers expect the textbook 'stocks when young, bonds when old' saver to end with more; the reverse path ended ahead in most stretches because a declining path keeps most of the money in bonds.",
+  "files": [
+   "queue/daily/2026-12-24-aa05-glide-path/AA05_glide_path.mp4",
+   "queue/daily/2026-12-24-aa05-glide-path/caption.txt",
+   "queue/daily/2026-12-24-aa05-glide-path/cover_frame.png",
+   "queue/daily/2026-12-24-aa05-glide-path/build_aa05.py",
+   "queue/daily/2026-12-24-aa05-glide-path/aa05_data.py",
+   "queue/daily/2026-12-24-aa05-glide-path/make_caption.py",
+   "queue/daily/2026-12-24-aa05-glide-path/aa05_qc1_recompute.py",
+   "queue/daily/2026-12-24-aa05-glide-path/explore_glide.py"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-24-aa05-glide-path/AA05_glide_path.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-24-aa05-glide-path/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-24-aa05-glide-path/cover_frame.png",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-24-aa05-glide-path/build_aa05.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-24-aa05-glide-path/aa05_data.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-24-aa05-glide-path/make_caption.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-24-aa05-glide-path/aa05_qc1_recompute.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-24-aa05-glide-path/explore_glide.py"
+  ],
+  "caption": "Nora cut her stocks from 80% to 20% over 40 years of saving. Theo did the reverse. Theo ended with more in 38 of 59 overlapping 40-year stretches since 1928.\n\nEach saved $10K a year, after inflation ($400K put in). Stocks are the S&P 500 with dividends, bonds are 10-year Treasuries, rebalanced every year. Counting each year equally, both averaged 50% stocks. But Nora held her 80% when her balance was small and 20% when it was big. Weighted by the account balance each year, a typical Nora was 37% in stocks and Theo 64%. Typical ending: Theo $1.38M, Nora $1.07M. The order itself wasn't the edge: a steady 64% stock mix beat Theo's path in 53 of 59.\n\nWhy it matters: a mix's average over the years can hide how much money actually sat in stocks, and that drove the typical ending here. The other side is loss risk near the finish, which is what \"safer as you age\" paths aim to cut. Theo had a year down 20% or more in his last 5 years in 14 of 59 stretches (1974, 2008 and 2022); Nora in 4, all from 2022, when bonds fell too. His worst ending was also lower: $557K vs $592K (1942 to 1981).\n\nNotes: U.S. only, start-of-year deposits, no fees or taxes. The study stops at year 40; withdrawals in retirement were not modeled. Overlapping stretches rest on a few episodes. Nora ended ahead for starts 1935 to 1940, 1942 to 1949, 1951, 1963 and 1969 to 1973. With 3-month T-bills in place of bonds, Theo ended ahead in 43 of 59; with the same paths over 30 years, 50 of 69. \"Typical\" is the median; best and worst bars are each saver's own stretch.\n\nSave this. Near retirement, which would you weigh more: a bigger typical pot or fewer deep losses?\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past performance does not guarantee future results.\n\n#assetallocation #investing #retirementplanning #stocksandbonds #personalfinance #markethistory",
+  "qc_rounds_passed": "6",
+  "qc_errors": [
+   "Round 3 visual: bar values passed in dollars made bars 135,000px tall (safe-zone check stopped the build); fixed to $K scale",
+   "Round 3 visual: $1.07M and $1.38M value labels touched, $1.38M crowded the legend (vmax raised, value font 34 to 30)",
+   "Round 3 visual: subtitle line descenders crowded the next line (sub_gap 38 to 40)",
+   "Round 2 claim audit: hook 'both kept half their savings in stocks on average' contradicted the balance-weighted 37% vs 64% in the body",
+   "Round 5 independent review: the framing implied the order of the mix drove the result; a steady 64% mix beat Theo 53 of 59, so the lesson is now the money in stocks, on screen and in the caption",
+   "Round 5: image read as endorsing the reverse path (headline, closer 'A mix counts most when the pot is biggest'); closer now 'The order wasn't the edge. The money in stocks was.'",
+   "Round 5: no retirement phase modeled; added the note",
+   "Round 5: 14 vs 4 risk counts hid that they came from 3 market years (Theo 1974, 2008, 2022; Nora 2022 only, when bonds fell too); episodes now named",
+   "Round 5: Best bars compare different stretches; on-screen line added",
+   "Round 5: risk line unclear ('in his last 5, 14 times'); now 'in his last 5 years in 14 of 59 (Nora: 4)'",
+   "Round 5: 'weighted by the dollars invested' wrong (equal deposits give 50%); now 'weighted by the account balance'",
+   "Round 5: 38 of 59 needed 'overlapping'; 'S&P 500' needed 'with dividends'; start-year list and robustness wording clarified; Save line made a question",
+   "Round 5 recheck: closer 'hid how little money she had in stocks' overclaimed (37% is not little); 'near the end' vague"
+  ],
+  "qc_errors_caught": 13,
+  "status": "ready",
+  "cover_thumbnail_offset_ms": 15500,
+  "spacing_note": "Space 3+ days from AA04/IVY20 (100% vs 60/40 worst case, Dec 27) and the Lia lump-sum vs monthly Reel (Dec 23). Not retirement-withdrawal content.",
+  "used_as": null
  }
 ]

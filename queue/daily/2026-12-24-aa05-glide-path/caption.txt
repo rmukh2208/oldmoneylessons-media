@@ -1,0 +1,14 @@
+Nora cut her stocks from 80% to 20% over 40 years of saving. Theo did the reverse. Theo ended with more in 38 of 59 overlapping 40-year stretches since 1928.
+
+Each saved $10K a year, after inflation ($400K put in). Stocks are the S&P 500 with dividends, bonds are 10-year Treasuries, rebalanced every year. Counting each year equally, both averaged 50% stocks. But Nora held her 80% when her balance was small and 20% when it was big. Weighted by the account balance each year, a typical Nora was 37% in stocks and Theo 64%. Typical ending: Theo $1.38M, Nora $1.07M. The order itself wasn't the edge: a steady 64% stock mix beat Theo's path in 53 of 59.
+
+Why it matters: a mix's average over the years can hide how much money actually sat in stocks, and that drove the typical ending here. The other side is loss risk near the finish, which is what "safer as you age" paths aim to cut. Theo had a year down 20% or more in his last 5 years in 14 of 59 stretches (1974, 2008 and 2022); Nora in 4, all from 2022, when bonds fell too. His worst ending was also lower: $557K vs $592K (1942 to 1981).
+
+Notes: U.S. only, start-of-year deposits, no fees or taxes. The study stops at year 40; withdrawals in retirement were not modeled. Overlapping stretches rest on a few episodes. Nora ended ahead for starts 1935 to 1940, 1942 to 1949, 1951, 1963 and 1969 to 1973. With 3-month T-bills in place of bonds, Theo ended ahead in 43 of 59; with the same paths over 30 years, 50 of 69. "Typical" is the median; best and worst bars are each saver's own stretch.
+
+Save this. Near retirement, which would you weigh more: a bigger typical pot or fewer deep losses?
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past performance does not guarantee future results.
+
+#assetallocation #investing #retirementplanning #stocksandbonds #personalfinance #markethistory
