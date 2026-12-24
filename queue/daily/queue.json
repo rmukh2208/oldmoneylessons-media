@@ -1052,7 +1052,8 @@
    "Independent review: 1-year result uses hindsight (added buy-the-January-after version 12 of 19); no all-starts base rate (82 of 85); 17 of 17 depends on the 5% cutoff (1968 near-miss at 4% now in body); 'typical one lost 5%' read as the typical loser (-13.8%); red bar '7 of 19' vs headline '12 of 19' (labels now say 'beat'); send line edged toward advice; U.S.-only caveat; closer overclaimed",
    "Independent review recheck: 'any 15-year start did about as well' not literal; 'money needed within a year' contradicted the hindsight paragraph; lost note on shrinking totals"
   ],
-  "status": "ready",
-  "ops_note": "Space at least 3 days from HOLD-style horizon posts and the INFL/Gus cash Reel; tie-in works best near a CPI release day."
+  "status": "used",
+  "ops_note": "Space at least 3 days from HOLD-style horizon posts and the INFL/Gus cash Reel; tie-in works best near a CPI release day.",
+  "used_as": "TF08 Tess Buffer 6b2d59bb780f48bf2a737867, Jan 2 9 AM"
  }
 ]
