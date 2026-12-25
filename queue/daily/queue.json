@@ -1107,9 +1107,9 @@
    "Round 5 recheck: closer 'hid how little money she had in stocks' overclaimed (37% is not little); 'near the end' vague"
   ],
   "qc_errors_caught": 13,
-  "status": "ready",
+  "status": "used",
   "cover_thumbnail_offset_ms": 15500,
   "spacing_note": "Space 3+ days from AA04/IVY20 (100% vs 60/40 worst case, Dec 27) and the Lia lump-sum vs monthly Reel (Dec 23). Not retirement-withdrawal content.",
-  "used_as": null
+  "used_as": "AA05 Gwen vs Theo Buffer 6b2eab7e73b72b98a4c40822, Jan 6 9 AM"
  }
 ]
