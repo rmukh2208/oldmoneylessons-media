@@ -1111,5 +1111,61 @@
   "cover_thumbnail_offset_ms": 15500,
   "spacing_note": "Space 3+ days from AA04/IVY20 (100% vs 60/40 worst case, Dec 27) and the Lia lump-sum vs monthly Reel (Dec 23). Not retirement-withdrawal content.",
   "used_as": "AA05 Gwen vs Theo Buffer 6b2eab7e73b72b98a4c40822, Jan 6 9 AM"
+ },
+ {
+  "id": "FI03",
+  "date": "2026-12-25",
+  "series": "Famous Investors",
+  "number": "03",
+  "title": "Harry Browne's mix: no 5-year loss since 1972. A 60/40 beat it over 20 years, 34 of 35 times.",
+  "point": "Damodaran histretSP (retrieved Dec 25), real returns (CPI), year-end data. Pia: Browne's Permanent Portfolio, 25% each S&P 500 with dividends, 10-year Treasuries (stand-in for long bonds), 3-month T-bills, gold, reset yearly (Fail-Safe Investing, 1999). Cole: 60% S&P 500, 40% 10-year Treasuries, reset yearly. Overlapping calendar-year stretches starting 1972 (first full year after the $35 gold window closed) through 2025. No fees or taxes.",
+  "finding": "Browne's mix lost money in 0 of 50 five-year stretches since 1972 (worst: $10K to $10.3K, 1980 to 1984) vs the 60/40's 4 (all starting 1972 to 1977; worst $7.8K, 1973 to 1977), but the 60/40 beat it in 34 of 35 twenty-year stretches (median $31.6K vs $22.3K per $10K, 29% lower; worst 20 years both 1999 to 2018: $20.0K vs $18.8K). Worst year 2022 -14% vs 1974 -24%. Before 1972 (gold held near $35) the same mix lost in 12 of 40; from 1975 0 of 47 vs 1; from 1999 neither lost.",
+  "format": "reel",
+  "style": "Style: stick figure",
+  "length_s": "16.0",
+  "people_comparison": true,
+  "non_obvious_test": "Most viewers would not guess a mix that is half cash and gold never lost money over any 5 years since 1972 while a 60/40 did, nor that the 60/40 still beat it even in the worst 20-year stretch.",
+  "files": [
+   "queue/daily/2026-12-25-fi03-permanent-portfolio/FI03_permanent_portfolio.mp4",
+   "queue/daily/2026-12-25-fi03-permanent-portfolio/caption.txt",
+   "queue/daily/2026-12-25-fi03-permanent-portfolio/cover_frame.png",
+   "queue/daily/2026-12-25-fi03-permanent-portfolio/build_fi03.py",
+   "queue/daily/2026-12-25-fi03-permanent-portfolio/fi03_data.py",
+   "queue/daily/2026-12-25-fi03-permanent-portfolio/make_caption.py",
+   "queue/daily/2026-12-25-fi03-permanent-portfolio/fi03_qc1_recompute.py",
+   "queue/daily/2026-12-25-fi03-permanent-portfolio/explore_pp.py"
+  ],
+  "raw_urls": [
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-25-fi03-permanent-portfolio/FI03_permanent_portfolio.mp4",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-25-fi03-permanent-portfolio/caption.txt",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-25-fi03-permanent-portfolio/cover_frame.png",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-25-fi03-permanent-portfolio/build_fi03.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-25-fi03-permanent-portfolio/fi03_data.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-25-fi03-permanent-portfolio/make_caption.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-25-fi03-permanent-portfolio/fi03_qc1_recompute.py",
+   "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-25-fi03-permanent-portfolio/explore_pp.py"
+  ],
+  "caption": "Harry Browne's Permanent Portfolio never lost money over any calendar 5-year stretch since 1972, after inflation. A plain 60/40 mix still beat it over 20 years in 34 of 35 stretches.\n\nBrowne's mix, laid out in the 1980s and again in his 1999 book Fail-Safe Investing: 25% each in stocks, long-term Treasuries, cash and gold, reset every year. Pia holds it; Cole holds 60% stocks and 40% bonds. Per $10K, Pia's worst 5 years ended at $10.3K (1980 to 1984), Cole's at $7.8K (1973 to 1977). Over 20 years the typical (median) result was $22.3K vs $31.6K, and even the worst 20 years favored Cole: $18.8K vs $20.0K (both 1999 to 2018). Pia's worst year after inflation was 2022 (down 14%); Cole's was 1974 (down 24%).\n\nWhy it matters: how soon the money is needed changes which number counts. For money needed within about 5 years, the worst 5-year result is the risk to watch. For money left 20 years or more, the typical result matters more, and there the smoother mix ended 29% lower.\n\nNotes: Cole's 4 losing 5-year stretches all started 1972 to 1977, during the 1970s inflation; from 1999 on, neither mix lost over 5 years. We start in 1972, the first full year after the U.S. stopped swapping dollars for gold at $35 an ounce. Before that, with gold's price mostly held near $35, the same mix lost money in 12 of the 40 five-year stretches that ended by 1971 (60/40: 4). From 1975, when Americans could own gold again: Pia lost in 0 of 47, Cole in 1. 10-year Treasuries stand in for the 20 to 30 year bonds Browne used, and T-bills for cash; with long bonds, results would differ, and 2022 would likely have been worse. Browne built the mix around 1980, so the early stretches are hindsight, and they include gold's jump after the $35 link ended. S&P 500 with dividends, year-end data, overlapping stretches, no fees or taxes, U.S. only.\n\nWhich would you weigh more: the worst 5 years or the typical 20?\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past performance does not guarantee future results.\n\n#harrybrowne #permanentportfolio #assetallocation #investing #gold #personalfinance #markethistory",
+  "qc_rounds_passed": "6",
+  "qc_errors": [
+   "Round 3 visual: two-line-tall closer crossed the bottom safe line (check_safe stop); last_y moved up",
+   "Round 3 visual: headline line 1 auto-shrank far smaller than line 2; shortened twice to 'Harry Browne's mix: no 5-year loss since 1972.'",
+   "Round 3 visual: 'Typical' descender touched the '20 years' label (new chalk_signal lb_gap=)",
+   "Round 3 visual: source line crowded the group labels and the bulb line",
+   "Round 2 claim audit: 'about a third' for a 29% lower median; now '29% lower'",
+   "Round 2 claim audit: 'stopped fixing gold at $35' not literal; now 'stopped swapping dollars for gold at $35 an ounce'",
+   "Round 5 independent review: 'A 60/40 still ended ahead over 20 years' read as 'had a gain' (it gained in 35 of 35); now 'beat it', frame and caption",
+   "Round 5: hindsight undisclosed (Browne built the mix around 1980, after the 1970s; early stretches include gold's post-peg jump); '1999 book' made the mix sound newer",
+   "Round 5: why-it-matters wording ('money faces the result') not literal; rewritten as which number is the risk to watch",
+   "Round 5: 10-year Treasuries in place of long bonds likely flatter 2022; caveat added",
+   "Round 5: pre-1972 count ambiguous; now 'the 40 five-year stretches that ended by 1971'",
+   "Round 5: 'Typical' undefined (now median, frame and caption); worst years not labeled after inflation; 'calendar' 5-year stretch; comma splice",
+   "Round 5: $18.8K and $20.0K labels nearly touched (pair_sep 1.75 to 1.95)",
+   "Round 5 recheck: bottom block still cramped (chart raised 28px, vmax 34 to 37); 'after the 1970s' loose, now 'around 1980'"
+  ],
+  "qc_errors_caught": 14,
+  "status": "ready",
+  "cover_thumbnail_offset_ms": 15500,
+  "spacing_note": "Space 3+ days from AA04/IVY20 (100% vs 60/40 worst case by hold) and AA05 (Jan 6); both compare a mix with a 60/40 over hold lengths. Not retirement-withdrawal content (the 1972-start withdrawal result is start-date dependent; not used)."
  }
 ]
