@@ -1168,5 +1168,49 @@
     "cover_thumbnail_offset_ms": 15500,
     "spacing_note": "Space 3+ days from AA04/IVY20 (100% vs 60/40 worst case by hold) and AA05 (Jan 6); both compare a mix with a 60/40 over hold lengths. Not retirement-withdrawal content (the 1972-start withdrawal result is start-date dependent; not used).",
     "used_note": "Re-cut by Content Dec 26 as FI03B (Hazel vs Ross), reels/2026-12-26_FI03_named.mp4"
+  },
+  {
+    "id": "PT04",
+    "date": "2026-12-26",
+    "series": "Population Trends",
+    "number": "04",
+    "title": "Len and Iris are both 65. About half the time, at least one of them reaches 90.",
+    "point": "SSA Office of the Chief Actuary period life table 2023 (2026 Trustees Report), retrieved Dec 26. Conditional on reaching 65; same-age man and woman; lives treated as independent; 2023 death rates held fixed.",
+    "finding": "Chance alive at 85/90/95: man 45/24/8%, woman 57/35/14%, at least one of the couple 76/51/21%. About half of 65-year-old men die before 84, women before 87; at 84 at least one partner is still alive in about 4 of 5 couples.",
+    "format": "reel",
+    "style": "Style: stick figure",
+    "length_s": "16.0",
+    "people_comparison": true,
+    "non_obvious_test": "Most viewers anchor on life expectancy (mid 80s) and would not guess a 65-year-old couple has about a 1 in 2 chance that one of them reaches 90.",
+    "files": [
+      "queue/daily/2026-12-26-pt04-couple-to-90/PT04_couple_to_90.mp4",
+      "queue/daily/2026-12-26-pt04-couple-to-90/caption.txt",
+      "queue/daily/2026-12-26-pt04-couple-to-90/cover_frame.png",
+      "queue/daily/2026-12-26-pt04-couple-to-90/build_pt04.py",
+      "queue/daily/2026-12-26-pt04-couple-to-90/pt04_data.py",
+      "queue/daily/2026-12-26-pt04-couple-to-90/make_caption.py",
+      "queue/daily/2026-12-26-pt04-couple-to-90/pt04_qc1_recompute.py"
+    ],
+    "raw_urls": [
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-26-pt04-couple-to-90/PT04_couple_to_90.mp4",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-26-pt04-couple-to-90/caption.txt",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-26-pt04-couple-to-90/cover_frame.png",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-26-pt04-couple-to-90/build_pt04.py",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-26-pt04-couple-to-90/pt04_data.py",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-26-pt04-couple-to-90/make_caption.py",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-26-pt04-couple-to-90/pt04_qc1_recompute.py"
+    ],
+    "caption": "Len and Iris (a made-up couple) are both 65. Under 2023 U.S. death rates, there's about a 1 in 2 chance that at least one of them reaches 90.\n\nOn their own, Len has a 24% chance of reaching 90 and Iris 35%. But a couple's savings may need to cover whoever lives longer. The chance that at least one of them is still alive: 76% at 85, 51% at 90, 21% at 95.\n\nWhy it matters: about half of men who reach 65 die before 84, and about half of women before 87. A plan that runs out at 84 would still leave at least one partner alive in about 4 of 5 couples like Len and Iris. Money that lasts to 90 covers 25 years from 65, and in about 1 in 5 couples at least one partner reaches 95, which is 30 years. The same math runs through pensions and Social Security: every extra year of survival is another year of checks to fund.\n\nHow we counted: SSA Office of the Chief Actuary period life table for 2023 (used in the 2026 Trustees Report), for people who have already reached 65. It holds 2023 death rates fixed, so it doesn't build in future gains. We treated the two lives as independent. Spouses' lifespans tend to move together, which pulls the \"at least one\" odds down a bit, while married people and higher earners tend to outlive the population average, which pushes them up. Same-age couple, one man and one woman.\n\nWhich number surprised you most: 85, 90 or 95? Save this.\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice.\n\n#retirementplanning #lifeexpectancy #personalfinance #demographics #retirement #longevity\n",
+    "qc_errors_caught": [
+      "Visual: legend overlapped the 85 bars (bars rescaled, a subtitle line cut)",
+      "Visual: Kalam '1' in '1 in 2' headline read as 'l' (reworded)",
+      "Claim audit: bulb line generalized to all couples (scoped)",
+      "Independent review: subtitle said 'each one' though the green bar is the couple",
+      "Independent review: 'one of them' could read as exactly one (42%), now 'at least one' on image and caption",
+      "Independent review: bulb line repeated headline; now men 84 / women 87 medians",
+      "Independent review: 'has to last' normative, now 'may need to'; #moneytips read as tips; 'Len alone' could read as widowed; couple not labeled made-up"
+    ],
+    "status": "ready",
+    "note": "Follow-up to PT02 (the only non-Buffett post with a save). Space 3+ days from other retirement-longevity posts."
   }
 ]

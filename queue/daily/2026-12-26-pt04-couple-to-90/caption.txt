@@ -1,0 +1,14 @@
+Len and Iris (a made-up couple) are both 65. Under 2023 U.S. death rates, there's about a 1 in 2 chance that at least one of them reaches 90.
+
+On their own, Len has a 24% chance of reaching 90 and Iris 35%. But a couple's savings may need to cover whoever lives longer. The chance that at least one of them is still alive: 76% at 85, 51% at 90, 21% at 95.
+
+Why it matters: about half of men who reach 65 die before 84, and about half of women before 87. A plan that runs out at 84 would still leave at least one partner alive in about 4 of 5 couples like Len and Iris. Money that lasts to 90 covers 25 years from 65, and in about 1 in 5 couples at least one partner reaches 95, which is 30 years. The same math runs through pensions and Social Security: every extra year of survival is another year of checks to fund.
+
+How we counted: SSA Office of the Chief Actuary period life table for 2023 (used in the 2026 Trustees Report), for people who have already reached 65. It holds 2023 death rates fixed, so it doesn't build in future gains. We treated the two lives as independent. Spouses' lifespans tend to move together, which pulls the "at least one" odds down a bit, while married people and higher earners tend to outlive the population average, which pushes them up. Same-age couple, one man and one woman.
+
+Which number surprised you most: 85, 90 or 95? Save this.
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice.
+
+#retirementplanning #lifeexpectancy #personalfinance #demographics #retirement #longevity
