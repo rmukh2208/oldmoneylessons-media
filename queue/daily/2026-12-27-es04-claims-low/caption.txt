@@ -1,0 +1,15 @@
+Weekly jobless claims came in at 181,000 for the third time in four weeks, the lowest single week since May 1969. Per worker, the 4-week average is the lowest since the data began in 1967, about 10% under the lowest before this year (October 2022).
+
+We marked the lowest 4-week reading per worker in each of the 8 expansions that ended in a recession since 1967. It came 4 to 23 months before the recession began, about a year at the median. Nobody knew it was the low at the time. When claims first got within 10% of that low, the recession was still 10 to 34 months away.
+
+Why it matters for your money: even knowing the low with hindsight, stocks from that low to the recession rose in 3 cases (+33% before 1980, +24% before 1990, +18% before 2008), fell in 3 (-10% before 1970, -13% before 1973, -21% before 2001) and were about flat before 1981 and 2020. In this record, a cycle's low was only identifiable after the fact, so it did not work as a timing signal for stocks.
+
+Had you heard of jobless claims before this? 👇
+
+Past signals, not a forecast.
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past performance does not guarantee future results.
+Notes: claims = initial jobless claims, seasonally adjusted, 4-week average, divided by the civilian labor force (November 2026 stands in for December). Recession year = first recession month in FRED's NBER-based series (the month after the peak); counting to the peak makes the gaps 3 to 22 months. 2020 was a pandemic shutdown; without it the range is the same. Claims data begin in 1967, partway through the 1960s expansion. Single weeks give gaps of 4 to 24 months. Stocks: all U.S. stocks with dividends (CRSP), end of the low month to end of the peak month, before inflation; flat = within 2%. The exact split shifts with the dates chosen but stays mixed. This expansion's low is not known.
+Sources: FRED (St. Louis Fed): initial claims, labor force, recession dates. Ken French Data Library (CRSP).
+
+#joblessclaims #economy #recession #stockmarket #economichistory #laborforce #moneylessons

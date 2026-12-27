@@ -65,6 +65,8 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
         l([cx, cx - 16*s], [hip, fy]); l([cx, cx + 16*s], [hip, fy]); l([cx, hx], [hip, neck]); sh = neck - 6 * s
         if pose == "cheer":
             l([cx, cx - 26*s], [sh, sh + 34*s]); l([cx, cx + 26*s], [sh, sh + 34*s]); m = Arc((hx, hc - 3*s), 16*s, 12*s, theta1=200, theta2=340, color=c, lw=3.5, zorder=9)
+        elif pose == "flat":   # Dec 27: neutral figure, straight mouth, no sparkles or rain
+            l([cx, cx - 14*s], [sh, sh - 30*s]); l([cx, cx + 18*s], [sh, sh - 28*s]); m = Arc((hx, hc - 7*s), 14*s, 0.5*s, theta1=180, theta2=360, color=c, lw=3.5, zorder=9)
         else:
             l([cx, cx - 14*s], [sh, sh - 30*s]); l([cx, cx + 18*s], [sh, sh - 28*s]); m = Arc((hx, hc - 9*s), 14*s, 10*s, theta1=20, theta2=160, color=c, lw=3.5, zorder=9)
         ax.add_patch(m); arts.append(m)
@@ -117,8 +119,8 @@ def make(out, head1, head2, head2_col, sub, groups, series, legend, bulb_lines, 
                     good = pose_ == "cheer"
                     arts, head = figure(cx, BASE + max(h, 0), pose_, INK, fs, 8 * abs(np.sin((t - ts) * 4.5)) if good else 0)
                     dyn.extend(arts)
-                    dyn.extend(sparkle(cx, head + 8, t, k, fs) if good else cloud(cx + 30, head + 26, t, fs))
-                    txt(cx, head + (62 if good else 84), vfmt(v), vsize or (40 if vfp else 36), col_, fp=vfp or HAND, maxw=(BW * pair_sep * 0.98) if vsize else BW * lab_w, keep=dyn)
+                    if pose_ != "flat": dyn.extend(sparkle(cx, head + 8, t, k, fs) if good else cloud(cx + 30, head + 26, t, fs))
+                    txt(cx, head + (62 if good or pose_ == "flat" else 84), vfmt(v), vsize or (40 if vfp else 36), col_, fp=vfp or HAND, maxw=(BW * pair_sep * 0.98) if vsize else BW * lab_w, keep=dyn)
         if t >= TK1:
             dyn.extend(bulb(SX0 + 40, bulb_y, 0.9))
             bt = [txt(SX0 + 95, bulb_y + 18 - 60 * i, s_, 38, c, fp=bulb_fp or HAND, ha="left", keep=dyn) for i, (s_, c) in enumerate(bulb_lines)]

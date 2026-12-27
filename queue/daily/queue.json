@@ -1213,5 +1213,65 @@
     "status": "shelved",
     "note": "Follow-up to PT02 (the only non-Buffett post with a save). Space 3+ days from other retirement-longevity posts.",
     "shelved_reason": "Duplicates COUPLE65 (Hal and June, scheduled Jan 3)"
+  },
+  {
+    "id": "REUSE_NINA00",
+    "date": "2026-12-27",
+    "series": "Early Retirement (FIRE)",
+    "status": "reuse-candidate",
+    "post": "Buffer 6b241f63e535da71b7580a5e, 'Nina retired at the 2000 top and had $666K left 17 years later. Omar retired in the 2009 crash and had $1.86M.' (stick Reel, Dec 26 9am)",
+    "metrics": "reach 355, views 452, avg watch 7.90s, saves 0, shares 0 (~32h); best reach of any post, 2.7x the prior best (133). Not top 20% by (saves+shares)/1k (0), queued on reach per the Dec 26 lab note.",
+    "suggestion": "Carousel second life within 2 weeks: slide 1 both dollar outcomes with the famous dates; slide 2 the two balance paths (linear, end labels); slide 3 the 60/40, $40K real rule and the full start-year range; slide 4 why-it-matters (sequence risk). Copy the hook shape (famous date + dollar outcome per person) in new people stories.",
+    "format": "carousel"
+  },
+  {
+    "id": "ES04",
+    "date": "2026-12-27",
+    "series": "Economic Signals",
+    "number": "04",
+    "title": "Jobless claims per worker: lowest since 1967. Past lows were known only in hindsight.",
+    "point": "FRED/ALFRED ICSA (vintage Dec 24) 4-week average / CLF16OV, USREC first recession months; Ken French CRSP Mkt-RF+RF (202610). 8 completed expansions since 1967.",
+    "finding": "Claims per worker are the lowest since 1967 (4-week avg 184,500, about 10% under the Oct 2022 low). In the 8 expansions since 1967, the cycle's lowest reading came 4 to 23 months before the recession (median 11.5); claims first got within 10% of it 10 to 34 months ahead; stocks from the low to the recession rose 3 times, fell 3, flat 2.",
+    "format": "reel",
+    "style": "Style: stick figure",
+    "length_s": "16.0",
+    "people_comparison": "False",
+    "non_obvious_test": "Most viewers read record-low layoffs as either an all-clear or a top; the record shows the low was only visible later, the gap ranged 4 to 23 months, and stocks in that gap split evenly.",
+    "files": [
+      "queue/daily/2026-12-27-es04-claims-low/ES04_claims_low.mp4",
+      "queue/daily/2026-12-27-es04-claims-low/caption.txt",
+      "queue/daily/2026-12-27-es04-claims-low/cover_frame.png",
+      "queue/daily/2026-12-27-es04-claims-low/build_es04.py",
+      "queue/daily/2026-12-27-es04-claims-low/es04_data.py",
+      "queue/daily/2026-12-27-es04-claims-low/make_caption.py",
+      "queue/daily/2026-12-27-es04-claims-low/es04_qc1_recompute.py"
+    ],
+    "raw_urls": [
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-27-es04-claims-low/ES04_claims_low.mp4",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-27-es04-claims-low/caption.txt",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-27-es04-claims-low/cover_frame.png",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-27-es04-claims-low/build_es04.py",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-27-es04-claims-low/es04_data.py",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-27-es04-claims-low/make_caption.py",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-27-es04-claims-low/es04_qc1_recompute.py"
+    ],
+    "caption": "Weekly jobless claims came in at 181,000 for the third time in four weeks, the lowest single week since May 1969. Per worker, the 4-week average is the lowest since the data began in 1967, about 10% under the lowest before this year (October 2022).\n\nWe marked the lowest 4-week reading per worker in each of the 8 expansions that ended in a recession since 1967. It came 4 to 23 months before the recession began, about a year at the median. Nobody knew it was the low at the time. When claims first got within 10% of that low, the recession was still 10 to 34 months away.\n\nWhy it matters for your money: even knowing the low with hindsight, stocks from that low to the recession rose in 3 cases (+33% before 1980, +24% before 1990, +18% before 2008), fell in 3 (-10% before 1970, -13% before 1973, -21% before 2001) and were about flat before 1981 and 2020. In this record, a cycle's low was only identifiable after the fact, so it did not work as a timing signal for stocks.\n\nHad you heard of jobless claims before this? 👇\n\nPast signals, not a forecast.\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past performance does not guarantee future results.\nNotes: claims = initial jobless claims, seasonally adjusted, 4-week average, divided by the civilian labor force (November 2026 stands in for December). Recession year = first recession month in FRED's NBER-based series (the month after the peak); counting to the peak makes the gaps 3 to 22 months. 2020 was a pandemic shutdown; without it the range is the same. Claims data begin in 1967, partway through the 1960s expansion. Single weeks give gaps of 4 to 24 months. Stocks: all U.S. stocks with dividends (CRSP), end of the low month to end of the peak month, before inflation; flat = within 2%. The exact split shifts with the dates chosen but stays mixed. This expansion's low is not known.\nSources: FRED (St. Louis Fed): initial claims, labor force, recession dates. Ken French Data Library (CRSP).\n\n#joblessclaims #economy #recession #stockmarket #economichistory #laborforce #moneylessons",
+    "qc_rounds_passed": "6",
+    "qc_errors": [
+      "Visual: legend overlapped the bars and value labels (bars rescaled S=9.5, baseline lowered)",
+      "Visual: source line crowded the bulb line (source_dy and bulb_y moved, twice); closer crossed the bottom safe line once (check_safe stop)",
+      "Claim audit: bulb/caption 'claims sat near the low N months first' misdescribed the measure (months from first within-10% week to the recession, not before the low)",
+      "Claim audit: 'a record-low claims number said little' generalized; past cycle lows were not records",
+      "Clarity: bar labels are recession years; subtitle now says '(year below)'",
+      "Independent review: screen read as a recession countdown with no on-screen disclaimer; headline now 'lowest since 1967' / 'known only in hindsight' and 'Past cycles, not a forecast.' on screen (send line dropped)",
+      "Independent review: 181,000 is a single week while notes defined the 4-week average; 'just hit' hid that it was the third 181,000 in four weeks",
+      "Independent review: 'lower per worker than in 1969' misleading (1969 was ~2x today per worker); now vs the pre-2026 low, Oct 2022, about 10% lower",
+      "Independent review: 'hit a low and then turned up' circular; 'only clear as the low later' garbled; on-screen 'it' unclear; 'Typical' now 'Median'",
+      "Independent review: stock split (3 up, 3 down, 2 flat) window-sensitive; notes now say the split shifts with dates but stays mixed; USREC year convention and 3 to 22 months to-peak range disclosed"
+    ],
+    "qc_errors_caught": "10",
+    "status": "ready",
+    "cover_thumbnail_offset_ms": "15500",
+    "spacing_note": "Space 3+ days from ES02 (Sahm rule) and NVH03-style drop posts. Timely while weekly claims sit near 181,000 (next release Dec 31)."
   }
 ]
