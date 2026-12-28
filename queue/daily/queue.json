@@ -1270,8 +1270,9 @@
       "Independent review: stock split (3 up, 3 down, 2 flat) window-sensitive; notes now say the split shifts with dates but stays mixed; USREC year convention and 3 to 22 months to-peak range disclosed"
     ],
     "qc_errors_caught": "10",
-    "status": "ready",
+    "status": "shelved",
     "cover_thumbnail_offset_ms": "15500",
-    "spacing_note": "Space 3+ days from ES02 (Sahm rule) and NVH03-style drop posts. Timely while weekly claims sit near 181,000 (next release Dec 31)."
+    "spacing_note": "Space 3+ days from ES02 (Sahm rule) and NVH03-style drop posts. Timely while weekly claims sit near 181,000 (next release Dec 31).",
+    "shelved_reason": "Economy-signal topic dropped (Analytics Dec 14)"
   }
 ]
