@@ -1,0 +1,16 @@
+Mona started retirement spending $50K a year with guardrails and spent a typical $1.86M over 40 years. Ezra kept a fixed $40K: $1.60M at most, and he ran out of money in 9 of 59 start years.
+
+Both retire with $1M in 60% S&P 500 and 40% 10-year Treasuries, rebalanced yearly. Ezra spends $40K a year, raised with inflation. Mona starts at $50K, also raised with inflation, with two guardrails: if a year's spending would be more than 6% of her balance, she cuts it 10%; if it would be under 4%, she raises it 10%. We ran both through all 59 forty-year retirements starting 1928 to 1986.
+
+Mona spent more in total than Ezra in 47 of 59. The price was lean years. Her typical leanest year was $29.5K, and across all 59 retirements about 32% of her years came in under Ezra's $40K. Her worst case was retiring in 1962, 1965 or 1966: in 1966, Ezra ran out in 1991, while Mona spent under $40K in 32 of her 40 years and got as low as $17K in 1982. Her cuts followed her balance, which is why it never hit zero. She also left less behind: a typical $0.90M vs $1.40M for Ezra.
+
+Why it matters: Mona started higher, too, and a fixed $50K ran out in 27 of 59. The flexibility is what let a 5% start last, and the raises mattered: with cuts only, she spent more than Ezra in just 29 of 59. Guardrails only help if the cuts are ones a budget can live with.
+
+Send this to a friend who talks about the 4% rule.
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past returns don't guarantee future results.
+Notes: real (after-inflation) annual returns, spending taken at the start of each year, no fees or taxes. Typical = median of the 59 start years. Ezra's totals include his last partial year. Other guardrail settings we tried (cuts of 5% or 10%, bands from 15% to 30% around the start rate) spent more than Ezra in 40 to 49 of 59. Over 30 years: 48 of 69; over 50 years: 39 of 49. With 40% stocks, only 30 of 59. Mona and Ezra are made up; the returns are real.
+Source: Damodaran (NYU Stern) annual returns 1928 to 2025, S&P 500 with dividends and 10-year Treasuries, adjusted with CPI.
+
+#4percentrule #earlyretirement #retirementincome
