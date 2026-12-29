@@ -1308,5 +1308,56 @@
     "spacing_note": "Space 5+ days from Flo FIRE05 (Buffer Dec 31 9am) and 3+ days from Jen 4% vs 3.5% (Jan 3); it is the follow-up to FIRE05.",
     "status": "used",
     "used_note": "Re-cut by Content Dec 29 as FIRE06B (Mona vs Ezra), reels/2026-12-29_FIRE06B.mp4"
+  },
+  {
+    "id": "RET37",
+    "date": "2026-12-29",
+    "series": "Early Retirement (FIRE)",
+    "number": null,
+    "title": "Glen retired into a 23% loss in 1937: $326K left at year 30. Bess retired into a 6% gain in 1965: broke in 1992.",
+    "point": "Damodaran histretSP (retrieved Dec 28), real returns, $1M 60% S&P 500 / 40% 10-year Treasuries rebalanced yearly, $40K a year raised with inflation taken at the start of each year, 30-year retirements, all 69 starts 1928 to 1996, no fees or taxes.",
+    "finding": "A bad first year rarely sank the 4% plan: 21 of 69 thirty-year retirements lost money in year one after inflation and 19 still lasted 30 years; 2 of the 48 that gained ran out. Glen (1937, -23% year one) had $326K left; Bess (1965, +6%) ran out in 1992; Glen ahead for good from year 13. All 4 failures (1965, 1966, 1968, 1969) faced 6.2% to 7.3% inflation over their first 15 years vs a 3.4% median, but 6 of the 10 starts with that much inflation lasted. Sensitivity: 50% stocks Glen $163K, Bess out 1991; 70% $499K, 1993; 80% Bess lasted with $11K.",
+    "format": "reel",
+    "style": "Style: stick figure",
+    "length_s": "16.0",
+    "people_comparison": true,
+    "non_obvious_test": "Most viewers expect the retiree who started with a 23% loss to run out; he lasted and the one with a gaining first year went broke.",
+    "spacing": "Start-date luck theme: space 3+ days from Nina vs Omar, RUTH66, EDNA29 and RET66 re-runs; different start years (1937, 1965) and a new base-rate point (year one is a weak signal).",
+    "files": [
+      "queue/daily/2026-12-29-ret37-crash-vs-calm/RET37_crash_vs_calm.mp4",
+      "queue/daily/2026-12-29-ret37-crash-vs-calm/caption.txt",
+      "queue/daily/2026-12-29-ret37-crash-vs-calm/cover_frame.png",
+      "queue/daily/2026-12-29-ret37-crash-vs-calm/build_ret37.py",
+      "queue/daily/2026-12-29-ret37-crash-vs-calm/ret37_data.py",
+      "queue/daily/2026-12-29-ret37-crash-vs-calm/make_caption.py",
+      "queue/daily/2026-12-29-ret37-crash-vs-calm/ret37_qc1_recompute.py",
+      "queue/daily/2026-12-29-ret37-crash-vs-calm/data/histretSP.xls"
+    ],
+    "raw_urls": [
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-29-ret37-crash-vs-calm/RET37_crash_vs_calm.mp4",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-29-ret37-crash-vs-calm/caption.txt",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-29-ret37-crash-vs-calm/cover_frame.png"
+    ],
+    "caption": "Glen retired in 1937 and lost 23% after inflation in his first year: $326K left after 30 years. Bess retired in 1965 and gained 6% after inflation in hers: she ran out of money in 1992. 📉\n\nSame plan for both: $1M in 60% S&P 500 and 40% 10-year Treasuries, rebalanced yearly, spending $40K a year raised with inflation (the 4% rule). In 1937 stocks fell 37% after inflation. In 1965 they rose 10% after inflation. Bess's balance was the bigger one in 10 of the first 12 years, but from year 13 on Glen stayed ahead. Over her 30 years, prices rose 5.4% a year on average vs 2.9% over his, and her mix earned 3.4% a year after inflation vs his 4.5%.\n\nWhy it matters: a bad first year rarely sank this plan. Of all 69 thirty-year retirements starting 1928 to 1996, 21 lost money in year one after inflation, and 19 of those still lasted 30 years; of the 48 that gained, 2 ran out. The 4 that ran out started in 1965, 1966, 1968 and 1969. All 4 then faced high inflation: prices rose 6.2% to 7.3% a year over their first 15 years, vs a median of 3.4% across all start years. Inflation alone didn't decide it, though: 6 of the 10 starts with that much inflation still lasted.\n\nSend this to someone who just retired.\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past returns don't guarantee future results.\nNotes: real (after-inflation) annual returns, spending taken at the start of each year, no fees or taxes. Bess and Glen are picked to show the contrast; the base rate covers every start year. With 50% stocks Glen had $163K left and Bess ran out in 1991; with 70%, $499K and 1993; with 80% stocks Bess's money lasted too, barely ($11K left). Glen and Bess are made up; the returns are real.\nSource: Damodaran (NYU Stern) annual returns 1928 to 2025, S&P 500 with dividends and 10-year Treasuries, adjusted with CPI.\n\n#4percentrule #sequenceofreturns #retirementplanning",
+    "qc_errors_caught": 16,
+    "qc_errors": [
+      "Caption said Bess was still ahead after 10 years ($471K vs $526K): Glen was ahead (claim audit)",
+      "'What broke the 4% rule was high inflation' causal overclaim (claim audit)",
+      "'Weak warning sign' without the 2-of-48 comparison (claim audit)",
+      "Bulb 'lost money in year one' without after-inflation scope (nominal count is 16, not 21) (claim audit)",
+      "'$0 by 1992' when she had $14K at the start of 1992 (claim audit)",
+      "First crossover (year 9) not 'for good' (year 13) (data recheck)",
+      "Bars collided with the legend (visual)",
+      "'$0K' and '$1015K' labels (visual)",
+      "Bulb 'Since 1928' scope unclear (clarity)",
+      "Inflation claim left out that 6 of 10 high-inflation starts lasted (independent review)",
+      "Headline '$326K left' read as after year one (independent review)",
+      "Subtitle said 'after 30 years' while bars show 1, 10, 30 (independent review)",
+      "23% and 6% not labeled after inflation (independent review)",
+      "'Typical' inflation undefined, now median (independent review)",
+      "Name Gil reused within 4 weeks (Dec 23), renamed Glen (consistency)",
+      "Headline 1 auto-shrank too small after a fix, shortened (visual)"
+    ],
+    "status": "ready"
   }
 ]

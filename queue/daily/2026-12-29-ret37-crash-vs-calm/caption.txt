@@ -1,0 +1,14 @@
+Glen retired in 1937 and lost 23% after inflation in his first year: $326K left after 30 years. Bess retired in 1965 and gained 6% after inflation in hers: she ran out of money in 1992. 📉
+
+Same plan for both: $1M in 60% S&P 500 and 40% 10-year Treasuries, rebalanced yearly, spending $40K a year raised with inflation (the 4% rule). In 1937 stocks fell 37% after inflation. In 1965 they rose 10% after inflation. Bess's balance was the bigger one in 10 of the first 12 years, but from year 13 on Glen stayed ahead. Over her 30 years, prices rose 5.4% a year on average vs 2.9% over his, and her mix earned 3.4% a year after inflation vs his 4.5%.
+
+Why it matters: a bad first year rarely sank this plan. Of all 69 thirty-year retirements starting 1928 to 1996, 21 lost money in year one after inflation, and 19 of those still lasted 30 years; of the 48 that gained, 2 ran out. The 4 that ran out started in 1965, 1966, 1968 and 1969. All 4 then faced high inflation: prices rose 6.2% to 7.3% a year over their first 15 years, vs a median of 3.4% across all start years. Inflation alone didn't decide it, though: 6 of the 10 starts with that much inflation still lasted.
+
+Send this to someone who just retired.
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past returns don't guarantee future results.
+Notes: real (after-inflation) annual returns, spending taken at the start of each year, no fees or taxes. Bess and Glen are picked to show the contrast; the base rate covers every start year. With 50% stocks Glen had $163K left and Bess ran out in 1991; with 70%, $499K and 1993; with 80% stocks Bess's money lasted too, barely ($11K left). Glen and Bess are made up; the returns are real.
+Source: Damodaran (NYU Stern) annual returns 1928 to 2025, S&P 500 with dividends and 10-year Treasuries, adjusted with CPI.
+
+#4percentrule #sequenceofreturns #retirementplanning
