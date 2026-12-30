@@ -1359,5 +1359,42 @@
       "Headline 1 auto-shrank too small after a fix, shortened (visual)"
     ],
     "status": "ready"
+  },
+  {
+    "id": "SAV69",
+    "date": "2026-12-30",
+    "series": "Market History",
+    "number": null,
+    "title": "Ada started saving in 1969, into a slump: $1.97M by 1998. Rex started in 1982, into a boom: $831K by 2011.",
+    "point": "Damodaran histretSP (retrieved Dec 28), real returns, $10K a year (2025 dollars) added at the start of each year into the S&P 500 with dividends, 30 years, all 69 starts 1928 to 1996, no fees or taxes.",
+    "finding": "For savers, a late slump hurt more than an early one: across all 2,346 pairs of 30-year saving stretches, the one with the better first 10 years ended with less money 73% of the time; the better last 10 years ended with more 71%. Ada (1969, first decade -3.2%/yr real, last +15.4%) $1.97M vs Rex (1982, first +13.0%, last +0.4%) $831K, though Rex's 30-year return was higher (7.7% vs 7.0%). Ada ranks 6 of 69, Rex 52; median $1.05M, best $2.24M (1970), worst $465K (1952). 68 of 69 balances peaked in years 21 to 30.",
+    "format": "reel",
+    "style": "Style: stick figure",
+    "length_s": "16.0",
+    "people_comparison": true,
+    "non_obvious_test": "Most viewers expect the saver who started at the 1982 boom (and earned the higher 30-year return) to end richer; the one who started into a losing decade ended with 2.4x as much.",
+    "spacing": "Space 3+ days from Ken 1966 (lump sum, flat then boom), Bo vs Cy, AA05 (glide path) and the retiree start-date Reels (RET37, Joan/Dev). Saver-side point, not retiree.",
+    "files": [
+      "queue/daily/2026-12-30-sav69-early-vs-late/SAV69_early_vs_late.mp4",
+      "queue/daily/2026-12-30-sav69-early-vs-late/caption.txt",
+      "queue/daily/2026-12-30-sav69-early-vs-late/cover_frame.png",
+      "queue/daily/2026-12-30-sav69-early-vs-late/build_sav69.py",
+      "queue/daily/2026-12-30-sav69-early-vs-late/sav69_data.py",
+      "queue/daily/2026-12-30-sav69-early-vs-late/make_caption.py",
+      "queue/daily/2026-12-30-sav69-early-vs-late/sav69_qc1_recompute.py",
+      "queue/daily/2026-12-30-sav69-early-vs-late/data/histretSP.xls"
+    ],
+    "raw_urls": [
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-30-sav69-early-vs-late/SAV69_early_vs_late.mp4",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-30-sav69-early-vs-late/caption.txt",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2026-12-30-sav69-early-vs-late/cover_frame.png"
+    ],
+    "caption": "Ada began saving in 1969, into a decade that lost money after inflation: $1.97M after 30 years. Rex began in 1982, into a booming one: $831K. 📊\n\nBoth put $10K a year (in 2025 dollars) into the S&P 500 for 30 years, $300K in all, with dividends reinvested. Ada's first 10 years lost 3.2% a year after inflation; Rex's gained 13.0%. Over the full 30 years Rex's stocks even earned more a year, 7.7% vs 7.0%. The difference was timing: Ada's last 10 years (1989 to 1998) gained 15.4% a year, when she had the most money in. Rex's (2002 to 2011, with losses of 24% in 2002 and 37% in 2008 after inflation) gained 0.4%.\n\nWhy it matters: a saver's balance is usually biggest in the last decade, so a bad early decade hits a small balance while a bad late decade hits the most money. Across every pair of the 69 thirty-year saving stretches starting 1928 to 1996 (2,346 pairs), the one with the better first 10 years ended with less money 73% of the time, and the one with the better last 10 years ended with more 71% of the time.\n\nSend this to someone who just started saving.\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past returns don't guarantee future results.\nNotes: real (after-inflation) annual returns, money added at the start of each year, no fees or taxes. The 30-year stretches overlap, so the pairs are not independent tests. Ada and Rex are picked to show the contrast (Ada's ending ranks 6 of 69, Rex's 52); the median ending was $1.05M, the best $2.24M (started 1970), the worst $465K (started 1952). Ada and Rex are made up; the returns are real.\nSource: Damodaran (NYU Stern) annual returns 1928 to 2025, S&P 500 with dividends, adjusted with CPI.\n\n#stockmarkethistory #sequenceofreturns #investingforbeginners",
+    "qc_errors_caught": [
+      "Visual: Ada headline auto-shrank smaller than Rex's (shortened); bulb line ended on a stranded 'the one' and lacked a comma",
+      "Claim audit: 'two crashes' vague, now the 2002 and 2008 real losses",
+      "Independent review: headline put the 30-year result after 'decade' (now 'by 1998'/'by 2011'); 'losing decade' true only after inflation; last line 'cost savers the most' untested superlative (now 'A late slump hurt more than an early one'); 'buys shares cheap' valuation claim cut; overlapping-stretch note missing; allocation sentence read as advice (cut); cherry-pick undisclosed on screen (now 'picked for contrast'); bulb scope 'since 1928' (now 'starting 1928 to 1996'); 'today's dollars' now '2025 dollars'"
+    ],
+    "status": "ready"
   }
 ]

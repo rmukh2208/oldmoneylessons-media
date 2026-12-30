@@ -1,0 +1,14 @@
+Ada began saving in 1969, into a decade that lost money after inflation: $1.97M after 30 years. Rex began in 1982, into a booming one: $831K. 📊
+
+Both put $10K a year (in 2025 dollars) into the S&P 500 for 30 years, $300K in all, with dividends reinvested. Ada's first 10 years lost 3.2% a year after inflation; Rex's gained 13.0%. Over the full 30 years Rex's stocks even earned more a year, 7.7% vs 7.0%. The difference was timing: Ada's last 10 years (1989 to 1998) gained 15.4% a year, when she had the most money in. Rex's (2002 to 2011, with losses of 24% in 2002 and 37% in 2008 after inflation) gained 0.4%.
+
+Why it matters: a saver's balance is usually biggest in the last decade, so a bad early decade hits a small balance while a bad late decade hits the most money. Across every pair of the 69 thirty-year saving stretches starting 1928 to 1996 (2,346 pairs), the one with the better first 10 years ended with less money 73% of the time, and the one with the better last 10 years ended with more 71% of the time.
+
+Send this to someone who just started saving.
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past returns don't guarantee future results.
+Notes: real (after-inflation) annual returns, money added at the start of each year, no fees or taxes. The 30-year stretches overlap, so the pairs are not independent tests. Ada and Rex are picked to show the contrast (Ada's ending ranks 6 of 69, Rex's 52); the median ending was $1.05M, the best $2.24M (started 1970), the worst $465K (started 1952). Ada and Rex are made up; the returns are real.
+Source: Damodaran (NYU Stern) annual returns 1928 to 2025, S&P 500 with dividends, adjusted with CPI.
+
+#stockmarkethistory #sequenceofreturns #investingforbeginners
