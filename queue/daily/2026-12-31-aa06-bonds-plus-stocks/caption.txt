@@ -1,0 +1,16 @@
+Burt put $10K in bonds in 1951. After inflation, 30 years later it was worth $6.5K. Opal split her $10K into 20% stocks and 80% bonds and had $11.3K after the same 30 years.
+
+Burt and Opal are made up; the returns are real. Burt holds only 10-year Treasuries. Opal holds 20% S&P 500 stocks and 80% Treasuries, reset every year. Every amount is after inflation, with no fees or taxes.
+
+Across every 10-year stretch from 1928 to 2025, bonds alone lost buying power in 33 of 89. The 20% stock mix lost in 17, and each of those was a losing stretch for bonds alone too. Held 30 years: 23 of 69 for bonds alone (all starting 1933 to 1955, one long era), 0 for the mix. Both had the same worst single year: 2022, down about 23% after inflation.
+
+Why it matters: how safe a mix looks depends on which risk you count. Before inflation, no 10-year stretch of bonds alone lost money. After inflation, the losing ones started 1937 to 1950, 1960 to 1961, 1963 to 1975 and 2013 to 2016. Adding stocks didn't make the worst single year deeper until past half in stocks: about 23% up to 50%, 24% at 60%, 38% at all stocks (1931). And the 20% mix still lost in more 10-year stretches than a 60/40 (10) or all stocks (11).
+
+Send this to someone who thinks bonds never lose.
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past returns don't guarantee future results.
+Notes: lump sum, year-end values, U.S. only. The stretches overlap, so they are not independent tests. 1951 was the worst 30-year start for bonds alone; Opal's worst was 1952 ($11.1K). With 3-month T-bills in place of Treasuries: 43 vs 22 losing 10-year stretches, 24 vs 0 at 30 years.
+Source: Damodaran (NYU Stern) annual returns 1928 to 2025, 10-year Treasuries, S&P 500 with dividends, CPI.
+
+#assetallocation #bondinvesting #investinghistory
