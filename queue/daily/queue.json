@@ -1358,7 +1358,8 @@
       "Name Gil reused within 4 weeks (Dec 23), renamed Glen (consistency)",
       "Headline 1 auto-shrank too small after a fix, shortened (visual)"
     ],
-    "status": "ready"
+    "status": "scheduled",
+    "scheduled": "Jan 11 2027 9 AM ET, Buffer 6b36c62d392b2fb2d35b7e99"
   },
   {
     "id": "SAV69",
