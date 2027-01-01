@@ -1446,7 +1446,8 @@
       "'down 23%' lacked after inflation",
       "Recheck: send-line apostrophe hit the line above; closing line overstated; hook comma chain"
     ],
-    "status": "ready"
+    "status": "scheduled",
+    "scheduled": "Jan 5 2027 6 PM ET, Buffer 6b3817a485d68a419c6ba636"
   },
   {
     "id": "REUSE_FLO05",
