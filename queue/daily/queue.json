@@ -1458,5 +1458,55 @@
     "metrics": "reach 147, views 179, 1 like, avg watch 7.08s, saves 0, shares 0 (~8h); second-best reach of any post (Nina 355). Top 20% by reach, not by (saves+shares)/1k (0). Re-read tomorrow.",
     "suggestion": "Carousel second life within 2 weeks: slide 1 both outcomes (never ran out vs spent less in all 59); slide 2 Flo's spending path vs Wes's fixed $40K (linear, end labels); slide 3 the guardrail contrast from FIRE06 (Mona) as the fix and its lean-year cost; slide 4 why it matters. Space from FIRE06.",
     "format": "carousel"
+  },
+  {
+    "id": "FI04",
+    "date": "2027-01-01",
+    "series": "Famous Investors",
+    "number": "04",
+    "title": "Jill ignored the economy: $4.65M. Otto saw every shrinking year coming: $1.02M.",
+    "point": "Damodaran histretSP (retrieved Jan 1, 2027), S&P 500 with dividends vs 3-month T-bills, after CPI, $10K 1930 to 2025, year-end; Otto holds T-bills in every calendar year U.S. real GDP fell (BEA A191RL1A225NBEA via ALFRED, vintage 2027-01-01); Peter Lynch quote from PBS Frontline 'Betting on the Market' interview (c. 1996).",
+    "finding": "Perfect foresight of the 18 shrinking-economy years (1930 to 2025) and stepping into T-bills turned $10K into $1.02M vs $4.65M for holding, after inflation; stocks beat T-bills in 13 of the 18 (1954 +54%, 1933 +49% real); T-bills won only 1930, 1931, 1932, 1946, 1974. Otto ahead in 0 of 67 thirty-year and 3 of 77 twenty-year stretches; dodging years under 1/2/3% growth also less; dodging any NBER recession-month year came closest ($4.54M); from 1947 $3.71M vs $683K.",
+    "format": "reel",
+    "style": "Style: stick figure",
+    "length_s": "16.0",
+    "people_comparison": true,
+    "non_obvious_test": "Most viewers would bet on the person who knew every recession year in advance; he ended with about a fifth as much.",
+    "spacing": "Space 3+ days from ES03 (yield curve sell rule), ES04 and any market-timing Reel (Nora waited for a drop, Sam vs Cal). Not an Economic Signals post: no current reading, a market-history people story with a famous investor quote.",
+    "files": [
+      "queue/daily/2027-01-01-fi04-lynch-economy/FI04_lynch_economy.mp4",
+      "queue/daily/2027-01-01-fi04-lynch-economy/caption.txt",
+      "queue/daily/2027-01-01-fi04-lynch-economy/cover_frame.png",
+      "queue/daily/2027-01-01-fi04-lynch-economy/build_fi04.py",
+      "queue/daily/2027-01-01-fi04-lynch-economy/fi04_data.py",
+      "queue/daily/2027-01-01-fi04-lynch-economy/make_caption.py",
+      "queue/daily/2027-01-01-fi04-lynch-economy/fi04_qc1_recompute.py",
+      "queue/daily/2027-01-01-fi04-lynch-economy/data/histretSP.xls",
+      "queue/daily/2027-01-01-fi04-lynch-economy/data/A191RL1A225NBEA.csv",
+      "queue/daily/2027-01-01-fi04-lynch-economy/data/USREC.csv"
+    ],
+    "raw_urls": [
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2027-01-01-fi04-lynch-economy/FI04_lynch_economy.mp4",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2027-01-01-fi04-lynch-economy/caption.txt",
+      "https://raw.githubusercontent.com/rmukh2208/oldmoneylessons-media/main/queue/daily/2027-01-01-fi04-lynch-economy/cover_frame.png"
+    ],
+    "caption": "Jill ignored the economy and turned $10K into $4.65M. Otto knew in advance which years the economy would shrink, stepped aside each time, and ended with $1.02M.\n\nJill and Otto are made up; the returns are real. Both start with $10K in the S&P 500 in 1930 (the first year of BEA growth figures) and hold to the end of 2025. Otto moves to 3-month T-bills in each of the 18 calendar years when U.S. real GDP fell, then comes back. Every amount is after inflation, with no taxes or fees.\n\nT-bills beat stocks in only 5 of those 18 years: 1930, 1931, 1932, 1946 and 1974. Stocks did better in the other 13, including 1954 (stocks +54% after inflation), 1933 (+49%), 2009 (+23%) and 2020 (+16%).\n\nPeter Lynch put it this way in a PBS Frontline interview: \"If you spend 13 minutes a year on economics, you've wasted 10 minutes.\" He was talking about economic forecasts.\n\nWhy it matters: in this test, Otto knew every shrinking year in advance and still ended with less than Jill. Otto never ended ahead over any 30-year stretch (0 of 67) and led in only 3 of 77 twenty-year stretches (starts 1955, 1959, 1960). Dodging every year with growth under 1%, 2% or 3% also ended with less. Skipping every year that had any recession month (NBER dates) came closest: $4.54M.\n\nSend this to someone who times stocks by the economy.\n\n⌛ Old Money Lessons: market history, one chart a day.\nEducational only, not financial advice. Past returns don't guarantee future results.\nNotes: year-end values, U.S. only, GDP is the yearly average vs the year before (BEA, current vintage; early years revised many times). Otto's foresight is imaginary. From 1947 on: $3.71M vs $683K. The stretches overlap, so they are not independent tests.\nSource: Damodaran (NYU Stern) annual returns, S&P 500 with dividends, 3-month T-bills, CPI; BEA real GDP via FRED.\n\n#peterlynch #investinghistory #stockmarkethistory",
+    "qc_errors_caught": 13,
+    "qc_errors": [
+      "Bars 'Stocks rose/fell' with 'Otto missed/dodged these' were wrong for 1932 (stocks +1.8% real but T-bills +12.6%) and 1947 (T-bills did worse); bars now count which did better (13 vs 5 of 18)",
+      "Caption 'he did dodge a few bad ones' listed 1947, where T-bills lost more than stocks; now lists the 5 years T-bills beat stocks",
+      "Bar figures' moods and colors didn't follow the headline color key; bars now Jill blue / Otto orange, both cheering the winner",
+      "Send line swapped out the 'made up' disclosure on the final frame; added a spare 'No taxes or fees.' line for it to replace",
+      "Bar definition incomplete ('stocks after inflation'); now 'which did better in those 18 years, after inflation'",
+      "'Otto knew in advance every year the economy would shrink' misreadable; now 'which years'",
+      "Lynch quote lacked its context (he meant economic forecasts); added",
+      "'What this means for your money' read as personal guidance and its sentence made 'knowing' the subject; now 'Why it matters: ... Otto ... still ended with less than Jill'",
+      "'first year of BEA data' wrong (levels start 1929); now 'first year of BEA growth figures'",
+      "Causal 'stocks usually move ahead of the economy' not tested; cut",
+      "'U.S. stocks' and 'T-bills' imprecise; now 'S&P 500' and '3-month T-bills'",
+      "Source line crowded the bulb line; closer crossed the bottom safe line twice (check_safe stop)",
+      "1946 real return -22.48% checked against half-rounding before printing -22%"
+    ],
+    "status": "ready"
   }
 ]

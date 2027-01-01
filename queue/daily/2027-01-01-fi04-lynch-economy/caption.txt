@@ -1,0 +1,18 @@
+Jill ignored the economy and turned $10K into $4.65M. Otto knew in advance which years the economy would shrink, stepped aside each time, and ended with $1.02M.
+
+Jill and Otto are made up; the returns are real. Both start with $10K in the S&P 500 in 1930 (the first year of BEA growth figures) and hold to the end of 2025. Otto moves to 3-month T-bills in each of the 18 calendar years when U.S. real GDP fell, then comes back. Every amount is after inflation, with no taxes or fees.
+
+T-bills beat stocks in only 5 of those 18 years: 1930, 1931, 1932, 1946 and 1974. Stocks did better in the other 13, including 1954 (stocks +54% after inflation), 1933 (+49%), 2009 (+23%) and 2020 (+16%).
+
+Peter Lynch put it this way in a PBS Frontline interview: "If you spend 13 minutes a year on economics, you've wasted 10 minutes." He was talking about economic forecasts.
+
+Why it matters: in this test, Otto knew every shrinking year in advance and still ended with less than Jill. Otto never ended ahead over any 30-year stretch (0 of 67) and led in only 3 of 77 twenty-year stretches (starts 1955, 1959, 1960). Dodging every year with growth under 1%, 2% or 3% also ended with less. Skipping every year that had any recession month (NBER dates) came closest: $4.54M.
+
+Send this to someone who times stocks by the economy.
+
+⌛ Old Money Lessons: market history, one chart a day.
+Educational only, not financial advice. Past returns don't guarantee future results.
+Notes: year-end values, U.S. only, GDP is the yearly average vs the year before (BEA, current vintage; early years revised many times). Otto's foresight is imaginary. From 1947 on: $3.71M vs $683K. The stretches overlap, so they are not independent tests.
+Source: Damodaran (NYU Stern) annual returns, S&P 500 with dividends, 3-month T-bills, CPI; BEA real GDP via FRED.
+
+#peterlynch #investinghistory #stockmarkethistory
